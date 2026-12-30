@@ -1,0 +1,100 @@
+{
+  "checked_at": "2026-12-30T15:57:04.425590+00:00",
+  "page_count": 2,
+  "format": "A4 portrait",
+  "question_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "clothing_item_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "bilingual_text_extracted": true,
+  "current_markdown_text_verified": true,
+  "fonts_embedded": true,
+  "text_bounds_within_page": true,
+  "layout_overlap_check": {
+    "pages": 2,
+    "layout": [
+      {
+        "sheet_height": 1046.921875,
+        "content_height": 1019.625,
+        "footer_top": 1028.140625,
+        "content_bottom": 1019.625
+      },
+      {
+        "sheet_height": 1046.921875,
+        "content_height": 967.359375,
+        "footer_top": 1028.140625,
+        "content_bottom": 967.359375
+      }
+    ],
+    "header": {
+      "images_loaded": true,
+      "logo_count": 2,
+      "title_right": 702.984375,
+      "logos_left": 589.03125
+    },
+    "engine": "Chromium",
+    "format": "A4 portrait"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 594.9599609375,
+      "height_pt": 841.9199829101562,
+      "text_characters": 2291,
+      "embedded_fonts": 138
+    },
+    {
+      "page": 2,
+      "width_pt": 594.9599609375,
+      "height_pt": 841.9199829101562,
+      "text_characters": 1660,
+      "embedded_fonts": 132
+    }
+  ],
+  "inputs": {
+    "requirement.md": "584ebff6313cfa2773ab56a2f060f9ee6c50489c030268447d9c41954f23fc97",
+    "questionnaire.md": "34866f4db107023c5fd66ffe4a00b2356dc39bd79c9c20269403fe165b33c993",
+    "print.css": "118a4e9102fdc8d0517194c6c109a4b1650e27eecea319286ca4de16a154a090"
+  },
+  "outputs": {
+    "questionnaire.html": "5245761de455615fb0fad455b341413a56cf23f409d7ee215288468bc8c76f4d",
+    "questionnaire.pdf": "6bd39715dc9db0b1bfc939f23af531bd65b8f6078b930787958df9dc543901ae"
+  },
+  "translation_status": "Assistant-authored English/Cantonese draft. Cantonese cognitive testing has not been performed."
+}

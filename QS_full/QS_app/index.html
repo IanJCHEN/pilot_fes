@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#245e4b" />
+    <meta
+      name="description"
+      content="Explore, compare and review outdoor thermal comfort questionnaires from 66 studies."
+    />
+    <title>Questionnaire Atlas</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="data/catalogue.js"></script>
+    <script defer src="data/semantic-neighbors.js"></script>
+    <script defer src="analytics.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to questionnaires</a>
+    <header class="app-bar">
+      <button
+        class="icon-button mobile-menu"
+        id="menu-button"
+        aria-label="Toggle navigation"
+      >
+        <span class="mi">menu</span>
+      </button>
+      <a class="brand" href="#library"
+        ><span class="brand-icon mi">dashboard_customize</span
+        ><span>Questionnaire <strong>Atlas</strong></span></a
+      >
+      <label class="search-box"
+        ><span class="mi">search</span
+        ><input
+          id="search"
+          type="search"
+          placeholder="Search questions, options, authors or places"
+          aria-label="Search library"
+        /><kbd>/</kbd></label
+      >
+      <button
+        class="icon-button"
+        id="help-button"
+        aria-label="Statistics and similarity methodology"
+      >
+        <span class="mi">help_outline</span>
+      </button>
+      <button class="button tonal export-top" id="export-button">
+        <span class="mi">file_download</span>Export reviews
+      </button>
+    </header>
+    <aside class="navigation" id="navigation" aria-label="Main navigation">
+      <div class="nav-section-label">WORKSPACE</div>
+      <a href="#library" class="nav-item" data-nav="library"
+        ><span class="mi">library_books</span>Questionnaires<span
+          class="nav-count"
+          >66</span
+        ></a
+      >
+      <a href="#questions" class="nav-item" data-nav="questions"
+        ><span class="mi">format_list_bulleted</span>All questions<span
+          class="nav-count"
+          >1,458</span
+        ></a
+      >
+      <a href="#reviews" class="nav-item" data-nav="reviews"
+        ><span class="mi">fact_check</span>My review<span
+          class="nav-count"
+          id="review-count"
+          >0</span
+        ></a
+      >
+      <div class="navigation-divider"></div>
+      <div class="nav-section-label">QUESTION DOMAINS</div>
+      <div id="domain-navigation"></div>
+      <div class="navigation-bottom">
+        <button class="nav-item" id="import-button">
+          <span class="mi">upload_file</span>Import reviews
+        </button>
+        <button class="nav-item" id="method-button">
+          <span class="mi">info</span>About the data
+        </button>
+        <div class="collection-note">
+          <span class="status-dot"></span>Local research workspace<small
+            >7_1_1_QS_ai · 66 studies</small
+          >
+        </div>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="loading-state">
+        <span class="mi">travel_explore</span>
+        <h1>Opening your questionnaire library</h1>
+      </div>
+    </main>
+    <aside class="hover-card" id="hover-card" role="tooltip" hidden></aside>
+    <dialog id="source-dialog" class="source-dialog">
+      <div id="source-content"></div>
+    </dialog>
+    <dialog id="review-dialog" class="review-dialog">
+      <form id="review-form">
+        <div class="dialog-heading">
+          <h2>Review question</h2>
+          <button
+            type="button"
+            class="icon-button"
+            data-close
+            aria-label="Close review"
+          >
+            <span class="mi">close</span>
+          </button>
+        </div>
+        <p id="review-question" class="review-question"></p>
+        <label class="field-label" for="review-status">Review status</label
+        ><select id="review-status">
+          <option value="unreviewed">Unreviewed</option>
+          <option value="checked">Checked against source</option>
+          <option value="flagged">Needs correction</option></select
+        ><label class="field-label" for="review-notes">Your notes</label
+        ><textarea
+          id="review-notes"
+          rows="5"
+          placeholder="Record wording, option or source corrections…"
+        ></textarea>
+        <p class="supporting-text">
+          Saved in this browser. Export your reviews to keep a portable copy.
+        </p>
+        <div class="dialog-actions">
+          <button type="button" class="button text" data-close>Cancel</button
+          ><button type="submit" class="button filled">Save review</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="filter-dialog" class="filter-dialog">
+      <form id="filter-form">
+        <div class="dialog-heading">
+          <h2>Filter the library</h2>
+          <button
+            type="button"
+            class="icon-button"
+            data-close
+            aria-label="Close filters"
+          >
+            <span class="mi">close</span>
+          </button>
+        </div>
+        <label class="field-label" for="country-filter">Country</label
+        ><select id="country-filter"></select
+        ><label class="field-label" for="season-filter"
+          >Season as extracted</label
+        ><select id="season-filter"></select
+        ><label class="field-label" for="format-filter">Response format</label
+        ><select id="format-filter"></select
+        ><label class="field-label" for="status-filter"
+          >Your review status</label
+        ><select id="status-filter">
+          <option value="all">All statuses</option>
+          <option value="unreviewed">Unreviewed</option>
+          <option value="checked">Checked</option>
+          <option value="flagged">Needs correction</option>
+          <option value="incomplete">Incomplete source responses</option>
+        </select>
+        <div class="dialog-actions">
+          <button type="button" class="button text" id="reset-filters">
+            Reset</button
+          ><button type="submit" class="button filled">Apply filters</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="method-dialog" class="method-dialog">
+      <div class="dialog-heading">
+        <h2>About this research workspace</h2>
+        <button class="icon-button" data-close aria-label="Close methodology">
+          <span class="mi">close</span>
+        </button>
+      </div>
+      <div id="method-content"></div>
+    </dialog>
+    <input
+      id="review-import"
+      type="file"
+      accept="application/json,.json"
+      hidden
+    />
+    <div
+      id="snackbar"
+      class="snackbar"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
+    <noscript
+      >This application requires JavaScript to browse and compare
+      questionnaires.</noscript
+    >
+  </body>
+</html>

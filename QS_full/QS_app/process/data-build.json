@@ -1,0 +1,19 @@
+{
+  "built_at": "2026-12-30T14:19:39.331444+00:00",
+  "papers": 66,
+  "question_fields": 1458,
+  "response_options": 5398,
+  "model": "BAAI/bge-m3",
+  "device": "mps",
+  "dimensions": 1024,
+  "source_sha256": "994152657efee7ecaced9a08baeefad8cbcebe77ebb71b16a332ab0a1ebad3a8",
+  "embedding_input_sha256": "8000b9b9ba21ae07e091b3a975a1bbce3b295b7ec4e25164b87a129aeabbd45c",
+  "matrix_symmetric": true,
+  "all_diagonal_scores_one": true,
+  "same_category_neighbors_at_default": {
+    "DLMGBCJP-5": 43,
+    "XD6VK9K3-3": 51,
+    "NTXF2JYZ-thermal_sensation": 50
+  },
+  "seconds": 0.11
+}

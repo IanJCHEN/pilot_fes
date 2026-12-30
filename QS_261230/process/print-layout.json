@@ -1,0 +1,25 @@
+{
+  "pages": 2,
+  "layout": [
+    {
+      "sheet_height": 1046.921875,
+      "content_height": 1019.625,
+      "footer_top": 1028.140625,
+      "content_bottom": 1019.625
+    },
+    {
+      "sheet_height": 1046.921875,
+      "content_height": 967.359375,
+      "footer_top": 1028.140625,
+      "content_bottom": 967.359375
+    }
+  ],
+  "header": {
+    "images_loaded": true,
+    "logo_count": 2,
+    "title_right": 702.984375,
+    "logos_left": 589.03125
+  },
+  "engine": "Chromium",
+  "format": "A4 portrait"
+}

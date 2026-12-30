@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "desktop": true,
+  "mobile": true,
+  "direct_file_mode": true,
+  "hover_statistics": true,
+  "similarity_slider": true,
+  "source_viewer": true,
+  "review_persistence": true,
+  "review_export_import": true,
+  "search_filters": true,
+  "browser_errors": [],
+  "http_errors": []
+}

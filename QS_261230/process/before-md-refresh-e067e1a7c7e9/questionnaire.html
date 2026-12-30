@@ -1,0 +1,535 @@
+<!doctype html><html lang="en-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Outdoor Thermal Comfort Questionnaire / 戶外熱舒適問卷</title><style>@page {
+  size: A4 portrait;
+  margin: 10mm 12mm 10mm;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  color: #202520;
+  background: #e9ece8;
+}
+body {
+  margin: 0;
+  font-family:
+    Arial, "PingFang HK", "PingFang TC", "Heiti TC", "Arial Unicode MS",
+    sans-serif;
+  font-size: 9pt;
+  line-height: 1.3;
+}
+.sheet {
+  width: 186mm;
+  min-height: 277mm;
+  margin: 8mm auto;
+  padding: 0;
+  background: white;
+  position: relative;
+}
+.sheet-content {
+  padding-bottom: 6mm;
+}
+h1 {
+  font-size: 15pt;
+  line-height: 1.25;
+  margin: 0 0 2.2mm;
+  font-weight: 700;
+  letter-spacing: 0.1pt;
+}
+.questionnaire-header {
+  position: relative;
+  min-height: 15mm;
+  margin-bottom: 2.2mm;
+}
+.questionnaire-header h1 {
+  padding-right: 43mm;
+  margin-bottom: 0;
+}
+.header-logos {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+}
+.header-logos img {
+  display: block;
+  height: 14mm;
+  width: auto;
+  object-fit: contain;
+}
+h2 {
+  font-size: 10pt;
+  line-height: 1.25;
+  margin: 2.5mm 0 1.5mm;
+  padding: 1.2mm 2mm;
+  background: #edf0eb;
+  border-left: 0.7mm solid #536655;
+}
+h3 {
+  font-size: 9pt;
+  line-height: 1.3;
+  font-weight: 600;
+  margin: 0 0 0.7mm;
+}
+p {
+  margin: 0 0 1.5mm;
+}
+.question {
+  break-inside: avoid;
+  margin-bottom: 1.3mm;
+}
+.choices {
+  display: grid;
+  gap: 1.3mm 2mm;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 3mm;
+}
+.choices li {
+  margin: 0;
+  line-height: 1.28;
+}
+.choices-2 {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 110mm;
+}
+.choices-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.choices-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.choices-5 {
+  grid-template-columns: repeat(5, 1fr);
+  font-size: 8pt;
+}
+.choices-7 {
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 8pt;
+}
+.choices-7 li {
+  text-align: center;
+  border: 0.2mm solid #c6cdc5;
+  border-radius: 1mm;
+  padding: 1mm 0.5mm;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 8.4pt;
+  margin: 2mm 0 3mm;
+}
+th,
+td {
+  border: 0.2mm solid #b6c0b6;
+  padding: 1.45mm 1mm;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.3;
+}
+th {
+  font-size: 7.8pt;
+  font-weight: 500;
+  background: #f1f3ef;
+}
+th:first-child,
+td:first-child {
+  width: 42%;
+  text-align: left;
+  padding-left: 2mm;
+}
+td:not(:first-child) {
+  font-size: 13pt;
+}
+.sheet-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 7pt;
+  border-top: 0.2mm solid #c7cfc5;
+  padding-top: 1.5mm;
+  color: #5d695c;
+}
+.sheet:nth-child(2) h3 {
+  font-size: 8.7pt;
+}
+.clothing .question {
+  margin-bottom: 1.7mm;
+}
+.clothing h3 {
+  margin-bottom: 0.8mm;
+  color: #42513f;
+}
+.clothing .choices {
+  font-size: 8pt;
+}
+.clothing .choices li {
+  line-height: 1.3;
+}
+@media screen {
+  .sheet {
+    padding: 7mm 0;
+    box-shadow: 0 2px 15px #0002;
+  }
+  .sheet-footer {
+    bottom: 3mm;
+  }
+  .sheet-content {
+    min-height: 277mm;
+  }
+}
+@media print {
+  html,
+  body {
+    background: white;
+  }
+  .sheet {
+    margin: 0;
+    min-height: 277mm;
+    break-after: page;
+  }
+  .sheet:last-child {
+    break-after: auto;
+  }
+}
+</style></head><body><article class="sheet"><div class="sheet-content"><header class="questionnaire-header"><div class="header-logos"><img src="assets/cuhk-crest.png" alt="The Chinese University of Hong Kong crest"><img src="assets/architecture-logo.png" alt="CUHK Architecture logo"></div><h1>
+Outdoor Thermal Comfort Questionnaire<br>戶外熱舒適問卷</h1>
+</header><p>
+Survey No. / 問卷編號 __________　 Date / 日期 __________　 Location / 地點 ____________________</p>
+<p>
+Weather / 天氣 ____________________　 Start time / 開始時間 ________</p>
+<p>
+Please tick one answer for each question unless stated otherwise.<br>除非另有註明，每題請揀一個答案，喺方格內加 ✓。</p>
+<h2>
+A. Your visit / 今次到訪</h2>
+<section class="question"><h3>
+1. Have you done this questionnaire before?<br>你之前有冇填過呢份問卷？</h3>
+<ul class="choices choices-2">
+<li>
+□ Yes / 有</li>
+<li>
+□ No / 冇</li>
+</ul>
+</section><section class="question"><h3>
+2. Have you been staying in Hong Kong in the past six months?<br>過去六個月，你係咪一直留喺香港？</h3>
+<ul class="choices choices-2">
+<li>
+□ Yes / 係</li>
+<li>
+□ No / 唔係</li>
+</ul>
+</section><section class="question"><h3>
+3. What is the main purpose of your visit to this place?<br>你今次嚟呢度，主要係為咗乜嘢？</h3>
+<ul class="choices choices-4">
+<li>
+□ Passing by / 路過</li>
+<li>
+□ Enjoying the view / 睇風景</li>
+<li>
+□ Exercise / 做運動</li>
+<li>
+□ Socialising / 同人聚會</li>
+<li>
+□ Walking / 散步</li>
+<li>
+□ Resting / 休息</li>
+<li>
+□ Other / 其他 __________</li>
+</ul>
+</section><section class="question"><h3>
+4. How long do you intend to stay in this place in total?<br>你今次預計一共會喺呢度留幾耐？</h3>
+<ul class="choices choices-5">
+<li>
+□ Less than 15 min<br>少於 15 分鐘</li>
+<li>
+□ 15–&lt;30 min<br>15 至少於 30 分鐘</li>
+<li>
+□ 30–&lt;60 min<br>30 至少於 60 分鐘</li>
+<li>
+□ 1–2 hours<br>1 至 2 小時</li>
+<li>
+□ More than 2 hours<br>多於 2 小時</li>
+</ul>
+</section><section class="question"><h3>
+5. In the past 15 minutes, have you been in an air-conditioned space, including a vehicle?<br>過去 15 分鐘，你有冇喺有冷氣嘅地方逗留過，包括車廂？</h3>
+<ul class="choices choices-2">
+<li>
+□ Yes / 有</li>
+<li>
+□ No / 冇</li>
+</ul>
+</section><section class="question"><h3>
+6. How often do you usually visit this place?<br>你平時幾耐嚟呢度一次？</h3>
+<ul class="choices choices-5">
+<li>
+□ First time here<br>第一次嚟</li>
+<li>
+□ Daily<br>每日</li>
+<li>
+□ At least weekly,<br>but not daily<br>每星期至少一次，<br>但唔係每日</li>
+<li>
+□ At least monthly,<br>but less than weekly<br>每月至少一次，<br>但少於每星期一次</li>
+<li>
+□ Less than monthly<br>少於每月一次</li>
+</ul>
+</section><h2>
+B. How you feel now / 你而家嘅感覺</h2>
+<section class="question"><h3>
+7. How are you feeling now in terms of thermal sensation?<br>你而家覺得凍定熱？</h3>
+<ul class="choices choices-7">
+<li>
+□ −3<br>Cold<br>凍</li>
+<li>
+□ −2<br>Cool<br>涼</li>
+<li>
+□ −1<br>Slightly cool<br>有啲涼</li>
+<li>
+□ 0<br>Neither cold nor hot<br>唔凍唔熱</li>
+<li>
+□ +1<br>Slightly warm<br>有啲暖</li>
+<li>
+□ +2<br>Warm<br>暖</li>
+<li>
+□ +3<br>Hot<br>熱</li>
+</ul>
+</section><section class="question"><h3>
+8. How comfortable do you find the current thermal environment?<br>就而家嘅冷熱情況，你覺得舒唔舒服？</h3>
+<ul class="choices choices-4">
+<li>
+□ 0　Comfortable<br>舒服</li>
+<li>
+□ −1　Slightly uncomfortable<br>有啲唔舒服</li>
+<li>
+□ −2　Uncomfortable<br>唔舒服</li>
+<li>
+□ −3　Very uncomfortable<br>好唔舒服</li>
+</ul>
+</section><section class="question"><h3>
+9. How would you prefer the thermal environment to be now?<br>你希望而家嘅環境涼啲定暖啲？</h3>
+<ul class="choices choices-7">
+<li>
+□ −3<br>Much cooler<br>涼好多</li>
+<li>
+□ −2<br>Cooler<br>涼啲</li>
+<li>
+□ −1<br>Slightly cooler<br>涼少少</li>
+<li>
+□ 0<br>No change<br>唔使改變</li>
+<li>
+□ +1<br>Slightly warmer<br>暖少少</li>
+<li>
+□ +2<br>Warmer<br>暖啲</li>
+<li>
+□ +3<br>Much warmer<br>暖好多</li>
+</ul>
+</section><section class="question"><h3>
+10. Is the current thermal environment acceptable to you?<br>你接唔接受到而家嘅冷熱情況？</h3>
+<ul class="choices choices-2">
+<li>
+□ Acceptable / 接受到</li>
+<li>
+□ Unacceptable / 接受唔到</li>
+</ul>
+</section><section class="question"><h3>
+11. If you feel too cold here, what would you do? Tick all that apply.<br>如果你喺呢度覺得太凍，你會點做？可以揀多過一項。</h3>
+<ul class="choices choices-4">
+<li>
+□ Have a hot drink<br>飲熱飲</li>
+<li>
+□ Move into the sunshine<br>行去有太陽嘅地方</li>
+<li>
+□ Move to a less windy place<br>行去冇咁大風嘅地方</li>
+<li>
+□ Put on more clothing<br>加衫</li>
+</ul>
+</section></div><footer class="sheet-footer"><span>QS_261230 · English / 廣東話</span><span>1 / 2</span></footer></article><article class="sheet"><div class="sheet-content"><p>
+Survey No. / 問卷編號 __________</p>
+<h2>
+C. Your impression of this place / 你對呢度嘅感覺</h2>
+<p>
+How much do you agree with each statement about this place at this moment?<br>就你而家嘅感覺，你有幾同意以下講法？每行請揀一格。</p>
+<table>
+<thead>
+<tr>
+<th>
+Statement / 講法</th>
+<th>
+−2<br>Strongly<br>disagree<br>非常唔同意</th>
+<th>
+−1<br>Disagree<br>唔同意</th>
+<th>
+0<br>Neutral<br>中立</th>
+<th>
++1<br>Agree<br>同意</th>
+<th>
++2<br>Strongly<br>agree<br>非常同意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>12.</strong> Being here makes me feel refreshed.<br>喺呢度，我覺得精神啲。</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+</tr>
+<tr>
+<td>
+<strong>13.</strong> I feel relaxed here.<br>我覺得喺呢度好放鬆。</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+</tr>
+<tr>
+<td>
+<strong>14.</strong> I find this place open and spacious.<br>我覺得呢度好開揚。</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+</tr>
+<tr>
+<td>
+<strong>15.</strong> I find this place beautiful.<br>我覺得呢度好靚。</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+</tr>
+<tr>
+<td>
+<strong>16.</strong> I find this place quiet.<br>我覺得呢度好寧靜。</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+<td>
+□</td>
+</tr>
+</tbody>
+</table>
+<h2>
+D. About you / 關於你</h2>
+<section class="question"><h3>
+17. Which age group are you in?<br>你屬於邊個年齡組別？</h3>
+<ul class="choices choices-5">
+<li>
+□ Under 18<br>18 歲以下</li>
+<li>
+□ 18–24<br>18 至 24 歲</li>
+<li>
+□ 25–44<br>25 至 44 歲</li>
+<li>
+□ 45–64<br>45 至 64 歲</li>
+<li>
+□ 65 or above<br>65 歲或以上</li>
+</ul>
+</section><section class="question"><h3>
+18. What is your sex?<br>你嘅性別係？</h3>
+<ul class="choices choices-3">
+<li>
+□ Male / 男</li>
+<li>
+□ Female / 女</li>
+<li>
+□ Prefer not to say / 唔想透露</li>
+</ul>
+</section><section class="question"><h3>
+19. Which district do you live in?<br>你住喺邊一區？</h3>
+<p>
+District / 地區 ____________________________________________________________</p>
+</section><div class="clothing"><h2>
+Clothing checklist / 衣著記錄</h2>
+<p>
+Interviewer’s observation. Tick all items currently worn, including layers.<br>由訪問員觀察填寫。請剔選受訪者而家着緊嘅所有衣物，包括唔同衣層。</p>
+<section class="question"><h3>
+Head / 頭部</h3>
+<ul class="choices choices-3">
+<li>
+□ 1. Hat / 帽</li>
+</ul>
+</section><section class="question"><h3>
+Upper body / 上身</h3>
+<ul class="choices choices-3">
+<li>
+□ 2. Bare / 赤膊</li>
+<li>
+□ 3. Vest (no sleeves)<br>背心（冇袖）</li>
+<li>
+□ 4. T-shirt/shirt (short sleeves)<br>短袖 T 恤／恤衫</li>
+<li>
+□ 5. T-shirt/shirt (long sleeves)<br>長袖 T 恤／恤衫</li>
+<li>
+□ 6. Jacket/coat (suit)<br>外套／大褸／西裝褸</li>
+<li>
+□ 7. Wind breaker / 風褸</li>
+<li>
+□ 8. Shirtdress (no sleeves)<br>冇袖連身裙</li>
+<li>
+□ 9. Shirtdress (with sleeves)<br>有袖連身裙</li>
+</ul>
+</section><section class="question"><h3>
+Lower body / 下身</h3>
+<ul class="choices choices-4">
+<li>
+□ 10. Long pants / 長褲</li>
+<li>
+□ 11. Short pants / 短褲</li>
+<li>
+□ 12. Skirt / 半截裙</li>
+<li>
+□ 13. Long dress / 長裙</li>
+</ul>
+</section><section class="question"><h3>
+Feet / 腳部</h3>
+<ul class="choices choices-4">
+<li>
+□ 14. Bare feet / 赤腳</li>
+<li>
+□ 15. Socks / 襪</li>
+<li>
+□ 16. Shoes / 包趾鞋</li>
+<li>
+□ 17. Sandals/thongs<br>涼鞋／拖鞋</li>
+</ul>
+<p>
+End time / 結束時間 ________</p>
+<p>
+Remarks / 備註 ______________________________________________________________________</p>
+<hr />
+</section></div></div><footer class="sheet-footer"><span>QS_261230 · English / 廣東話</span><span>2 / 2</span></footer></article></body></html>

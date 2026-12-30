@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-12-30T14:24:41.996140+00:00",
+  "browser": {
+    "passed": true,
+    "desktop": true,
+    "mobile": true,
+    "direct_file_mode": true,
+    "hover_statistics": true,
+    "similarity_slider": true,
+    "source_viewer": true,
+    "review_persistence": true,
+    "review_export_import": true,
+    "search_filters": true,
+    "browser_errors": [],
+    "http_errors": []
+  },
+  "checks": [
+    {
+      "command": [
+        "node",
+        "--check",
+        "QS_full/QS_app/app.js"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "QS_full/QS_app/analytics.js"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "QS_full/QS_app/tests/test_analytics.cjs"
+      ],
+      "exit_code": 0,
+      "output": "{\"fixture_assertions\":\"passed\",\"real_papers\":66,\"real_fields\":1458,\"evidence_links\":\"passed\"}\n"
+    },
+    {
+      "command": [
+        ".venv/bin/black",
+        "--check",
+        "QS_full/QS_app/scripts",
+        "QS_full/QS_app/serve.py"
+      ],
+      "exit_code": 0,
+      "output": "All done! \u2728 \ud83c\udf70 \u2728\n3 files would be left unchanged.\n"
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "QS_full/QS_app/scripts",
+        "QS_full/QS_app/serve.py"
+      ],
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": [
+        ".venv/bin/pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "output": "....                                                                     [100%]\n4 passed in 0.66s\n"
+    }
+  ],
+  "source_snapshot_unchanged": true,
+  "source_sha256": "994152657efee7ecaced9a08baeefad8cbcebe77ebb71b16a332ab0a1ebad3a8",
+  "design_choices": {
+    "visual_system": "Material Design 3, sage/forest palette, local Roboto and Material Symbols",
+    "semantic_model": "BAAI/bge-m3, cached local inference",
+    "similarity_threshold": 0.86,
+    "same_domain_default": true,
+    "statistics_unit": "distinct paper",
+    "review_storage": "browser-local storage with JSON export/import"
+  },
+  "remaining_limitations": [
+    "Embedding neighborhoods require conceptual review.",
+    "Source extraction remains an assistant draft with 13 incomplete response fields.",
+    "Source image paths require QS_app to stay inside QS_full.",
+    "UI tested in Chrome on desktop and mobile viewport sizes.",
+    "Review persistence follows browser storage availability."
+  ]
+}

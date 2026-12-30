@@ -1,0 +1,190 @@
+{
+  "checked_at": "2026-12-30T14:24:41.996140+00:00",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6940,
+      "sha256": "821838b544ac63077d4ae38555d8bc6726cf380826d421bf4514af94e7cc8710"
+    },
+    {
+      "path": "analytics.js",
+      "bytes": 4720,
+      "sha256": "b2c2439ab416e0f769bc9c411f75cd13b57d6f4ba25023ddb0f31d040cb60f8d"
+    },
+    {
+      "path": "app.js",
+      "bytes": 50866,
+      "sha256": "4d7347a7245788f75f332eb13701d51027ace6fce0c550ddd88b83924b5ed3ab"
+    },
+    {
+      "path": "assets/Material-Symbols-LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "assets/Roboto-OFL.txt",
+      "bytes": 4394,
+      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    },
+    {
+      "path": "assets/material-symbols.ttf",
+      "bytes": 976620,
+      "sha256": "d92f25e12fc75e8d03f7eff2c05bdca54f7a323ad3e6ab44971c83e75d288ad2"
+    },
+    {
+      "path": "assets/roboto-bold.ttf",
+      "bytes": 124292,
+      "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190"
+    },
+    {
+      "path": "assets/roboto-medium.ttf",
+      "bytes": 123904,
+      "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f"
+    },
+    {
+      "path": "assets/roboto-regular.ttf",
+      "bytes": 123720,
+      "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b"
+    },
+    {
+      "path": "data/catalogue.js",
+      "bytes": 2326235,
+      "sha256": "4fff74d065f9541daaa9695d64634538148e62fd103592ea48a57a344d44763f"
+    },
+    {
+      "path": "data/embeddings.npz",
+      "bytes": 5491465,
+      "sha256": "3dff09ed6c3049e164bafb5ee5526efc8b0a27b9e5401497a5a885ed2ecb3df1"
+    },
+    {
+      "path": "data/semantic-neighbors.js",
+      "bytes": 5668950,
+      "sha256": "f31b58ec4d823e7e2c40b614841272f26a6dbed43cf3144447f10622d907846e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7005,
+      "sha256": "e5f67f7377c6a5abf776bcd1d112f33363a6b54735c041c83e793bb5ea0461ec"
+    },
+    {
+      "path": "process/actions.ndjson",
+      "bytes": 440,
+      "sha256": "86158876b692e7856a7750c69e4dc15a048f52df70f48880fcb477b8d50ba857"
+    },
+    {
+      "path": "process/browser-validation.json",
+      "bytes": 301,
+      "sha256": "644093e91d086f06511d99bbced41d0fca29678c37dfab681365ba52533ea654"
+    },
+    {
+      "path": "process/comparison-desktop.png",
+      "bytes": 198497,
+      "sha256": "e627a200f52ed8255df5f1a37c7bf5d5f8832e072babf3dea4398669217c87d4"
+    },
+    {
+      "path": "process/comparison-mobile.png",
+      "bytes": 51456,
+      "sha256": "7c855e8c2197c6cb16a197ddde38d879ad867f9a5245ff2d000bb93682f40689"
+    },
+    {
+      "path": "process/data-build.json",
+      "bytes": 584,
+      "sha256": "1ac04f792fc5f9d5a3e00c9a9a71e1fe5ed8335eb505bf7645674cd44daae17d"
+    },
+    {
+      "path": "process/implementation-notes.md",
+      "bytes": 3745,
+      "sha256": "79bd7b06140899be6c963051841c0e23f7695ed4b4901c0c8e767d654ee77daf"
+    },
+    {
+      "path": "process/library-desktop.png",
+      "bytes": 202593,
+      "sha256": "cc2ce9639ceb83d4c511fcd8ce8d0b8aab5ae488b41ac4269e9e49be9c7929bd"
+    },
+    {
+      "path": "process/library-mobile.png",
+      "bytes": 68657,
+      "sha256": "db84c957d9650f6b60c2e5a310c5efb5b25261ac4d6666433db411ce6ee55c3b"
+    },
+    {
+      "path": "process/question-hover.png",
+      "bytes": 226932,
+      "sha256": "129d4a381790c8560675cd22dde850b8ee2e64277d2ec01c19356efd12cd6a0a"
+    },
+    {
+      "path": "process/script-archive/analytics-b2c2439ab416.js",
+      "bytes": 4720,
+      "sha256": "b2c2439ab416e0f769bc9c411f75cd13b57d6f4ba25023ddb0f31d040cb60f8d"
+    },
+    {
+      "path": "process/script-archive/app-4d7347a72457.js",
+      "bytes": 50866,
+      "sha256": "4d7347a7245788f75f332eb13701d51027ace6fce0c550ddd88b83924b5ed3ab"
+    },
+    {
+      "path": "process/script-archive/browser_smoke-885ee081962c.cjs",
+      "bytes": 8178,
+      "sha256": "885ee081962c5bc017587115d10b35b1dc273eade9f9a28b981ab5a16a9ea667"
+    },
+    {
+      "path": "process/script-archive/build_app_data-ce7ea4dcd24f.py",
+      "bytes": 7603,
+      "sha256": "ce7ea4dcd24fa18bc9711fb016b1ca595a9621ee123acd4ccf52bdf89ad9214b"
+    },
+    {
+      "path": "process/script-archive/record_validation-e0fd6c0d9c9e.py",
+      "bytes": 4844,
+      "sha256": "e0fd6c0d9c9e86c0f9bbb4d79eceb9a6f8b502dcab7df7507f4219de82826423"
+    },
+    {
+      "path": "process/script-archive/serve-92e1dfaab709.py",
+      "bytes": 776,
+      "sha256": "92e1dfaab70934e0c95557cd247205abc086e7e0d1e38b750c0fc461aabb0376"
+    },
+    {
+      "path": "process/script-archive/test_analytics-f2e93e6fe577.cjs",
+      "bytes": 3567,
+      "sha256": "f2e93e6fe5774c2c5996ac3b3fa275c75df359939c7b61fc36cde4fbc87c1363"
+    },
+    {
+      "path": "process/source-viewer.png",
+      "bytes": 387070,
+      "sha256": "463b11bdc5685ffa139770e1d13c58e78b2bad8aff40a6a036ae655a0eb8055e"
+    },
+    {
+      "path": "process/validation.json",
+      "bytes": 2538,
+      "sha256": "695004620e63185e5a4e8568c4a528cd5953afdf463dcac5f585779ddd6b6760"
+    },
+    {
+      "path": "scripts/build_app_data.py",
+      "bytes": 7603,
+      "sha256": "ce7ea4dcd24fa18bc9711fb016b1ca595a9621ee123acd4ccf52bdf89ad9214b"
+    },
+    {
+      "path": "scripts/record_validation.py",
+      "bytes": 4844,
+      "sha256": "e0fd6c0d9c9e86c0f9bbb4d79eceb9a6f8b502dcab7df7507f4219de82826423"
+    },
+    {
+      "path": "serve.py",
+      "bytes": 776,
+      "sha256": "92e1dfaab70934e0c95557cd247205abc086e7e0d1e38b750c0fc461aabb0376"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 31431,
+      "sha256": "2be698c830e4c92b59a88c7f3f5e6f840d5610de72cc388ebaa4b1d1f8e996c5"
+    },
+    {
+      "path": "tests/browser_smoke.cjs",
+      "bytes": 8178,
+      "sha256": "885ee081962c5bc017587115d10b35b1dc273eade9f9a28b981ab5a16a9ea667"
+    },
+    {
+      "path": "tests/test_analytics.cjs",
+      "bytes": 3567,
+      "sha256": "f2e93e6fe5774c2c5996ac3b3fa275c75df359939c7b61fc36cde4fbc87c1363"
+    }
+  ]
+}
