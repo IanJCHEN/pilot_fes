@@ -1,0 +1,57 @@
+R. Guo et al. Building and Environment 254 (2024) 111301
+a : (cool). Recognizing that data imbalance could lead to overfitting, we
+on — £ + > > >
+ng chose to remove data points corresponding to the ’-3’, ’-2', and ’-1' cat-
+a ! egories. This conversion reduced the original 7-class classification
+problem to a 4-class classification problem, a strategy supported by Yang
+HOR" et al. [56,79]. Similarly, in shading spaces, ’-3' and ’-2' options are
+minimal, so the 7 classification problem can be reduced to 5
+HOBO U12-011 HQZY-1 WWFWZY-1 JTROS classification.
+Thermal acceptability was graded on a 5-point scale. Although there
+Fig. 4. Instruments for measuring. were fewer people who chose ‘2’ (very acceptable) in the no-shade
+environment and ’-2’ (very unacceptable) in the shade environment,
+2.3.2. Class reduction the category imbalance was not significant. As a result, no category
+Thermal feedback information from participants, including thermal reduction was applied to the thermal acceptability data. In terms of
+sensation votes, thermal acceptability votes, and thermal comfort votes, thermal comfort, the 7-point data in the shade environment were rela-
+was used as labels for training the models in this study. During the _ tively balanced, and category reduction was unnecessary. However, in
+experimental phase, we gathered 7-point thermal sensation votes. the absence of shade, only a small number of participants chose ‘2’
+Because the no-shade environment is generally hot during the summer, (comfortable) and ‘3’ (very comfortable). To address the limited data
+there were fewer selections for ’-3’ (very cold), ’-2’ (cold), and ’-1’
+Outdoor thermal comfort questionnaire
+School of Construction Equipment Science and Engineering, Xi'an University of Architecture and Technology
+Data: / Time: ; Location:
+a
+pee eed ad rod ered ere ered eee ee)
+. . ~ Open ground
+space space tree trees corridor corridor pavilion | pavement
+1.Gender:Male/Female 2.Height(cm): 3.Weight(kg):
+4.Year: O<10 211-20 21-30 @31-40 641-50 ©51-60 61-70 @)71-80 @>81
+5.The purpose of being here: fallow @fitness @journey Mwork
+6.The frequency of coming here:
+7.Length of stay (minutes): 30 260 @90 120 ©150 ©180
+8.Ongoing activities:
+Chat (site) @Chat (sit) @rest DGo for a walk @Play chess ®badminton @Table tennis @running
+@Square dance (shadowboxing
+9.Mood: (1-Very negative 2-More negative 3-normal 4-More active 5-Very positive)
+10.Please describe how you feel now:
+Poa foe toa Te a eT
+[ear [eon [staiysoa | — sewar —| since [ warm |_|
+11.Please describe your current thermal acceptability:
+Pe
+12.Please describe your current thermal comfort:
+Poe a i
+[er coe | vine | Sig Unsmtanie | Nawal | Shy Conia | Gian | Vy Contra
+13.How do you want the following meteorological environment parameters to change (-1 means need to be
+reduced, 0 means need not change, 1 means need to increase):
+a
+a
+a
+14,What you're wearing now:
+Default clothing: Top: Short-sleeved Long-sleeved — Sun-protective clothing
+Bottoms: Shorts Skirts Trousers Long skirts
+Shoes: Low tops (Sandals or not) —_ High tops
+Other clothing: Hat Sunglasses Mouth/Mask __ Ice sleeves
+More clothes: ES
+1 with you good health aad alll the bev!
+Fig. 5. Simplified questionnaire.
+7

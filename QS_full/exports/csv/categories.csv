@@ -1,0 +1,9 @@
+﻿category_id,definition
+thermal,"Thermal sensation, comfort, acceptability and temperature preferences or evaluations."
+environmental,"Perception, preference, evaluation or observation of environmental attributes other than air temperature or overall thermal state, including wind, humidity, solar radiation, aesthetics, acoustics, facilities and landscape."
+personal,"Respondent demographics, anthropometry, residence history, hometown and health characteristics."
+behavioural,"Clothing, activities, travel, prior exposures and intended adaptive actions."
+health,"Illness or medical-condition checklist, used as a secondary category alongside personal."
+administrative,"Survey date/time/location, interviewer identity, identifiers, eligibility and survey control."
+psychological,"Mood, emotion, restoration, cognitive state and affect."
+social,Companionship and interpersonal context.

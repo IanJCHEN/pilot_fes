@@ -1,0 +1,22 @@
+T. Guo et al.                                                                                                                                    Building and Environment 248 (2024) 111055
+
+
+
+
+
+Appendix A2. Respondent distributions during trials
+
+  Space               April                                May                                       June
+                    2023.4.11             2023.4.17             2023.5.18             2023.5.30              2023.6.2              2023.6.5             2023.6.12
+  P1              43                  55                  68                  109                 135                118                250
+  P2              46                  32                  42                  16                  8                  72                 33
+
+
+Appendix A3. Respondents’ attributes
+
+  Gender        Number        Age                                          Height (cm)                                  Weight (kg)
+                             Min       Max       Mean ± SD        Min       Max       Mean ± SD         Min        Max        Mean ± SD
+                                                                                                                                                              (continued on next page)
+
+
+                                                                        15

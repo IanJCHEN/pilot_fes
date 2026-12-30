@@ -1,0 +1,195 @@
+S. Xu et al.
+
+Building and Environment 287 (2026) 113782
+
+2. What was the main activity in the past 15 min?
+
+LStand (Sit DLight activity (walking, walking the dog, stretching)
+
+LAppropriate exercise (equipment, brisk walking, jogging, dancing)
+
+LVigorous exercise (running, skipping, ball games)
+
+Second: Environmental comfort voting
+
+3. How hot or cold do you feel right now?
+
+LWery cold (—3) (Cold (—2) [Cool (—1) Neutral (0) Warm (1) (Hot (2)DVery hot(3)
+
+4. How comfortable do you feel about the current climate?
+
+[Very uncomfortable (—2) [JUncomfortable (—1) [JNeutral (0) (JComfortable (1)
+
+[Very comfortable(2)
+
+5. How do you feel about the outdoor air quality now?
+
+Good (—2) [Fair (—1) [Moderate (0) [Poor (1) [Severe (2)
+
+6. How do you accept the current climate environment?
+
+(1Completely unacceptable TJunacceptable (JModerate LJacceptable[JCompletely acceptable
+
+7
+
+What are your expectations for the current environment?
+
+Colder
+
+oO -2
+
+O-1
+
+Oo
+
+Ol
+
+O2
+
+Hotter
+
+Less wind
+
+oO -2
+
+O-1
+
+Oo
+
+Ol
+
+O2
+
+More wind
+
+Drier
+
+More moist
+
+oO -2
+
+O-1
+
+Oo
+
+Ol
+
+O2
+
+More shade
+
+oO -2
+
+O-1
+
+Oo
+
+Ol
+
+O2
+
+Less shade
+
+8. What are the main factors that influence your choice of activity venue within the community? (Multiple selections allowed)
+
+(L1JComfortable temperature
+
+(Sunshine
+
+(Breeze
+
+L1Good green environment
+
+LShort distance (high accessibility)
+
+LActivity facilities (fitness equipment, basketball court, etc.)
+
+(1Commercial services (stores, convenience stores, grocery stores, restaurants)
+
+Leisure facilities (chairs, slides, swings, chess and card tables)
+
+LJOpen space
+
+LPrivate space
+
+Third: Physical activity survey
+
+9. Do you have a regular fitness routine?
+
+(Yes [JNo
+
+10. How much time do you spend in the community on average every day?
+
+(0~15 min []15~30 min []30~60 min (]1~2 h (More than 3 h
+
+@ Activity time period from
+
+to
+
+o’clock
+
+11. Where do you most often go for activities or sports in the community in this season?
+
+LRelatively open main square of the community [JOpen space between residential buildings (]Community trails (JBuilding overhead [Fitness
+
+equipment area [Leisure seats, pavilions, etc. next to green landscapes []Basketball courts, badminton courts and other professional sports venues
+
+LLeisure space near commercial areas
+
+@ What is your main activity?
+
+Light activities: such as sitting quietly, walking, chatting, etc.
+
+(Mo¢derate-intensity activities: such as brisk walking, dancing, etc.
+
+CKHigh-intensity activities: such as jogging, skipping, cycling, etc.
+
+(Others
+
+@ How often do you do activities?
+
+(11~2 times a week []3~5 times a week [JAlmost every day
+
+Data availability
+
+[2]
+
+D.J. Sailor, M. Georgescu, J.M. Milne, M.A. Hart, Development of a national
+
+anthropogenic heating database with an extrapolation for international cities,
+
+Atmos Environ 118 (2015) 7-18.
+
+Data will be made available on request.
+
+[3]
+
+Z. Wang, Nearby outdoor environments and seniors physical activities, Front Archit
+
+Res 3 (3) (2014) 265-270.
+
+[4]
+
+T. Xi, Q. Wang, H. Qin, H. Jin, Influence of outdoor thermal environment on
+
+References
+
+clothing and activity of tourists and local people in a severely cold climate city,
+
+Build Environ 173 (2020) 106757.
+
+[1] Q. Cao, D. Yu, M. Georgescu, J. Wu, W. Wang, Impacts of future urban expansion
+
+[5]
+
+H. Lian, X. Li, W. Zhou, J. Zhang, H. Li, Pedestrian vitality characteristics in
+
+on summer climate and heat-related human health in eastern China, Environ Int
+
+pedestrianized commercial streets-considering temporal, spatial, and built
+
+112 (2018) 134-146.
+
+environment factors, Front Archit Res 14 (3) (2025) 630-653.
+
+21

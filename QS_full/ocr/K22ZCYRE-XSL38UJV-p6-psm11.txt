@@ -1,0 +1,523 @@
+Sustainability 2023, 15, 7043
+
+6 of 28
+
+a 9-point thermal scale to cater to actual climate conditions, in areas such as Guangzhou
+
+(13.3~28.4 °C), Changsha (8.6~30.2 °C), and Israel (8~30 °C) [83-85]. Harbin is an ex-
+
+ceptionally cold climate city and has an extremely cold winter, with the recorded lowest
+
+temperature being —37.7 °C [86]. Therefore, considering this particular outdoor thermal
+
+environment, the ASHRAE 7-point scale needs to be extended to a greater-precision scale
+
+(11-point scale) [62,86,87]. The 11-point scale of thermal sensation (LTS/OTS) that we used
+
+was as follows: —5: unbearably cold, —4: very cold, —3: cold, —2: cool, —1: slightly cool, 0:
+
+neutral, 1: slightly warm, 2: warm, 3: hot, 4: very hot, and 5: unbearably hot. The thermal
+
+acceptability vote was evaluated by using a 4-point scale (—2: completely unacceptable,
+
+—1: unacceptable, 1: acceptable, 2: completely acceptable), and thermal comfort was as-
+
+sessed by using a 7-point scale (—3: very uncomfortable, —2: uncomfortable, —1: slightly
+
+uncomfortable, 0: neutral, 1: slightly comfortable, 2: comfortable, 3: very comfortable), as
+
+in ordinary research.
+
+Name:
+
+Age:
+
+Gender:
+
+Height:
+
+Weight:
+
+Test Date:
+
+Time:
+
+Spot:
+
+1.Overall thermal sensation vote:
+
+1
+
+n
+
+4
+
+4
+
+n
+
+1
+
+-5, unbearably -4, very
+
+3,
+
+=)
+
+1, slighily
+
+0,
+
+1, lightly
+
+2
+
+5
+
+3
+
+4, very
+
+5, unbearably
+
+cold
+
+cold
+
+cold
+
+cool
+
+cool
+
+neutral
+
+warm
+
+warm
+
+hot
+
+hot
+
+hot
+
+2.Overall thermal comfort vote:
+
+5. Thermal acceptability vote
+
+rl
+
+J
+
+4
+
+n
+
+1
+
+4
+
+-3, very
+
+-2,
+
+1, slightly
+
+0,
+
+l, Slihily
+
+2
+
+>
+
+3, very
+
+L
+
+2, completely
+
+uncomfortable
+
+uncomfortable
+
+uncomfortable
+
+neutral
+
+comfortable
+
+comfortable
+
+comfortable
+
+acceptable
+
+3.Physical fitness index:
+
+1
+
+1
+
+4
+
+4
+
+4
+
+rol,
+
+-3, very
+
+72,
+
+1, tightly
+
+0,
+
+1, Slighily
+
+2
+
+>
+
+acceptable
+
+tired
+
+tired
+
+tired
+
+neutral
+
+energetic
+
+energetic
+
+energetic
+
+4+
+
+4.Emotional valence index:
+
+-l,
+
+unacceptable
+
+-3,V ery
+
+-2,
+
+-l, steny
+
+0,
+
+1, sighily
+
+2
+
+7
+
+3, very
+
+bored
+
+bored
+
+bored
+
+neutral
+
+pleased
+
+pleased
+
+pleased
+
+4
+
+-2, completely
+
+unacceptable
+
+Local thermal sensation vote
+
+5, unbearably 4—
+
+ian ee
+
+ane
+
+et Lo
+
+fae oe
+
+ike
+
+iy
+
+hot
+
+T
+
+T
+
+T
+
+4, very +—
+
++
+
++e
+
++e
+
++e
+
++
+
++
+
+—+-
+
++
+
++
+
+hot
+
+a
+
+a
+
+a
+
+a
+
+a
+
+a
+
+4, very 4$—
+
+hot
+
+>
+
++
+
++e
+
++
+
++
+
++
+
+1
+
+T
+
+T
+
+—
+
++
+
++
+
+2
+
+—
+
+—
+
+warm
+
+1, slightly 4—
+
+a
+
+—
+
+ve bee,
+
+fo
+
+io
+
+io
+
+warm
+
++
+
++
+
++
+
+0,4-
+
+4
+
++
+
+a
+
++e
+
+—_
+
+—_}—
+
+—j_
+
++
+
++
+
+neutral
+
+-1, slightly 4—
+
+a
+
+fo
+
+ae
+
+ae
+
+ae
+
+a
+
+cool
+
++
+
+T
+
+1
+
+2
+
+se
+
+se
+
+te
+
+4
+
++
+
++
+
++
+
++
+
++e
+
+se
+
+cool
+
+3,
+
+fon
+
+ks
+
+ff
+
+fhe
+
+fo
+
+ky
+
+cold
+
++
+
++
+
++
+
++e
+
++
+
+1
+
+1
+
++
+
+T
+
+—+-
+
++
+
++
+
+-4.very 4—
+
+cold
+
+-5,unbearably 4—
+
+mle
+
+or
+
+=o
+
+=o
+
+—
+
+mt ie
+
+cold
+
+T
+
+1
+
+T
+
+Fore-
+
+chest
+
+back
+
+fore-
+
+upper-
+
+hand
+
+thigh
+
+calf
+
+foot
+
+neck
+
+ear
+
+head
+
+arm
+
+arm
+
+Figure 3. Questionnaire of the psychological state and thermal response.

@@ -1,0 +1,71 @@
+S. Shooshtarian, P. Rajagopalan / Building and Environment 123 (2017) 119-132 123
+i (oe e ' Sh ee, QU : P 3.1. Weather conditions of study sites
+= — | WG Pe i The weather conditions of the study area in the three months
+Resse a. | | is. 1 RE i al at collected from the nearby Melbourne Olympic Park weather station
+ee a aE ies al f PR a ae Legh). Yi nC Sh fees (2.7 km away from the study sites, ID:086338) are presented in
+id FS x = _y — a4 Ee af Bt i= Table 3. As expected, the results indicated that in February, T, was
+==> a wry = =a —_ Fe] { larger compared to that in November and May. Likewise, the mean
+Si x e pe SL = ot maximum Ty, in the last month of summer (February 2015) was
+oo Nm y a -o., > is greater than that in the last month of spring (November 2014) and
+<a \iaaes < eo : autumn (May 2015) by 3.6 °C and 8.2 °C, respectively. However, the
+“ ae Ze ty) ose | | highest monthly mean global solar exposure was observed in
+ee Ge . ; SP “: November; this was registered as 22.2 M Jm~~. RH and V, had the
+Ee ae re ee Zz Spear Ge ROR f Ns. highest values in May and their lowest values were found respec-
+ees NEN Gee Se MEST Ean Sear ( Se tively in November and February. Furthermore, during the study
+Eigeeahwatmemneterne: | FN O NN ee an eco es ae period, water vapour pressure was at its maximum value followed
+SRE ERE ES Rteerromear 1) a RRS by that in November and May.
+Pees S cee BS ~ Rao ya N eo at Se 3.2. Thermal responses
+RRS e OTe pete tes mince ge 4 “ P
+cece >. aie a" Bat Bae Included in the 1059 responses collected, were males (N: 704,
+Rcsensec ss: ET <7 Ss = atts SRS 66.4%) and females (N: 355, 33.6%) who were mostly in the 18—30
+PN eae SS S$ te eS SA y
+age group. The majority of participants were students (62.7%) who
+Fig. 3. Probes and accessories of the portable measuring system used in this study. were mostly born outside Melbourne (63%). The study's gender
+distribution significantly differed from the national statistics on
+. : : : ender ratio reported by the Australian Bureau of Statistics website
+[59]. Two analytical models (regression and probit analysis) served gender Ta P vy :
+: : (as cited in Ref. [65]). Two thermal scales, sensation and preference
+to calculate these measures and define thermal satisfaction . : :
+. . served to describe thermal perceptions of outdoor users (Fig. 4). In
+thresholds. Furthermore, this study defined boundaries between : :
+. : : comfort research, three central categories of thermal sensation
+the categories of thermal sensation scale and associated them to : .
+: : : scale (slightly warm, neutral, and slightly cool) and the category of
+the various grades of heat-related physiological stress. “ ne 4g: '
+no change” in thermal preference scale indicate people's thermal
+acceptance and satisfaction (Table 2). In Fig. 4 the shaded bars
+Table 2
+The thermal comfort questionnaire used in this study.
+No. Question Choices
+1 Please specify your personal details according to the Under 18, 18—30, 31—45, 46—60, >61
+following items.
+2 How long have you lived in Melbourne? Since birthday, if not since birthday no. years and months
+Where is the place of birth/last residency?
+3 What measures would you take to feel more comfortable? Use umbrella/hat, move to shade/sunlight, reduce/add clothing, no change others (please specify)
+4 Which of the following statements about this particular I agree/disagree/have no idea about establishment of more natural green spaces in this place
+place is close to your opinion
+5 Which feature(s) do you find attractive in this place? Plants and exposure to nature, an environment with better ambient conditions, beauty of the place
+compared to other environments, convenient access and closeness to my school/workplace, others
+(please specify)
+6 What brings you here (in this particular outdoor place)? Having a break/resting, getting fresh air, playing passage to another place, change of environment,
+having lunch/snack, read/write, meeting/waiting for someone, others (please specify)
+7 How often do you come to/pass this place? Daily, several times/week, a few times/week, a few times/month, rarely, first time
+8 How have you spent your last 30—60 min prior to this Walking, standing, sitting, sleeping, playing/riding, others (please specify)
+survey?
+9 Where were you 15 min prior to this survey? Indoor non-ventilated space, indoor- conditioned space, outdoor-under shade, outdoor- exposed to
+sunlight
+10 If you were outdoors, how long have you spent in this Less than 5 min, 5—10 min, 10—30 min, more than 30 min
+particular outdoor place?
+11 How do you perceive the temperature at the moment? Hot, warm, slightly warm, neutral, slightly cool, cool, cold
+12 I find this environment: Very uncomfortable, moderately uncomfortable, slightly uncomfortable, just right, slightly
+comfortable, moderately comfortable, very comfortable
+13 I find the:
+Air temperature Unacceptable
+Sunlight Unacceptable
+Wind speed Unacceptable
+Humidity Unacceptable
+14 Please indicate your preference at the moment:
+I want the air temperature to be Cooler
+I want the wind speed to be Lower
+I want the solar radiation to be Weaker
+I want the humidity to be Lower

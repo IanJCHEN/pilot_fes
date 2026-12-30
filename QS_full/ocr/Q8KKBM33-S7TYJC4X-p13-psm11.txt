@@ -1,0 +1,285 @@
+A. Ouis et al.
+
+Building and Environment 245 (2023) 110920
+
+Data availability
+
+Data will be made available on request.
+
+Appendix A. Questionnaire survey
+
+Questionnaire survey (Summer 2021)
+
+Place:
+
+Date:
+
+Time:
+
+No:
+
+Section one
+
+cis
+
+1-The q
+
+([] Under the shade
+
+CIExposed tosun [_]Cloudy weather
+
+2- Place of residence:
+
+Local
+
+(CINot local
+
+OD Abroad
+
+3. Gender: [7] Male
+
+(_] Female
+
+4- Age:
+
+C)<20
+
+[J 21-35
+
+(36-45
+
+()46-55
+
+(CO 56-65
+
+> 6s
+
+5- Height:
+
+LJ<1.60
+
+LJ 161-1.70
+
+C1.71-1.80 (1.81-1.90
+
+LD >1.90
+
+6- Weight: [_]<so
+
+CZ 51-60
+
+(]61-70
+
+[71-80
+
+( >so
+
+7- Type of Clothing:
+
+Shirts/Tshirts:
+
+Trousers:
+
+Shoes:
+
+Jacket:
+
+Head:
+
+Other:
+
+CJ short sleeves
+
+CI shorts
+
+C sandals
+
+CL sweater
+
+LO Hat
+
+1] Long sleeves
+
+(Pants
+
+(J Shoes
+
+(Jacket
+
+(O Scarf
+
+(] Sleeveless
+
+(] Dress
+
+(] Boots
+
+(Coat
+
+CO Parasol
+
+8- Why you are here (Reason to be in this place)?
+
+C) Working
+
+CJ Resting/Meeting people
+
+0 Passing by
+
+CJ shopping
+
+9- How long have you been in this place?
+
+OO <smin
+
+OC) 5-15min
+
+(15-30min CO 30-1h
+
+C] >1b
+
+10- Where have you been in the last (15min-30min) before visiting this place?
+
+(Joutdoor in the sun
+
+(J Outdoor in the shade | Indoor with AC
+
+i Indoor without AC
+
+11- What activity have you done in the last (15min-30min)?
+
+(JSeating
+
+(Standing relaxed
+
+CD Walking
+
+(Co Other...
+
+12- What measure would you take if you feel too hot in this place?
+
+(_]Move to shade
+
+(J Drink beverages
+
+CD Reduce clothing
+
+(Nothing/leave the place
+
+Section two
+
+1- How do you feel in this place (currently)?
+
+C) cold
+
+Cicool
+
+D Slightly cool
+
+(neutral
+
+oO Slightly warm
+
+(warm
+
+Cnot
+
+2- Would you rate your thermal satisfaction please?
+
+(Very satisfied
+
+(J Satisfied
+
+(CC Slightly satisfied [Neutral [_] Slightly dissatisfied [—) Dissatisfied
+
+L] Very Dissatisfied
+
+Section three
+
+1- Do you have any health problems or chronicle diseases?
+
+o Yes
+
+Ono
+
+2- Were you infected by the COVID-19?
+
+0 Yes
+
+(J No
+
+3. Did curfew time affected your usage and attendance in this place?
+
+OO Yes
+
+(J No
+
+4- Did social
+
+3
+
+your
+
+activities in this place?
+
+CD Yes
+
+(0 No
+
+5. Do you feel thermally comfortable wearing face mask in this place?
+
+0 Yes
+
+0 No
+
+Fig. $1. Questionnaire survey used to collect data during the survey days.
+
+Appendix B. Multiple regression analysis
+
+Table B.1
+
+Multiple linear regression results between microclimate variables and thermal sensation votes
+
+R
+
+R Square
+
+Adjusted R Square
+
+Std. Error of the Estimate
+
+R Square Change
+
+F Change
+
+df1
+
+df2
+
+Sig. F Change
+
+Durbin- Watson
+
+0.863*
+
+0.744
+
+0.740
+
+0.515
+
+0.744
+
+180.953
+
+4
+
+249
+
+0.000
+
+1.552
+
+@, Predictors: Ta, Tmrt, Rh, Va.
+
+13

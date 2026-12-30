@@ -1,0 +1,1522 @@
+[
+  {
+    "stem": "KS9Q7E4P-image1",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 253,
+        "mean_confidence": 34.66,
+        "low_confidence_tokens": 204,
+        "text": "ocr/KS9Q7E4P-image1-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 357,
+        "mean_confidence": 55.15,
+        "low_confidence_tokens": 175,
+        "text": "ocr/KS9Q7E4P-image1-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "KS9Q7E4P-image2",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 274,
+        "mean_confidence": 44.95,
+        "low_confidence_tokens": 173,
+        "text": "ocr/KS9Q7E4P-image2-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 262,
+        "mean_confidence": 50.48,
+        "low_confidence_tokens": 143,
+        "text": "ocr/KS9Q7E4P-image2-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "B2IM6DEP-GRBPRGFB-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 382,
+        "mean_confidence": 88.66,
+        "low_confidence_tokens": 38,
+        "text": "ocr/B2IM6DEP-GRBPRGFB-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 399,
+        "mean_confidence": 94.91,
+        "low_confidence_tokens": 4,
+        "text": "ocr/B2IM6DEP-GRBPRGFB-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "A62F8D7S-RMME4ITC-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 481,
+        "mean_confidence": 92.34,
+        "low_confidence_tokens": 22,
+        "text": "ocr/A62F8D7S-RMME4ITC-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 534,
+        "mean_confidence": 90.4,
+        "low_confidence_tokens": 34,
+        "text": "ocr/A62F8D7S-RMME4ITC-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "JZ6MMJE2-8E8CBTQ6-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 550,
+        "mean_confidence": 89.61,
+        "low_confidence_tokens": 42,
+        "text": "ocr/JZ6MMJE2-8E8CBTQ6-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 550,
+        "mean_confidence": 90.7,
+        "low_confidence_tokens": 38,
+        "text": "ocr/JZ6MMJE2-8E8CBTQ6-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "IGG4EA8G-9EBYTTCI-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 678,
+        "mean_confidence": 93.35,
+        "low_confidence_tokens": 21,
+        "text": "ocr/IGG4EA8G-9EBYTTCI-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 676,
+        "mean_confidence": 93.47,
+        "low_confidence_tokens": 18,
+        "text": "ocr/IGG4EA8G-9EBYTTCI-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "L36BH58M-JJLN297J-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 412,
+        "mean_confidence": 93.88,
+        "low_confidence_tokens": 8,
+        "text": "ocr/L36BH58M-JJLN297J-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 401,
+        "mean_confidence": 95.23,
+        "low_confidence_tokens": 4,
+        "text": "ocr/L36BH58M-JJLN297J-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "L36BH58M-JJLN297J-p7",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 993,
+        "mean_confidence": 95.36,
+        "low_confidence_tokens": 5,
+        "text": "ocr/L36BH58M-JJLN297J-p7-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 991,
+        "mean_confidence": 95.6,
+        "low_confidence_tokens": 3,
+        "text": "ocr/L36BH58M-JJLN297J-p7-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "V4LYLRC6-3KFVA3VN-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 263,
+        "mean_confidence": 48.98,
+        "low_confidence_tokens": 147,
+        "text": "ocr/V4LYLRC6-3KFVA3VN-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 270,
+        "mean_confidence": 51.7,
+        "low_confidence_tokens": 148,
+        "text": "ocr/V4LYLRC6-3KFVA3VN-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "KNMHEVS8-6EYHXRYW-p20",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 353,
+        "mean_confidence": 82.25,
+        "low_confidence_tokens": 51,
+        "text": "ocr/KNMHEVS8-6EYHXRYW-p20-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 356,
+        "mean_confidence": 83.33,
+        "low_confidence_tokens": 48,
+        "text": "ocr/KNMHEVS8-6EYHXRYW-p20-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "QIJ4G3DE-DYCBK89C-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 849,
+        "mean_confidence": 91.71,
+        "low_confidence_tokens": 46,
+        "text": "ocr/QIJ4G3DE-DYCBK89C-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 843,
+        "mean_confidence": 91.38,
+        "low_confidence_tokens": 48,
+        "text": "ocr/QIJ4G3DE-DYCBK89C-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "QIJ4G3DE-DYCBK89C-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 778,
+        "mean_confidence": 90.21,
+        "low_confidence_tokens": 63,
+        "text": "ocr/QIJ4G3DE-DYCBK89C-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 774,
+        "mean_confidence": 90.41,
+        "low_confidence_tokens": 55,
+        "text": "ocr/QIJ4G3DE-DYCBK89C-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "3YEBNH4R-PRQBR7W7-p7",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 507,
+        "mean_confidence": 82.47,
+        "low_confidence_tokens": 89,
+        "text": "ocr/3YEBNH4R-PRQBR7W7-p7-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 509,
+        "mean_confidence": 89.55,
+        "low_confidence_tokens": 32,
+        "text": "ocr/3YEBNH4R-PRQBR7W7-p7-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "YA4ANBW5-EPUWNWRS-p17",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 1154,
+        "mean_confidence": 93.54,
+        "low_confidence_tokens": 24,
+        "text": "ocr/YA4ANBW5-EPUWNWRS-p17-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 1143,
+        "mean_confidence": 94.46,
+        "low_confidence_tokens": 12,
+        "text": "ocr/YA4ANBW5-EPUWNWRS-p17-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "NUCF9HM4-YFBCZIX6-p14",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 541,
+        "mean_confidence": 92.76,
+        "low_confidence_tokens": 23,
+        "text": "ocr/NUCF9HM4-YFBCZIX6-p14-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 526,
+        "mean_confidence": 95.51,
+        "low_confidence_tokens": 3,
+        "text": "ocr/NUCF9HM4-YFBCZIX6-p14-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "NUCF9HM4-YFBCZIX6-p15",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 170,
+        "mean_confidence": 83.9,
+        "low_confidence_tokens": 25,
+        "text": "ocr/NUCF9HM4-YFBCZIX6-p15-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 344,
+        "mean_confidence": 84.84,
+        "low_confidence_tokens": 49,
+        "text": "ocr/NUCF9HM4-YFBCZIX6-p15-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "V5E54HRQ-QHNTJNSD-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 188,
+        "mean_confidence": 66.14,
+        "low_confidence_tokens": 69,
+        "text": "ocr/V5E54HRQ-QHNTJNSD-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 315,
+        "mean_confidence": 75.85,
+        "low_confidence_tokens": 78,
+        "text": "ocr/V5E54HRQ-QHNTJNSD-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "CQI7SZB4-9QKYB6Y8-p17",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 237,
+        "mean_confidence": 87.68,
+        "low_confidence_tokens": 28,
+        "text": "ocr/CQI7SZB4-9QKYB6Y8-p17-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 237,
+        "mean_confidence": 87.37,
+        "low_confidence_tokens": 29,
+        "text": "ocr/CQI7SZB4-9QKYB6Y8-p17-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "NFQMQDD9-K4V9BNE5-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 428,
+        "mean_confidence": 88.27,
+        "low_confidence_tokens": 40,
+        "text": "ocr/NFQMQDD9-K4V9BNE5-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 437,
+        "mean_confidence": 90.76,
+        "low_confidence_tokens": 24,
+        "text": "ocr/NFQMQDD9-K4V9BNE5-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XVYZA4G3-XF8VUZNW-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 529,
+        "mean_confidence": 91.43,
+        "low_confidence_tokens": 28,
+        "text": "ocr/XVYZA4G3-XF8VUZNW-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 510,
+        "mean_confidence": 94.04,
+        "low_confidence_tokens": 12,
+        "text": "ocr/XVYZA4G3-XF8VUZNW-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "M3QDAIJD-NIYH22LY-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 334,
+        "mean_confidence": 70.96,
+        "low_confidence_tokens": 92,
+        "text": "ocr/M3QDAIJD-NIYH22LY-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 298,
+        "mean_confidence": 80.63,
+        "low_confidence_tokens": 48,
+        "text": "ocr/M3QDAIJD-NIYH22LY-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "LXTM3BQY-FKKJ948X-p3",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 417,
+        "mean_confidence": 89.18,
+        "low_confidence_tokens": 36,
+        "text": "ocr/LXTM3BQY-FKKJ948X-p3-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 445,
+        "mean_confidence": 91.24,
+        "low_confidence_tokens": 25,
+        "text": "ocr/LXTM3BQY-FKKJ948X-p3-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "DLE68VCC-A4ZMRXKY-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 286,
+        "mean_confidence": 85.4,
+        "low_confidence_tokens": 33,
+        "text": "ocr/DLE68VCC-A4ZMRXKY-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 298,
+        "mean_confidence": 87.14,
+        "low_confidence_tokens": 29,
+        "text": "ocr/DLE68VCC-A4ZMRXKY-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "GWB283AN-LS8FJSCG-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 263,
+        "mean_confidence": 78.59,
+        "low_confidence_tokens": 61,
+        "text": "ocr/GWB283AN-LS8FJSCG-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 223,
+        "mean_confidence": 89.74,
+        "low_confidence_tokens": 16,
+        "text": "ocr/GWB283AN-LS8FJSCG-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "PJB2LSFL-H7IHTWM5-p15",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 756,
+        "mean_confidence": 77.21,
+        "low_confidence_tokens": 183,
+        "text": "ocr/PJB2LSFL-H7IHTWM5-p15-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 690,
+        "mean_confidence": 82.0,
+        "low_confidence_tokens": 116,
+        "text": "ocr/PJB2LSFL-H7IHTWM5-p15-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "GV8ZSGQL-QGDZAQ4N-p14",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 268,
+        "mean_confidence": 82.13,
+        "low_confidence_tokens": 47,
+        "text": "ocr/GV8ZSGQL-QGDZAQ4N-p14-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 288,
+        "mean_confidence": 82.93,
+        "low_confidence_tokens": 46,
+        "text": "ocr/GV8ZSGQL-QGDZAQ4N-p14-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "DLMGBCJP-X8VYND7S-p11",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 465,
+        "mean_confidence": 88.46,
+        "low_confidence_tokens": 45,
+        "text": "ocr/DLMGBCJP-X8VYND7S-p11-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 455,
+        "mean_confidence": 88.58,
+        "low_confidence_tokens": 44,
+        "text": "ocr/DLMGBCJP-X8VYND7S-p11-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "UCA28PGZ-B3BSLGPL-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 494,
+        "mean_confidence": 72.64,
+        "low_confidence_tokens": 135,
+        "text": "ocr/UCA28PGZ-B3BSLGPL-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 393,
+        "mean_confidence": 77.19,
+        "low_confidence_tokens": 91,
+        "text": "ocr/UCA28PGZ-B3BSLGPL-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "ARWBQYRG-TJFUMSDT-p16",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 587,
+        "mean_confidence": 95.31,
+        "low_confidence_tokens": 4,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p16-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 537,
+        "mean_confidence": 95.71,
+        "low_confidence_tokens": 3,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p16-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "ARWBQYRG-TJFUMSDT-p17",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 558,
+        "mean_confidence": 90.18,
+        "low_confidence_tokens": 49,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p17-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 549,
+        "mean_confidence": 91.34,
+        "low_confidence_tokens": 20,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p17-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "ARWBQYRG-TJFUMSDT-p18",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 526,
+        "mean_confidence": 95.05,
+        "low_confidence_tokens": 5,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p18-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 520,
+        "mean_confidence": 95.49,
+        "low_confidence_tokens": 2,
+        "text": "ocr/ARWBQYRG-TJFUMSDT-p18-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "X2HIMTTW-2I594K97-p15",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 577,
+        "mean_confidence": 87.89,
+        "low_confidence_tokens": 54,
+        "text": "ocr/X2HIMTTW-2I594K97-p15-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 576,
+        "mean_confidence": 88.04,
+        "low_confidence_tokens": 53,
+        "text": "ocr/X2HIMTTW-2I594K97-p15-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "PDXNPVZY-3XIX5M3T-p17",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 796,
+        "mean_confidence": 95.9,
+        "low_confidence_tokens": 0,
+        "text": "ocr/PDXNPVZY-3XIX5M3T-p17-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 796,
+        "mean_confidence": 95.91,
+        "low_confidence_tokens": 0,
+        "text": "ocr/PDXNPVZY-3XIX5M3T-p17-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "PDXNPVZY-3XIX5M3T-p18",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 331,
+        "mean_confidence": 73.95,
+        "low_confidence_tokens": 87,
+        "text": "ocr/PDXNPVZY-3XIX5M3T-p18-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 337,
+        "mean_confidence": 83.57,
+        "low_confidence_tokens": 55,
+        "text": "ocr/PDXNPVZY-3XIX5M3T-p18-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "NE3BD523-DH8VTA8F-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 997,
+        "mean_confidence": 90.91,
+        "low_confidence_tokens": 67,
+        "text": "ocr/NE3BD523-DH8VTA8F-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 953,
+        "mean_confidence": 93.88,
+        "low_confidence_tokens": 28,
+        "text": "ocr/NE3BD523-DH8VTA8F-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "IKB6U5XZ-NT7SNTR6-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 336,
+        "mean_confidence": 92.53,
+        "low_confidence_tokens": 13,
+        "text": "ocr/IKB6U5XZ-NT7SNTR6-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 333,
+        "mean_confidence": 94.61,
+        "low_confidence_tokens": 3,
+        "text": "ocr/IKB6U5XZ-NT7SNTR6-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "LVTFCN9Z-UPBV6JAX-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 728,
+        "mean_confidence": 82.52,
+        "low_confidence_tokens": 121,
+        "text": "ocr/LVTFCN9Z-UPBV6JAX-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 630,
+        "mean_confidence": 90.39,
+        "low_confidence_tokens": 40,
+        "text": "ocr/LVTFCN9Z-UPBV6JAX-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XD6VK9K3-SHK4VZQK-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 605,
+        "mean_confidence": 87.86,
+        "low_confidence_tokens": 48,
+        "text": "ocr/XD6VK9K3-SHK4VZQK-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 592,
+        "mean_confidence": 91.66,
+        "low_confidence_tokens": 25,
+        "text": "ocr/XD6VK9K3-SHK4VZQK-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "UK8GPTH2-RL5G9EPA-p9",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 263,
+        "mean_confidence": 70.58,
+        "low_confidence_tokens": 91,
+        "text": "ocr/UK8GPTH2-RL5G9EPA-p9-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 243,
+        "mean_confidence": 73.21,
+        "low_confidence_tokens": 78,
+        "text": "ocr/UK8GPTH2-RL5G9EPA-p9-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "UK8GPTH2-RL5G9EPA-p10",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 223,
+        "mean_confidence": 83.05,
+        "low_confidence_tokens": 37,
+        "text": "ocr/UK8GPTH2-RL5G9EPA-p10-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 213,
+        "mean_confidence": 84.13,
+        "low_confidence_tokens": 35,
+        "text": "ocr/UK8GPTH2-RL5G9EPA-p10-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAFTYKTR-MWJ2GADP-p1",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 246,
+        "mean_confidence": 77.18,
+        "low_confidence_tokens": 57,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p1-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 290,
+        "mean_confidence": 76.63,
+        "low_confidence_tokens": 69,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p1-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAFTYKTR-MWJ2GADP-p2",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 178,
+        "mean_confidence": 77.08,
+        "low_confidence_tokens": 42,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p2-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 195,
+        "mean_confidence": 81.9,
+        "low_confidence_tokens": 35,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p2-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAFTYKTR-MWJ2GADP-p3",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 236,
+        "mean_confidence": 83.55,
+        "low_confidence_tokens": 36,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p3-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 247,
+        "mean_confidence": 91.54,
+        "low_confidence_tokens": 10,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p3-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAFTYKTR-MWJ2GADP-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 46,
+        "mean_confidence": 85.39,
+        "low_confidence_tokens": 6,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 45,
+        "mean_confidence": 94.47,
+        "low_confidence_tokens": 0,
+        "text": "ocr/XAFTYKTR-MWJ2GADP-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "T9W5V9HG-image55",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 158,
+        "mean_confidence": 41.89,
+        "low_confidence_tokens": 103,
+        "text": "ocr/T9W5V9HG-image55-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 233,
+        "mean_confidence": 54.64,
+        "low_confidence_tokens": 112,
+        "text": "ocr/T9W5V9HG-image55-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "YDVVCGZX-S3D7S5CZ-p3",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 883,
+        "mean_confidence": 87.99,
+        "low_confidence_tokens": 90,
+        "text": "ocr/YDVVCGZX-S3D7S5CZ-p3-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 822,
+        "mean_confidence": 93.22,
+        "low_confidence_tokens": 30,
+        "text": "ocr/YDVVCGZX-S3D7S5CZ-p3-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "YDVVCGZX-S3D7S5CZ-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 1119,
+        "mean_confidence": 87.04,
+        "low_confidence_tokens": 121,
+        "text": "ocr/YDVVCGZX-S3D7S5CZ-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 1016,
+        "mean_confidence": 94.3,
+        "low_confidence_tokens": 18,
+        "text": "ocr/YDVVCGZX-S3D7S5CZ-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "SHNGCXEE-BRI2TJPQ-p3",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 707,
+        "mean_confidence": 93.88,
+        "low_confidence_tokens": 18,
+        "text": "ocr/SHNGCXEE-BRI2TJPQ-p3-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 703,
+        "mean_confidence": 95.66,
+        "low_confidence_tokens": 4,
+        "text": "ocr/SHNGCXEE-BRI2TJPQ-p3-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "ZHC3RAQL-8NCJNADQ-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 764,
+        "mean_confidence": 76.3,
+        "low_confidence_tokens": 209,
+        "text": "ocr/ZHC3RAQL-8NCJNADQ-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 687,
+        "mean_confidence": 95.11,
+        "low_confidence_tokens": 9,
+        "text": "ocr/ZHC3RAQL-8NCJNADQ-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "ZHC3RAQL-8NCJNADQ-p8",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 559,
+        "mean_confidence": 84.06,
+        "low_confidence_tokens": 82,
+        "text": "ocr/ZHC3RAQL-8NCJNADQ-p8-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 547,
+        "mean_confidence": 94.96,
+        "low_confidence_tokens": 6,
+        "text": "ocr/ZHC3RAQL-8NCJNADQ-p8-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "Q8KKBM33-S7TYJC4X-p13",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 428,
+        "mean_confidence": 79.37,
+        "low_confidence_tokens": 93,
+        "text": "ocr/Q8KKBM33-S7TYJC4X-p13-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 427,
+        "mean_confidence": 80.61,
+        "low_confidence_tokens": 83,
+        "text": "ocr/Q8KKBM33-S7TYJC4X-p13-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "N6KIE29K-QCSELPSD-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 472,
+        "mean_confidence": 84.76,
+        "low_confidence_tokens": 62,
+        "text": "ocr/N6KIE29K-QCSELPSD-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 471,
+        "mean_confidence": 86.54,
+        "low_confidence_tokens": 48,
+        "text": "ocr/N6KIE29K-QCSELPSD-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "FLT3RHNW-JU95WWA9-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 882,
+        "mean_confidence": 79.19,
+        "low_confidence_tokens": 188,
+        "text": "ocr/FLT3RHNW-JU95WWA9-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 847,
+        "mean_confidence": 89.69,
+        "low_confidence_tokens": 60,
+        "text": "ocr/FLT3RHNW-JU95WWA9-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "UIWKUGWW-BXZFAW34-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 902,
+        "mean_confidence": 81.02,
+        "low_confidence_tokens": 179,
+        "text": "ocr/UIWKUGWW-BXZFAW34-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 742,
+        "mean_confidence": 91.7,
+        "low_confidence_tokens": 42,
+        "text": "ocr/UIWKUGWW-BXZFAW34-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "FWIPXB9T-TWPK5BNU-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 604,
+        "mean_confidence": 74.9,
+        "low_confidence_tokens": 143,
+        "text": "ocr/FWIPXB9T-TWPK5BNU-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 456,
+        "mean_confidence": 68.99,
+        "low_confidence_tokens": 147,
+        "text": "ocr/FWIPXB9T-TWPK5BNU-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "FHQ3AUJ7-8XUE6ZL6-p9",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 494,
+        "mean_confidence": 93.9,
+        "low_confidence_tokens": 13,
+        "text": "ocr/FHQ3AUJ7-8XUE6ZL6-p9-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 485,
+        "mean_confidence": 94.4,
+        "low_confidence_tokens": 10,
+        "text": "ocr/FHQ3AUJ7-8XUE6ZL6-p9-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "MES3FGQF-image1",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 398,
+        "mean_confidence": 84.84,
+        "low_confidence_tokens": 52,
+        "text": "ocr/MES3FGQF-image1-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 420,
+        "mean_confidence": 91.94,
+        "low_confidence_tokens": 22,
+        "text": "ocr/MES3FGQF-image1-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "QKMDGZCD-GG3NB5MM-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 768,
+        "mean_confidence": 92.53,
+        "low_confidence_tokens": 33,
+        "text": "ocr/QKMDGZCD-GG3NB5MM-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 751,
+        "mean_confidence": 95.36,
+        "low_confidence_tokens": 7,
+        "text": "ocr/QKMDGZCD-GG3NB5MM-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "QTSARLNB-X5R3VKLJ-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 511,
+        "mean_confidence": 85.95,
+        "low_confidence_tokens": 57,
+        "text": "ocr/QTSARLNB-X5R3VKLJ-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 466,
+        "mean_confidence": 91.85,
+        "low_confidence_tokens": 20,
+        "text": "ocr/QTSARLNB-X5R3VKLJ-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "32D8Q5SH-6N25LHX2-p18",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 1049,
+        "mean_confidence": 94.36,
+        "low_confidence_tokens": 18,
+        "text": "ocr/32D8Q5SH-6N25LHX2-p18-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 1030,
+        "mean_confidence": 94.98,
+        "low_confidence_tokens": 12,
+        "text": "ocr/32D8Q5SH-6N25LHX2-p18-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "N7YM6PD7-URJ9GEAX-p12",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 260,
+        "mean_confidence": 80.68,
+        "low_confidence_tokens": 45,
+        "text": "ocr/N7YM6PD7-URJ9GEAX-p12-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 260,
+        "mean_confidence": 82.52,
+        "low_confidence_tokens": 38,
+        "text": "ocr/N7YM6PD7-URJ9GEAX-p12-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "N7YM6PD7-URJ9GEAX-p13",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 166,
+        "mean_confidence": 91.0,
+        "low_confidence_tokens": 10,
+        "text": "ocr/N7YM6PD7-URJ9GEAX-p13-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 292,
+        "mean_confidence": 63.31,
+        "low_confidence_tokens": 131,
+        "text": "ocr/N7YM6PD7-URJ9GEAX-p13-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "M7BHCHPC-B2TPHZA3-p20",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 852,
+        "mean_confidence": 92.5,
+        "low_confidence_tokens": 28,
+        "text": "ocr/M7BHCHPC-B2TPHZA3-p20-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 829,
+        "mean_confidence": 94.62,
+        "low_confidence_tokens": 7,
+        "text": "ocr/M7BHCHPC-B2TPHZA3-p20-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XLQJEM3W-X7YNBLXR-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 606,
+        "mean_confidence": 91.86,
+        "low_confidence_tokens": 30,
+        "text": "ocr/XLQJEM3W-X7YNBLXR-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 616,
+        "mean_confidence": 93.75,
+        "low_confidence_tokens": 16,
+        "text": "ocr/XLQJEM3W-X7YNBLXR-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "K22ZCYRE-XSL38UJV-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 354,
+        "mean_confidence": 89.01,
+        "low_confidence_tokens": 29,
+        "text": "ocr/K22ZCYRE-XSL38UJV-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 483,
+        "mean_confidence": 76.58,
+        "low_confidence_tokens": 120,
+        "text": "ocr/K22ZCYRE-XSL38UJV-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "2FYB6QCC-25M5IWMZ-p7",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 489,
+        "mean_confidence": 84.94,
+        "low_confidence_tokens": 71,
+        "text": "ocr/2FYB6QCC-25M5IWMZ-p7-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 471,
+        "mean_confidence": 87.87,
+        "low_confidence_tokens": 46,
+        "text": "ocr/2FYB6QCC-25M5IWMZ-p7-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "R25P482S-8RHMZXDY-p7",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 394,
+        "mean_confidence": 77.14,
+        "low_confidence_tokens": 97,
+        "text": "ocr/R25P482S-8RHMZXDY-p7-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 325,
+        "mean_confidence": 82.91,
+        "low_confidence_tokens": 53,
+        "text": "ocr/R25P482S-8RHMZXDY-p7-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "5U2TNVMD-QQLT2YMG-p13",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 1347,
+        "mean_confidence": 86.89,
+        "low_confidence_tokens": 139,
+        "text": "ocr/5U2TNVMD-QQLT2YMG-p13-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 1230,
+        "mean_confidence": 94.3,
+        "low_confidence_tokens": 14,
+        "text": "ocr/5U2TNVMD-QQLT2YMG-p13-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "BFVKR4WF-3B5H9QYF-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 736,
+        "mean_confidence": 94.32,
+        "low_confidence_tokens": 9,
+        "text": "ocr/BFVKR4WF-3B5H9QYF-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 726,
+        "mean_confidence": 94.89,
+        "low_confidence_tokens": 4,
+        "text": "ocr/BFVKR4WF-3B5H9QYF-p5-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAHVYPMQ-C9BIWIVK-p20",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 306,
+        "mean_confidence": 70.66,
+        "low_confidence_tokens": 91,
+        "text": "ocr/XAHVYPMQ-C9BIWIVK-p20-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 225,
+        "mean_confidence": 84.88,
+        "low_confidence_tokens": 26,
+        "text": "ocr/XAHVYPMQ-C9BIWIVK-p20-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "XAHVYPMQ-C9BIWIVK-p21",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 523,
+        "mean_confidence": 85.68,
+        "low_confidence_tokens": 76,
+        "text": "ocr/XAHVYPMQ-C9BIWIVK-p21-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 538,
+        "mean_confidence": 87.66,
+        "low_confidence_tokens": 62,
+        "text": "ocr/XAHVYPMQ-C9BIWIVK-p21-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "NTXF2JYZ-54RLBZ86-p4",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 272,
+        "mean_confidence": 90.49,
+        "low_confidence_tokens": 17,
+        "text": "ocr/NTXF2JYZ-54RLBZ86-p4-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 275,
+        "mean_confidence": 94.35,
+        "low_confidence_tokens": 2,
+        "text": "ocr/NTXF2JYZ-54RLBZ86-p4-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "X9W76WKA-NV2TUHE3-p7",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 243,
+        "mean_confidence": 80.4,
+        "low_confidence_tokens": 42,
+        "text": "ocr/X9W76WKA-NV2TUHE3-p7-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 258,
+        "mean_confidence": 87.4,
+        "low_confidence_tokens": 27,
+        "text": "ocr/X9W76WKA-NV2TUHE3-p7-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "KGNEW4RS-image3",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 96,
+        "mean_confidence": 64.14,
+        "low_confidence_tokens": 36,
+        "text": "ocr/KGNEW4RS-image3-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 72,
+        "mean_confidence": 74.6,
+        "low_confidence_tokens": 18,
+        "text": "ocr/KGNEW4RS-image3-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "GTDJZRWB-YJ68LGBW-p27",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 412,
+        "mean_confidence": 95.33,
+        "low_confidence_tokens": 2,
+        "text": "ocr/GTDJZRWB-YJ68LGBW-p27-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 412,
+        "mean_confidence": 95.36,
+        "low_confidence_tokens": 2,
+        "text": "ocr/GTDJZRWB-YJ68LGBW-p27-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "GTDJZRWB-YJ68LGBW-p28",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 457,
+        "mean_confidence": 77.42,
+        "low_confidence_tokens": 103,
+        "text": "ocr/GTDJZRWB-YJ68LGBW-p28-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 516,
+        "mean_confidence": 82.82,
+        "low_confidence_tokens": 88,
+        "text": "ocr/GTDJZRWB-YJ68LGBW-p28-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "KCN2BXUJ-WRKC5SP7-p16",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 328,
+        "mean_confidence": 77.74,
+        "low_confidence_tokens": 72,
+        "text": "ocr/KCN2BXUJ-WRKC5SP7-p16-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 318,
+        "mean_confidence": 82.4,
+        "low_confidence_tokens": 48,
+        "text": "ocr/KCN2BXUJ-WRKC5SP7-p16-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "L4CRHQIN-VDVDP9BK-p9",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 515,
+        "mean_confidence": 84.24,
+        "low_confidence_tokens": 78,
+        "text": "ocr/L4CRHQIN-VDVDP9BK-p9-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 533,
+        "mean_confidence": 85.42,
+        "low_confidence_tokens": 74,
+        "text": "ocr/L4CRHQIN-VDVDP9BK-p9-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "GRYPZX57-G2LCWNVG-p6",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 439,
+        "mean_confidence": 90.99,
+        "low_confidence_tokens": 22,
+        "text": "ocr/GRYPZX57-G2LCWNVG-p6-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 425,
+        "mean_confidence": 92.35,
+        "low_confidence_tokens": 15,
+        "text": "ocr/GRYPZX57-G2LCWNVG-p6-psm11.txt"
+      }
+    ]
+  },
+  {
+    "stem": "8IIMRKJE-RRWBY92U-p5",
+    "runs": [
+      {
+        "psm": 6,
+        "token_count": 562,
+        "mean_confidence": 91.1,
+        "low_confidence_tokens": 32,
+        "text": "ocr/8IIMRKJE-RRWBY92U-p5-psm6.txt"
+      },
+      {
+        "psm": 11,
+        "token_count": 559,
+        "mean_confidence": 90.9,
+        "low_confidence_tokens": 39,
+        "text": "ocr/8IIMRKJE-RRWBY92U-p5-psm11.txt"
+      }
+    ]
+  }
+]

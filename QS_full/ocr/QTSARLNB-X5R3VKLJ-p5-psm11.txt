@@ -1,0 +1,213 @@
+J. Wang et al.
+
+Building and Environment 290 (2026) 114180
+
+Table 3
+
+Questionnaire.
+
+Thermal perception
+
+Thermal sensation vote (TSV)
+
+—3 Cold
+
+—2 Cool
+
+—1 Slightly cool
+
+0 Neutral
+
+1 Slightly warm
+
+2 Warm
+
+3 Hot
+
+Thermal comfort vote (TCV)
+
+1 Very uncomfortable
+
+2 Uncomfortable
+
+3 Just so so
+
+4 Comfortable
+
+5 Very comfortable
+
+Basic information of participants
+
+Age:
+
+Gender:
+
+Height:
+
+Weight:
+
+Activity:
+
+Description of the clothing:
+
+MST — 32.8
+
+Microclimate data: 7., 7,
+
+@
+
+mrt
+
+RH ,v
+
+Heavy — level activity: TSV; =
+
+1.59
+
+(6)
+
+Personal information: Weight, height, age, sex, clothing level
+
+2.4. Full capacity utilization and effective usage rate
+
+JOS-3 thermoregulation model
+
+(Takahashi et.al, 2021)
+
+The POS usage rate is represented by Full Capacity Utilization (FCU)
+
+developed in the previous study [5]. FCU represents a theoretical
+
+maximum attendance in a POS per day and can be calculated using Eq.
+
+Mean skin temperature (MST)
+
+(7).
+
+Full Capacity Utilization (FCU) = (Fros x Nregion) X Opos
+
+(7)
+
+Linear regression between MST
+
+where, Fpog is the daily frequency at which people visit different types of
+
+and TSV (Wang & Hu, 2016)
+
+POS each day; Nregion represents the number of residents that the area of
+
+the POS is expected to serve based on the initial planning by the urban
+
+Theoretical TSV (TSV)
+
+planning department, according to the designated type of the area.; opos
+
+denotes the ratio of the observed POS area to the total non-constructed
+
+Fig. 3. Process of theoretical TSV(TSV7) prediction.
+
+area of the study area. The calculation of each item is introduced as
+
+follows.
+
+Fig. 4 illustrates the average monthly visit frequency per person in
+
+proposed by Wang & Hu [30] is chosen for the discussion of the rela-
+
+tionship between MST and TSVy.
+
+different age groups based on a 3604-questionnaire survey (Li, 2018).
+
+Accordingly, Fpos for the POS in LHg was calculated as (6.7 + 4.1 + 3.1
+
+MST — 32.3
+
+Light — level activity : TSV; =
+
+(4)
+
++ 2.5 + 2.3) / 30, and Fpos for the POS in JV» is calculated as (0.5 + 0.9
+
+0.69
+
++ 0.6 + 0.7 + 1.5) / 30. Nregion for LHg is assumed to be 21,400, the total
+
+population of LHg based on the Hong Kong Housing Authority de-
+
+MST — 30.7
+
+Normal — level activity: TSV; =
+
+0.86
+
+G)
+
+mographic data. According to the Hong Kong Planning Standards and
+
+Guidelines, there should be 600,000 m? of urban green space for every
+
+Age @ 16-29
+
+30-39
+
+© 40-49
+
+50-59
+
+60-70+
+
+«
+
+x3
+
+so
+
+sas
+
+|
+
+alm
+
+|
+
+Small
+
+Medium or
+
+LCSD sports
+
+Shopping
+
+Seaside or
+
+Informal rest
+
+POS in public
+
+POS in private
+
+amysement
+
+large park
+
+facilities
+
+mall plaza
+
+riverside
+
+area
+
+housing estate
+
+housing estate
+
+park and rest
+
+area
+
+promenade
+
+POS type
+
+Fig. 4. POS visiting frequency of the surveyed 3604 residents in Hong Kong [2].

@@ -1,0 +1,25 @@
+716                                                        D. Lai et al. / Energy and Buildings 68 (2014) 713–720
+
+
+
+
+
+                                                            Fig. 3. Selected part of the questionnaire used in this study.
+
+
+
+
+Table 2
+Microclimatic conditions as measured during the interviews.
+
+  Season                               Ta (◦C)                   RH (%)                    G (W/m2)                    V (m/s)
+
+                                   Park          Square           Park          Square           Park            Square           Park          Square
+
+ Summer       Mean           29.3           27.8              63.8           69.8               97.1             38.5             0.9             0.8
+                 Max.            36.1           34.7              83.6           86.6             659.4             79.4             1.7             2.8
+                   Min.            18.3           18.0              44.6           49.1                 0.6               0.6             0.2             0.0
+
+ Autumn        Mean           21.5           22.5              56.0           59.5             199.9           259.8             0.7             0.7
+                 Max.            25.7           24.8              91.5           87.6             598.1           513.1             1.5             1.7
+                   Min.            17.1           17.8              37.8           49.7                 0.6               4.4             0.0             0.0

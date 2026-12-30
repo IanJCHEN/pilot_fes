@@ -1,0 +1,39 @@
+{
+  "validated_at": "2026-12-30T12:25:51.878117+00:00",
+  "counts": {
+    "paper_overview": 66,
+    "categories": 8,
+    "evidence": 86,
+    "fieldwork_campaigns": 68,
+    "instruments": 71,
+    "metadata": 10,
+    "papers": 66,
+    "quality_issues": 40,
+    "question_categories": 1479,
+    "questionnaire_items": 1458,
+    "questions": 1458,
+    "response_options": 5398,
+    "source_documents": 73,
+    "study_context": 66,
+    "study_field_provenance": 660,
+    "study_sites": 101,
+    "survey_time_windows": 67
+  },
+  "checks": {
+    "sqlite_integrity": true,
+    "foreign_keys": true,
+    "all_66_papers": true,
+    "source_digests": true,
+    "evidence_paths": true,
+    "calendar_precision": true,
+    "calendar_years_from_fieldwork_description": true,
+    "site_count_units_present": true,
+    "question_option_order_contiguous": true,
+    "missing_options_flagged": true,
+    "scale_lengths": true,
+    "csv_roundtrip": true,
+    "excel_dimensions_headers": true,
+    "nested_json_roundtrip": true
+  },
+  "accuracy_validation": "Structural and regression checks. Independent source transcription accuracy remains unmeasured."
+}

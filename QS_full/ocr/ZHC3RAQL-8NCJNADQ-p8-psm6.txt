@@ -1,0 +1,56 @@
+76 Int J Biometeorol (2007) 52:69-84
+Table 5 The questionnaire (part 2)
+19. At this moment, how do you feel the weather parameters in this area?
+|_a. Temperature |b. Humidity | _¢.Solarradiation | d. Wind _|
+Cold/cool _ | |Dry S| | Gloomy | | Nowind |
+[Warm/pleasant | [Neutral | | Pleasant___| | Pleasant |_|
+Hot | [Humid || Sunisalittle strong | | Windy |
+|Veryhot_ |__| Veryhumid |_| Sunistoostrong |__| Very windy |__|
+20. What is the most unpleasant
+|a. Temperature | Very uncomfortable |_|
+|b.Humidity | Uncomfortable |
+[¢.Solarradiation | Comfortable |__|
+\aWind Very Comfortable |
+je.None
+22. Do you think the climatic conditions would improve if:
+Much higher
+[a.Temperature | |
+[b.Humidity |
+je.Solarradiation [| |
+iaWind TT
+Questions concerning the perception of the meteorological conditions and of the overall comfort
+parameters depend upon others—for example, the assess- metabolic heat production (H=80 W m7). The assumption
+ment of air temperature depends on how solar radiation and _ of constant values of clo and H makes it possible to isolate
+wind force are perceived—and that, therefore, human the analysis of the atmospheric environment from the
+beings have a limited ability to separately perceive the — influence of personal variables. PET values were computed
+various meteorological elements. using Rayman software (Matzarakis et al. 2007). The
+Other questions sought to determine which weather application of PET in the context of Lisbon’s climate is
+parameter was perceived as most unpleasant by the discussed in detail in Andrade and Alcoforado (2007).
+respondents (Table 5, question 20) and how they would
+change the weather conditions in order to increase the level
+of comfort (Table 5, question 22). These questions were Results and discussion
+introduced because “perception” and “preference” have
+different meanings; the latter reflects the desire for ideal 91 interviews were carried out during the two field surveys,
+conditions, while the former reveals what people feel at the corresponding to about 10% of the total number of people
+moment, compared to the normal conditions for that time of
+the year (Stathopoulos et al. 2004).
+Data analysis
+parameters,
+. . . - clothing -time spent
+The answers to the questionnaire were analysed assuming - age in the place
+the possibility of a relationship between three groups of - gender _- health condition
+parameters (Fig. 5): (1) the personal characteristics of the General - activity - reasons to be
+interviewees; (2) the perception of comfort revealed by the 3 8 | conditions, - position in the place
+interviewees; (3) the atmospheric parameters measured a 8 T - others
+during the interview. The main focus was the relationship Silg¢e
+between the recorded atmospheric conditions and the level 5 32| HR
+of comfort stated by the individuals. In order to analyse this 5 2 . E K
+relationship, the ANOVA procedure was applied (Wilks OPiS Parameters
+1995). The thermal influence, resulting from the combina- Vv T,
+tion of the various atmospheric parameters, was analysed HR
+using the PET (Mayer and Héppe 1987; Héppe 1999; K
+Matzarakis et al. 1999), a thermo-physiological index based r
+on the model of the energy balance of the human body, m
+including all the relevant atmospheric variables and (1) Question 21 (2) Question 19,20 and 22 (3) Questions 1 to 18
+assuming constant levels of both clothing (0.9 clo) and Fig. 5 Relationships between parameters influencing climatic comfort
+a Springer

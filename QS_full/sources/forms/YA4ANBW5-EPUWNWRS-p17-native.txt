@@ -1,0 +1,80 @@
+T. Guo et al.                                                                                                                                    Building and Environment 294 (2026) 114385
+
+Declaration of competing interest                              Acknowledgements
+
+   The authors declare that they have no known competing financial       The authors would like to thank all the participants and coaches who
+interests or personal relationships that could have appeared to influence     took part in the survey and would like to thank Zhuzhou Wolf Totem FC
+the work reported in this paper.                                               for their support
+
+
+Appendix A. The survey questionnaire used in this study
+
+  Investigation time:                    Year                          month            Day
+                                       hours                             minutes              Bracelet number:
+  PhysiologicalTc:parameters:             ◦C                                                   Response time:    ms
+ How you feel about heat (single choice):
+ □ very hot      □ hot      □ a little hot    □ neutral   □ a little cold    □ cold       □ very cold
+  Your heat acceptability (single choice):
+ □ Acceptable   □ Not Acceptable
+  Your thermal comfort (single choice):
+ □ Comfortable                        □ Average   □ Uncomfortable
+  Your heat acclimatisation behaviours (which of the following behaviours would make you feel cooler) (ranked, 1 being the most desired, 7 being the least desired):
+ □ Drink water    □ Shading    □ Using the fan   □ Undress   □ Spray cooling             □ Ice cooling
+ □ Longer breaks ​
+
+
+
+Data availability                                                                 [18] T.K. Onuma, I.J.A. Callejas, L.C. Durante, Predicting thermal sensation votes with
+                                                                                                                  Artificial Neural Networks: insights from tropical outdoor surveys, Theor. Appl.
+                                                                                               Clim. 156 (3) (2025) 166.
+   The authors do not have permission to share data.                         [19] D. Teli, M.F. Jentsch, P.A. James, Naturally ventilated classrooms: an assessment of
+                                                                                                        existing comfort models for predicting the thermal sensation and preference of
+References                                                                            primary school children, Energy Build. 53 (2012) 166–182.                                                                                      [20]  L. Zhu, et al., From sight to sensation: understanding visual elements’ Impact on
+                                                                                           thermal comfort via computer vision and thermal voting, in: ASim Conference
+ [1] M. Santamouris, et al., On the impact of urban heat island and global warming on           2024, IBPSA-Asia, 2024.
+     the power demand and electricity consumption of buildings—A review, Energy        [21] M.D. Miller, et al., Differences between children and adults: implications for risk
+      Build. 98 (2015) 119–124.                                                               assessment at California EPA, Int. J. Toxicol. 21 (5) (2002) 403–418.
+ [2] K.K.-L. Lau, et al., Near-extreme summer meteorological data set for sub-tropical       [22] W. Chen, Y. Deng, B. Cao, An experimental study on the difference in thermal
+      climates, Build. Serv. Eng. Res. Technol. 38 (2) (2017) 197–208.                           comfort perception between preschool children and their parents, J. Build. Eng. 56
+ [3] Z. Xu, et al., Impact of ambient temperature on children's health: a systematic              (2022) 104723.
+      review, Environ. Res. 117 (2012) 120–131.                                         [23] Y. Li, et al., Developing thermal prediction models for children in outdoor
+ [4] L.E. McCurdy, et al., Using nature and outdoor activity to improve children's                environments, Sustain. Cities Soc. 111 (2024) 105574.
+      health, Curr. Probl. Pediatr. Adolesc. Health Care 40 (5) (2010) 102–117.             [24] Y. Jiang, et al., Developing a physiological-parameter-based thermal sensation
+ [5] C. Faurie, et al., Association between high temperature and heatwaves with heat-          model for warm-biased outdoor settings: the steady-state part, Sustain. Cities Soc.
+      related illnesses: a systematic review and meta-analysis, Sci. Total Environ. 852            118 (2025) 106020.
+     (2022) 158332.                                                                  [25]  S. Hao, et al., Skin temperature indexes to evaluate thermal sensation and cognitive
+ [6] T.P. Lin, R. De Dear, R.L. Hwang, Effect of thermal adaptation on seasonal outdoor           performance in hot environments, Build. Environ. 242 (2023) 110540.
+     thermal comfort, Int. J. Climatol. 31 (2) (2011) 302–312.                            [26] Y. Zhang, et al., An experimental investigation of the dynamic relationship
+ [7] Z. Fang, et al., Investigation into outdoor thermal comfort conditions by different           between weighted mean skin temperature and metabolic rate in outdoor pedestrian
+      seasonal field surveys in China, Guangzhou, Int. J. Biometeorol. 63 (10) (2019)                 activities, Build. Environ. 294 (2026) 114347.
+     1357–1368.                                                                      [27] T. Guo, et al., Thermal safety of indoor factory workers during summer in the
+ [8] Y. Li, et al., Assessing children's outdoor thermal comfort with facial expression               subtropics: a dynamic thermal indicator, Build. Environ. 277 (2025) 112918.
+      recognition: an efficient approach using machine learning, Build Environ. 258         [28] Tools, L. EPW Map Tool: TMY data for Zhuzhou. 2025 [cited 2025 05-14]; TMY data
+     (2024) 111556.                                                                                    for Zhuzhou, China, downloaded from Ladybug Tools' EPW Map Tool]. Available
+ [9]  J. Yang, et al., Analysis of the adaptive thermal comfort of the children in outdoor            from: https://www.ladybug.tools/epwmap/#close.
+      spaces: case study in Guangzhou, Build Environ. 277 (2025) 112926.                  [29]  J. Ni, et al., Study on indoor thermal perception, behavioral adaptation in late
+[10] X. He, et al., Improving children's outdoor thermal comfort: a field study in China's           pregnancy and their effects on adverse birth outcomes in south China, Build
+      severely cold regions, Urban Clim. 51 (2023) 101620.                                      Environ. 252 (2024) 111235.
+[11] H. Gu, et al., Research on outdoor thermal comfort of children’s activity space in      [30] AC08013621, A., Ergonomics of the Thermal Environment-Instruments For
+      high-density urban residential areas of Chongqing in summer, Atmos. (Basel) 13            Measuring Physical Quantities, ISO, 1998.
+      (12) (2022) 2016.                                                                [31] Z. Fang, et al., Built environment and thermal comfort in metro systems: a case
+[12] T. Guo, et al., Investigation and optimization of outdoor thermal comfort in                 study in South China, Tunn. Undergr. Space Technol. 162 (2025) 106621.
+     elementary school campuses: example from a humid-hot area in China, Build          [32] C. Casado-Robles, et al., Validity of the Xiaomi Mi Band 2, 3, 4 and 5 wristbands for
+      Environ. 248 (2024) 111055.                                                                  assessing physical activity in 12-to-18-year-old adolescents under unstructured
+[13] B. Huang, et al., Outdoor thermal benchmarks and thermal safety for children: a               free-living conditions. Fit-person study, J. Sports Sci. Med. 22 (2) (2023) 196.
+     study in China's cold region, Sci. Total Environ. 787 (2021) 147603.                  [33] Y. Zhang, et al., Enhancing dynamic metabolic rate estimation using calibration
+[14] M. Nikolopoulou, S. Lykoudis, Thermal comfort in outdoor urban spaces: analysis           models for portable devices, Build. Environ. (2025) 113128.
+      across different European countries, Build. Environ. 41 (11) (2006) 1455–1470.        [34] Y. Zhang, et al., Exploring thermal comfort and pleasure in outdoor shaded spaces:
+[15] D. Teli, Children's thermal comfort in school classrooms: influence of contextual              inspiration for improving thermal index models, Build. Environ. 265 (2024)
+      factors, thermal experience, and diurnal variations, Build. Environ. 277 (2025)             111933.
+     112916.                                                                         [35] G. Havenith, et al., A database of static clothing thermal insulation and vapor
+[16] Z. Fang, et al., Investigation into the differences among several outdoor thermal             permeability values of non-Western ensembles for use in ASHRAE Standard 55, ISO
+     comfort indices against field survey in subtropics, Sustain. Cities Soc. 44 (2019)             7730, and ISO 9920, ASHRAe Trans. 121 (1) (2015) 197–215.
+     676–690.                                                                        [36] Standard, A., Thermal environmental conditions for human occupancy, ANSI/
+[17] M. Bergeron, Training and Competing in the Heat in Youth sports: No sweat? BMJ         ASHRAE 55 (1992) 5.
+      Publishing Group Ltd and British Association of Sport and Exercise Medicine, 2015,      [37] Z. Fang, et al., Thermal responses of workers during summer: an outdoor
+      pp. 837–839.                                                                                   investigation of construction sites in South China, Sustain. Cities Soc. 66 (2021)
+                                                                                      102705.
+
+
+                                                                        17

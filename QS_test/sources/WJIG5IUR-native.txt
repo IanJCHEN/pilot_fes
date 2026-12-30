@@ -1,0 +1,36 @@
+Appendix Ⅰ
+Part1 Basic information
+Date:
+Time:
+Height(cm):
+Weight(kg):
+Gender:□Male; □Female
+Age:□60-69; □70-79; □≥80
+The current point you are in:□S1 ;□S2; □L3; □L4; □M5; □I6
+The clothing you are wearing at this moment:□Appropriate attire;□slightly thicker clothing;□slightly thinner clothing
+What is your activity for the past 15 minutes?
+□Static activity; □Low intensity activity; □Moderate intensity activity; □Intense activity
+Part2 Thermal perception
+What is your current thermal sensation?
+□Very hot(4); □Hot(3); □Warm(2); □Slightly warm(1); □Neutral(0); □Slightly cool(-1); □Cool(-2); □Cold(3); □Very cold(-4)
+What is your current thermal comfort?
+□Comfortable(0); □Slightly comfortable(1); □Slightly uncomfortable(2); □Uncomfortable(3)
+What is your acceptable level for the current thermal environment?
+□Absolutely acceptable(1); □Acceptable(0.01); □Unacceptable(-0.01); □Absolutely unacceptable(-1)
+How would you rate the various aspects of the thermal environment you are in at this time?
+Wind speed: □Absolutely acceptable(1); □Acceptable(0.01); □Unacceptable(-0.01); □Absolutely unacceptable(-1)
+Solar radiation:□Absolutely acceptable(1); □Acceptable(0.01); □Unacceptable(-0.01); □Absolutely unacceptable(-1)
+Air temperature:□Absolutely acceptable(1); □Acceptable(0.01); □Unacceptable(-0.01); □Absolutely unacceptable(-1)
+Humidity:□Absolutely acceptable(1); □Acceptable(0.01); □Unacceptable(-0.01); □Absolutely unacceptable(-1)
+What is your preference for current meteorological parameters?
+Air temperature:□Warmer(1); □No change(0); □Cooler(-1)
+Relative humidity:□Wetter(1); □No change(0); □Drier(-1)
+Wind speed: □Higher(1); □No change(0); □Lower(-1)
+Solar radiation:□Stronger(1); □No change(0); □Weaker(-1)
+Part3 Site evaluation
+What is your evaluation of the facilities in the current environment?
+□ Excellent; □ Good; □ Average; □ Poor
+What is your evaluation of the landscape in the current environment?
+□ Excellent; □ Good; □ Average; □ Poor
+Acknowledgments 
+This work was supported by the National Natural Science Foundation of China (Grant No. 32071833) and the Fundamental Research Funds for the Central Universities, China (Grant No. 2021BLRD25)

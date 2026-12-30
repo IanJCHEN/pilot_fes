@@ -1,0 +1,28 @@
+A. Ouis et al.                                                                                                                                   Building and Environment 245 (2023) 110920
+
+Data availability
+
+   Data will be made available on request.
+
+
+Appendix A. Questionnaire survey
+
+
+
+
+
+                                            Fig. S1. Questionnaire survey used to collect data during the survey days.
+
+
+Appendix B. Multiple regression analysis
+Table B.1
+Multiple linear regression results between microclimate variables and thermal sensation votes
+ R        R Square      Adjusted R Square       Std. Error of the Estimate    R Square Change     F Change      df1      df2        Sig. F Change      Durbin- Watson
+  0.863a      0.744        0.740                 0.515                       0.744               180.953      4       249      0.000             1.552
+a. Predictors: Ta, Tmrt, Rh, Va.
+
+
+
+
+
+                                                                        13

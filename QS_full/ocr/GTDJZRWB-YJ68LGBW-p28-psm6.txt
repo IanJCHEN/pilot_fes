@@ -1,0 +1,47 @@
+Buildings 2026, 16, 1303 28 of 30
+Outdoor Thermal Comfort Questionnaire
+Dear Sir/Madam, Hello! I am a postgraduate student from the School of Design, Jiangnan University. I am conducting
+a questionnaire survey on outdoor thermal comfort. Please tick the appropriate box (V) and fill in the correct information on
+the blank lines. Thank you for your cooperation!
+1. Gender: LFemale @M Male Height: scm Weight: kg
+2. Age: D=20 [120-30 1131-40 (141-50 1151-60 O=61
+3. Reason for being in the village: LJWorking Resident USightseeing
+4. How long have you lived in the village: [JLocal resident LU = 5years L 1-Syears C1 1-12months
+O1-7days OWithin1 day
+5. Your clothing:
+CiSleeveless vest OShort-sleeve T-shirt | [Short-sleeve shirt CiLong-sleeve shirt OSun-protective jacket OLight jacket
+0.10 clo 0.15 clo 0.19 clo 0.25 clo 0.20 clo 0.25 clo
+OShorts CiCropped pants OThin long pants
+0.06 clo 0.08 clo 0.15 clo
+LiTights / Leggings CoLong skirt OShort skirt USleeveless dress OShort-sleeve dress LCoLong-sleeve dress
+OShort socks CLong socks OSlippers / Sandals OF lats OSneakers LBoots
+OHat (Mask OGloves OScarf CKiCooling arm sleeves
+0.05 clo 0.03 clo 0.05 clo 0.05 clo 0.05 clo
+6. What has been your main activity during the past 15 minutes?
+O Sitting CO Standing O Walking O Taking care of a child O Exercising
+7. Please circle the time period when you usually engage in outdoor activities.
+Wee k chen ea
+5:00 6:00 7:00 8:00 9:00 10:00 11:00 12:00 ~—-13:00 14:00 15:00 16:00 —*'17:00 18:00 19:00 20:00 21:00
+Weecker ds en ad
+5:00 6:00 7:00 8:00 9:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00
+8. How do you feel about the thermal sensation at this moment?
+=3 = =I 0 1 2 3
+a a ee
+OCold OCool 0 Slightly cool ONeutral OSlightly warm OWarm OHot
+9. How comfortable do you feel in this place?
+0 1 2 3 4
+| ee a
+OiComfortable Slightly uncomfortable [Uncomfortable [Very uncomfortable [Extremely uncomfortable
+10. In summer, which places in the village do you think are cooler and more comfortable?
+OHistoric street KIn front of houses OiRiverside path CiMemorial square
+(Waterfront pier (Under old trees KVillage green space KOn the bridge
+11. Where do you usually carry out outdoor leisure activities in summer?
+HHistoric street LIn front of houses URiverside path LMemorial square
+CKWaterfront pier UKUnder old trees LIVillage green space LOn the bridge
+UINo outdoor activities
+References
+1. IPCC. Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the
+Intergovernmental Panel on Climate Change; Cambridge University Press: Cambridge, UK, 2021. [CrossRef]
+2. Gauer, R.; Meyers, B.K. Heat-related illnesses. Am. Fam. Physician 2019, 99, 482-489. Available online: https: //www.aafp.org/
+pubs/afp/issues/2019/0415/p482.html (accessed on 19 January 2026).
+https: / /doi.org/10.3390/buildings16071303

@@ -1,0 +1,656 @@
+
+### XVYZA4G3 Assessment of thermally comfortable urban spaces in Amsterdam during hot summer days
+EVIDENCE XVYZA4G3-XF8VUZNW-p5
+Int J Biometeorol (2019) 63:129-141 133
+Tmt is the most important variable in assessing the thermal _ Field surveys
+comfort situation and calculating the PET. It sums the human
+body exposure to all short- and long-wave radiation fluxes _In order to gain insight into the perception of the thermal envi-
+(direct, diffuse, reflected and emitted) in a given environment ronment of the urban spaces, we conducted interviews and
+(Johansson et al. 2014). Since the method used to assess Tint 18 surveyed people in the near environment of the weather sta-
+very sensitive to variations in wind speed, we used 10-min _ tions, ensuring that the interviewees were in the same thermal
+running averages of the meteorological variables as input for environment as the measurement devices. We questioned peo-
+calculating Tint. ple walking or sitting in this area. A structured interview form
+The PET was calculated using Rayman software (Matzarakis was prepared for the interviews (Table 2). People were asked to
+et al. 2007). Air temperature, relative humidity, wind speed and _ give some personal information related to the individual factors
+Tm Were used as input and the default settings of Rayman were _ that determine thermal sensation (part 2 of the form) and their
+used: gender—male, age—35 years of age, weight —75 kg, opinion on the thermal environment (part 3 of the form). Note
+length—1.75 m, standing, moderate clothing (clo=0.9) and __ that some slight differences exist between the surveys used in
+doing light work (80.0 W). 2015 and 2016. We based the questions of the surveys on
+Table 2. Overview of the questions in the survey
+1 General information
+a Time (hh:mm)
+b Location
+c Insun or shade Sun/shade
+2 Personal information
+a Age < 10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70, 70+
+b Gender M/f
+c How do you feel today? Very bad/bad/fait/good/very good
+d Clothing
+i. Upper body Sleeveless/short sleeves/long sleeves/shirtless
+ii. Lower body Short trousers or skirt/long trousers or skirt
+iii. Vest or jacket Vest/sweater/jacket/raincoat
+iii. Accessories Sunglasses/cap/hat/umbrella
+e Activity level for the past 15 min Lying/sitting/standing/walking/running/biking
+f Cultural background
+i. Do you live in Amsterdam? Yes/no
+ii. What is your home country?
+iii. For how long are you in the Netherlands? __hours/___—__days/__—_years
+g Thermal history
+i. For how long are you at this specific location?
+ii. Where were you before?
+iii. Were you outdoors 5 min ago? Yes/no
+iii. Are you on your way to another destination or is this location your (temporary) On the way/destination
+destination?*
+3. Thermal experience
+a Howare you feeling now? Cold/cool/slightly cool/neutral/slightly warm/warm/hot
+b_ Do you find this environment thermally: Comfortable/slightly uncomfortable/uncomfortable/very
+uncomfortable
+c How would you prefer it to be now: Cooler/no change/warmer
+d On thermal level, this environment is for me: Acceptable/unacceptable
+e How many degrees do you think it is?* eC
+f How do you experience the sun at this moment?” I prefer more/OK/too much sun
+g How do you experience the wind at this moment? ° Too little wind/OK/too much wind
+h How do you experience the humidity at this moment? ® Too damp/OK/too dry
+* Questions included in the surveys of 2016 only
+> Questions included in the surveys of 2015 only
+Q Springer
+
+
+### M3QDAIJD Short- and long-term acclimatization in outdoor spaces: Exposure time, seasonal and heatwave adaptation effects
+EVIDENCE M3QDAIJD-NIYH22LY-p4
+20 E.L. Kriiger et al. / Building and Environment 116 (2017) 17—29
+
+FR AGEBOGEN ZUM THERMISCHEN EMPFINDEN
+
+ID: DATUM: / |
+Teil 1 - weniger als 5 Minuten auBerhalb des Teststands
+1. Wie empfinden Sie das Klima? Thermische Wahrnehmung/Empfinden - Thermal perception (ISO 10551)
+( )kalt
+( )kiihl
+{ ) etwas kiihl
+{ ) neutral
+{ ) etwas warm
+( ) warm
+( )heif
+2. Wie beurteilen Sie das Klima? Ich hatte es lieber,.. Thermische Praferenz - Thermal preference (ISO 10551)
+( ) viel warmer :
+( ) warmer Uhrzeit: _
+( ) etwas wiirmer Windgeschwindigkeit_ sms
+{ ) weder warmer noch kiihler Windgeschwindigkeit (WS): m/s
+pete kiiave sttirrmis ch: LJ Ja LJ Nein
+{ ) viel ktihler Bekleidung L ] Jacke [ } Fleece
+Teil 2 —15 Minuten auferhalb des Teststands
+1. Wie empfinden Sie das Klima? Thermische Wahrnehmung/Empfinden - Thermal perception (ISO 10551)
+{ )kalt
+( )kiihl
+{ ) etwas kiihl
+{ ) neutral
+( ) etwas warm
+{ ) warm
+( )heif
+2. Wie beurteilen Sie das Klima? Ich hiitte es lieber... Thermische Priferenz - Thermal preference (ISO 10551)
+{ ) viel warmer
+( ) warmer
+( ) etwas wirmer ;
+( ) weder warmer noch kithler Uberix =
+() etwas kiihler Bvintewstwind shih ———— mis
+(_) kiihler Windge chwindigkeit (WS) m/s
+( ) viel kiihler stir misch: L_] h L I wein
+Teil 3 —30 Minuten auberhalb des Teststands
+1. Wie empfinden Sie das Klima? Thermische Wahrnehmung/Empfinden - Thermal perception (ISO 10551)
+{ )kalt
+{ )kihl
+( ) etwas kithl
+{ ) neutral
+( ) etwas warm
+( ) warm
+( )heib
+2. Wie beurteilen Sie das Klima? Ich hatte es lieber... Thermische Priiferenz - Thermal preference (ISO 10551)
+{ ) viel wirmer
+( ) wirmer
+( ) etwas wirmer Uhraeitt os
+{_) weder warmer noch kihler Windgeschwindigkeit: sms
+(_ ) etwas kilhler Windgeschwindigkeit (WS): /'s
+( ) kiihler Cl C]
+( ) viel kithler stiir mise h: Ja Nein
+
+Fig. 3. Questionnaire used (German version) and translation to English.
+
+
+### LXTM3BQY Studies of outdoor thermal comfort in northern China
+EVIDENCE LXTM3BQY-FKKJ948X-p3
+112 Dz Lai et al. / Building and Environment 77 (2014) 110-118
+The mean radiant temperature, Tmt, is defined as the uniform point scale for thermal sensation votes. Overall comfort was rated
+surrounding temperature in an imaginary enclosure in which the on a three-point scale: uncomfortable, acceptable, and comfortable
+radiant heat transfer from a human body to the enclosure surfaces corresponding to —1, 0, 1 respectively. The four preferred climate
+is equal to the heat transfer to the surfaces of an actual enclosure parameters, air temperature, global solar radiation, wind speed,
+with non-uniform temperatures [27]. Calculation of Tmt was per- and relative humidity, were rated on a three-point scale. A total of
+formed according to the ISO 7726 standard, namely: 1565 effective questionnaires (525, 601, and 439 for the cold,
+shoulder, and hot seasons, respectively) were collected in this
+1
+4 d
+4 1.10 1080-6 4 study.
+Tmrt = te +273 +——~oa (Te — Ta) — 273 (1)
+2.3. Thermal comfort indices
+where D is globe diameter (= 0.07 m in this study) and « is emis- _. oo .
+sivity (= 0.95 for a black globe). This investigation compared several different thermal comfort
+Fig. 2 shows the questionnaire used to collect subjective datain indices: Predicted Mean Vote (PMV), physiological equivalent
+this investigation. The first part of the questionnaire recorded the temperature (PET), and Universal Thermal Climate Index (UTCT).
+personal information, activity level, and clothing level of the sub-
+jects. The second section collected data related to their thermal 2.3.1. Predicted Mean Vote (PMV)
+comfort and their preference votes (PV) in regard to the weather PMV is a thermal index developed by Fanger [28] on the basis of
+parameters. Thermal sensation was rated on the ASHRAE seven- test data for 1565 subjects in an indoor setting. PMV predicts the
+Outdoor Thermal Comfort Questionnaire
+Date: —/ / __ Time: : Location:
+Gender: @)Male/(2)Female Age:
+Current occupation or occupation before retirement:
+Your current activity:
+@ Exercising (Light) @)Exercising (Medium) @)Exercising (Heavy) (4)Chatting (Standing)
+G) Chatting (Seated) @)Strolling 7)Resting 8) Attending to Children
+What are you wearing right now?
+@T-Shirt (Short Sleeves), @T-Shirt (Long Sleeves), @)Shorts OR Short Skirt,
+@Long Pants OR Long Skirt, G)Vest, (©)Sport Skirt, ® Jacket
+If you are wearing other clothing, please specify:
+Please describe your current thermal sensation:
+i ee ee
+What are your preferences in regard to the following meteorological parameters?
+Wind Speed Unchanged
+Please describe your overall comfort level:
+Uncomfortable Acceptable Comfortable
+ee ee
+Fig. 2. Thermal comfort questionnaire used in this study.
+
+
+### DLE68VCC Outdoor space quality: A field study in an urban residential community in central China
+EVIDENCE DLE68VCC-A4ZMRXKY-p4
+716 D. Lai et al. / Energy and Buildings 68 (2014) 713-720
+Outdoor Thermal Comfort Questionnaire
+Date: / / Time: os Gender: ()Male/(2)Female
+Location: (1)The Park/(2)The Square Under: (1)Sun/(2)Shade
+Age:
+()<10, (2)11-20, 21-35, 436-50, G)41-50, ©)51-65, (66-80, (8)>81
+Activity: for the LAST 30 MINUTES, you’ve been mainly:
+Barending Children (Seated), 2)Attending Children (Standing), @)Charting (Seated),
+(4) Charting (Standing), )Exercising, ©)Strolling, (7)Playing, or) (Please specify)
+Clothing: please tick the clothes you are wearing at this moment (Multiple choices):
+(T-Shirt (Short sleeves), T-Shirt (Long sleeves),@)Shorts OR short skirt,
+(Long Pants OR long skirt, (5) Vest, ©)Sport Skirt, 7) Jacket, or®)___(Please specify)
+Please tick your feeling about the following weather conditions at this moment:
+@)Cold
+Wind | @)Weak | @Pleasant | @ Windy
+[Sun | @)Weak
+How do you feel?
+(1)Uncomfortable | Q)Acceptable G)Comfortable
+How often will you come to outdoors?
+()Seldom, @)1 or 2 times per week, @)Oncea day, @Twice a day, or
+‘6) (Please indicate)
+How long will you stayin this place?
+@<15 min, @)15-30 min, @)30-60 min, @)>1 hour
+Why did you choose this place? (Multiple choice)
+@Thermal comfort, (2)Convenience (close to home, shop, etc.), @)Functionality,
+@Quiet, ©<Air Quality, QBeauty, MSafety, or@) (Please specify)
+Fig. 3. Selected part of the questionnaire used in this study.
+Table 2
+Microclimatic conditions as measured during the interviews.
+Season Ta (°C) RH (%) G (W/m?) V(m/s)
+Park Square Park Square Park Square Park Square
+Summer Mean 29.3 27.8 63.8 69.8 97.1 38.5 0.9 0.8
+Max. 36.1 34,7 83.6 86.6 659.4 79.4 17 2.8
+Min. 18.3 18.0 44.6 49.1 0.6 0.6 0.2 0.0
+Autumn Mean 21.5 22.5 56.0 59.5 199.9 259.8 07 0.7
+Max. 25.7 24.8 91.5 87.6 598.1 513.1 1.5 17
+Min. 17.1 17.8 37.8 49.7 0.6 44 0.0 0.0
+
+
+### GWB283AN Measurements and predictions of the skin temperature of human subjects on outdoor environment
+EVIDENCE GWB283AN-LS8FJSCG-p4
+D. Lai et al. / Energy and Buildings 151 (2017) 476-486 479
+Outdoor Thermal Comfort Questionnaire
+School of Mechanical Engineering, Purdue University
+Date:
+Age: Gender: Height: (m) Weight: (kg)
+Please circle the clothes you wear:
+Hat: thick/thin/none:
+Dress shirt: long-sleeved/short-sleeved/none
+Sweaters: thick/thin/none
+Hoodie: thick/thin/none
+Jacket: insulated/thick/thin/none
+Trousers: sweatpants/jeans thick/jeans thin/shorts
+Socks: ankle length/calf length/knee length/none
+Shoes: boots/basics/slippers
+Please indicate other clothes if not included above:
+Color of your jacket and trousers:
+Thermal sensation can be described as follows:
+Slightly Cool Slightly Warm
+| 3 | 2 | ot | oo a
+Please indicate your thermal sensation every 10 minutes indoors and every 5 minutes
+outdoors. It can be continuous, such as 0.7 or -2.3.
+Fig. 3. Questionnaire used in this study.
+A
+Ww
+UY
+cay
+. V
+Atmospheric
+ea ave Solar short-wave
+Le ‘a radiation
+fe Zinn ce ve iva
+Too Too (direct and diffuse)
+fatty OL QD
+pee NRRL oon . ss, a
+pee RRR Tr ; rc ~\ Respiration
+pe nnnnnn pos Evaporation | \
+pes Ee es ) | eat\
+ee / \
+ooo) A \
+RGRGRE Solid surface \ | rect;
+— LY long-wave | Convection
+ov ye |
+= radiati \/ |
+=i (am || fo I radiation i | (
+Fig. 4. Heat transfer between a human body and the outdoor environment.
+the sky and from solid surfaces such as building fagades and the The rate of short-wave radiative heat gain Rs is the summation
+ground. of the direct solar radiative heat gain (Rg;,) and the diffuse solar
+radiative heat gain (Rgir ). They are calculated as:
+
+
+### PJB2LSFL Influence of acclimatization and short-term thermal history on outdoor thermal comfort in subtropical South China
+EVIDENCE PJB2LSFL-H7IHTWM5-p15
+Cho Kwong Charlie Lam, S. Cui, J. Liu et al. Energy & Buildings 231 (2021) 110541
+ee a the shortwave and longwave radiation flux densities respectively,
+ei alge depending on the sensor direction (i = 1-6).
+Based on the linear regression analysis between the two mea-
+: surement methods. The T,n,¢ calculated from the black globe ther-
+a a ” Sse Ga EN ere mometers is corrected using Eq. (6).
+=| “eS a oe 5 a ra = ns T mrtcor = Tmrtraw x 0.89 + 2.57 (6)
+ee ss == AZZ 4 -fLA where Tyrtraw iS the Tyr Calculated from the 150 mm black globe
+= = = Bead 2 (i.e. Eq. (1)), Tinrtcor is the Tire Corrected from the regression
+Ss SS Sept , equation.
+SSSA é ys ah 2 Appendix B. Outdoor thermal comfort survey
+id ae VA ay
+SLSESZ Va as 4 Date: __/ | Time: : Survey _ location:
+SCTKS Fag SE —____—
+Som WP és jot 2 —_ | ’ . Weather condition:C, sunny O) partly cloudy O3 cloudy
+XS Oot) i i Gender: 1; Male Co Female Age 1; 17-24 | 0 25-44 | Ol; 45-
+64 / O4 65+
+(a) Origin (Province and city)
+% How long have you been to Guangzhou/Zhuhai?
+O, < 3 months O, 3-12 months O3 1-3yrs OO, 3-10yrs
+% Os > 10yrs
+70 Q1: How do you feel about the temperature right now? (please
+6 ° circle only one)
+ee
+& - TT
+= . af Cold Cool Slightly Neutral Slightly Warm Hot
+o . -—3 -2 cool 0 warm 2 3
+g eo -1 1
+5 . e . ea aE REE
+= s ee .
+4 Ve =)
+35 a ” Q2: How would you like to feel right now? (please circle only one)
+30 are" . y= x * 0. 8942.57
+he R? = 0.965 a LNT LNA
+5 sate Cold Cool Slightly Neutral Slightly Warm Hot
+-—3 -2 cool 0 warm 2 3
+* “1 1
+on 6 0 86 © 6 0 585 © &© MD BH 8 ee
+Tmrt_big_!1S0(°C)
+(b) Q3: How do you feel about the humidity now? (Tick only one
+a option)
+Fig. A1. a) Calibration test between the 10-minute average T,»,; calculated by the : :
+black globe thermometer method and integral radiation measurement method (6- Oz Very dry O., Dry Oo Neutral O, Humid Oe Very humid
+direction radiation flux densities); b) regression analysis of the Tiny calculated by Q4: How do you feel about the wind now? (Tick only one
+these two methods. The Tmrt_big_ISO refers to Ty;, calculated by the black globe option)
+thermometer method, whereas The Tmrt_tsp refers to Ti», calculated by the integral O.2 No wind L, Little wind Op Neutral 0; Windy C2 Too much
+radiation measurement methods. wind
+Q5: For the current spot you are at now, would you like it to
+used Eq. (5) to calculate Ty,,, through 6-direction radiation flux be...? humid h humid
+densities measured by the three net radiometers [151,152]. After Ci More humid Co No change C., Less humi ,
+that, we conducted a linear regression to correct the Tyr values Q6: For the current spot you are at now, would you like it to
+calculated by the black globe method (Fig. A1b). be...?
+O, More windy Oo No change 0; Less windy
+a/S79_W, x (ae x Ki ty x Lj Q7: Right now, how do you feel overall?
+Tint = Mai x (ax Bisa xh) — 273.15 (5) O, Very comfortable O2 Comfortable 03 Uncomfortable 04
+! Very comfortable
+where g is the Stefan-Boltzmann constant (5.67 x 10-8 W/ (m? K*)). Q8: In the past 15 min, have you been mainly. . .? (Tick only one
+W; is a weighting factor depending on the direction of measure- option) ; a ; ; ;
+ments (i = 1 to 6, i.e. up, down, east, west, south, north). The W; O; Lying down (; Sitting C3 Standing 04 Walking Os Running
+of a globe is 0.167 for the two vertical and four horizontal directions Cg Other (specify):
+[152]. The a, and a; are the absorption coefficients of the clothed Q9: In the past 15 min, have you been mainly... .? (Tick only one
+body for the shortwave and longwave radiation, respectively option)
+[151]. Based on Héppe [151] and Kantor and Unger [152], a, and CO, Outdoor, exposed Oz Outdoor, shaded O33 Indoor (no air con)
+a, are assumed to be 0.7 and 0.97, respectively. The K; and L; are O14 Indoor (air-con)
+15
+
+
+### 7L43E6XI Interactive effect between long-term and short-term thermal history on outdoor thermal comfort: Comparison between Guangzhou, Zhuhai and Melbourne
+WORD B1 Appendix C
+B2 Outdoor thermal comfort survey (Melbourne)
+B3 Date: ___/___/____ Time: ____:____am/pm     Survey location:______________________
+B4 Gender: 1 Male 0 Female              Age 1 18-24 / 2 25-44 / 3 45-64 / 4 65+
+B5 Country /Postcode: _______________________
+B6 Question 1: please circle how you feel now
+B7 Cold-3
+Cool-2
+Slightly cool-1
+Neutral0
+Slightly warm1
+Warm2
+Hot3
+B8 Question 1b: Would you like to be 
+B9 1 Warmer0 No change-1 Cooler 
+B10 Question 2: For today, would you like to be
+B11 1 More in the shade0 No change-1 Less in the shade 
+B12 Question 2b: Which garden location would you like more shade?Question 3: please tick ALL clothing of the person
+B13 Upper body:
+ Hat Vest Singlet top
+ Jumper Jacket Long sleeved shirt Short sleeved shirt / T-shirt
+Lower body:
+ Shorts Short skirt
+ Jeans Other long pants Long skirt
+Footwear:
+ Shoes Socks
+ Sandals Thongs
+B14 *DRESS = short/long sleeved shirt/singlet top + short/long skirt
+B15 Question 4: Activity 5-10 minutes prior
+B16 For the last 5-10 minutes have you been mainly
+B17 1 Lying down  2 Sitting    3 Standing     4 Walking     5 Running   6 Other (please specify):
+B18 Question 5: Exposure 5-10 minutes prior
+B19 For the last 5-10 minutes were you mainly in
+B20 1 Outdoor, exposed (in the sun)2 Outdoor, shaded (including tree shade)
+B21 3 Indoor (no air conditioning)4 Air-conditioned 
+B22 Question 6: What is your main reason of visiting the garden? (Choose one option)
+B23 1 relaxation 2 garden’s scenery 3 time with family/friends 4 enjoy outdoors 5 exercise 6 view plant species  7 Other reasons (please specify):________________________
+B26 Outdoor thermal comfort survey (Guangzhou and Zhuhai)
+B27 Date: ___/___/____ Time: ____:____ Survey location:_______
+B28 Weather condition：1 sunny 2 partly cloudy 3 cloudy
+B29 Gender: 1 Male 0 Female  Age 1 17-24 / 2 25-44 / 3 45-64 / 4 65+                 
+B30 Origin (Province and city) ____________________ 
+B31 How long have you been to Guangzhou/Zhuhai? 1 <3 months 2 3-12 months 3 1-3yrs 4 3-10yrs 5 >10yrs
+B32 Q1: How do you feel about the temperature right now? (please circle only one)
+B33 Cold-3
+Cool-2
+Slightly cool-1
+Neutral0
+Slightly warm1
+Warm2
+Hot3
+B34 Q2: How would you like to feel right now? (please circle only one)
+B35 Cold-3
+Cool-2
+Slightly cool-1
+Neutral0
+Slightly warm1
+Warm2
+Hot3
+B36 Q3: How do you feel about the humidity now? (Tick only one option)
+B37 1 Very dry 2 Dry  3 Neutral 4 Humid 5 Very humid
+B38 Q4: How do you feel about the wind now? (Tick only one option)
+B39 1 No wind 2 Little wind  3 Neutral  4 Windy 5 Too much wind
+B40 Q5: Are you under shade now? 1Yes 2No
+B41 Q6: How are you feeling now about the sunlight? (please circle only one)
+B42 Too dark-3
+dark-2
+Slightly dark-1
+Neutral0
+Slightly bright1
+Bright 2
+Too bright3
+B43 Q7: For the current spot you are at now, would you like it to be…? 
+B44 1 Brighter2 No change3 Darker
+B45 Q8: For the current spot you are at now, would you like it to be…?
+B46 1 More in the shade2 No change3 Less in the shade 
+B47 Q9: For the current spot you are at now, would you like it to be…?
+B48 1 More humid2 No change 3 Less humid
+B49 Q10: For the current spot you are at now, would you like it to be…?
+B50 1 More windy2 No change 3 Less windy
+B51 Q11: Right now, how do you feel overall?
+B52 0 Very comfortable1 Comfortable 2 Uncomfortable 3 Very comfortable
+B53 Q12: In the past 15 minutes, have you been mainly…? (Tick only one option)
+B54 1 Lying down2 Sitting 3 Standing  4 Walking  5 Running  6 Other (please specify):_________________
+B55 Q13: In the past 15 minutes, were you mainly…? (Tick only one option)
+B56 1 Outdoor, exposed (in the sun) 2 Outdoor, shaded (including tree shade) 3 Indoor (no air con) 4 Air-con 
+B61 Tick all appropriate boxes to indicate respondent’s current attire. (*DRESS = SHORT/LONG SLEEVED SHIRT/SINGLET TOP + SHORT/LONG SKIRT)
+B62 Upper body
+ Singlet top 
+ Short sleeved shirt
+ Long sleeved shirt
+ Topless
+
+ Hat
+ Headscarf
+ Jacket
+ Sunglasses
+Lower body
+ Shorts
+ Yoga pants/tights
+ Jeans
+ Other long pants
+
+ Short skirt
+ Long skirt
+
+
+Footwear
+ Shoes
+ Socks
+ Sandals
+ Slippers
+B63 For the clothing insulation values of individual clothing garments used in the survey of Melbourne, Guangzhou and Zhuhai, please refer to Table C.1
+B65 Table C.1 Clothing insulation values of individual clothing garments (derived from ISO 9920 (2007)). The clothing insulation value of panties or panties and bra is 0.03 (ISO 9920, 2007), which is added to the overall clothing insulation values of survey respondents.
+B66 Garment description
+Clothing insulation (Clo)
+Singlet top
+0.04
+Short-sleeved shirt
+0.15
+Long-sleeved shirt
+0.25
+Vest
+0.20
+Topless
+0
+Hat (cap)
+0.01
+Headscarf*
+0.27
+Jumper
+0.28
+Jacket (light summer jacket)
+0.25
+Shorts
+0.06
+Yoga pants/tights
+0.25
+Jeans
+0.25
+Other long pants
+0.25
+Short skirt
+0.15
+Long skirt
+0.25
+Shoes
+0.02
+Socks
+0.02
+Sandals/thongs
+0.02
+Slippers
+0.02
+B67 * Headscarf = 0.26 (Long-sleeve turtleneck (thin)) + 0.01 (cap)
+
+### GV8ZSGQL Visitors’ perception of thermal comfort during extreme heat events at the Royal Botanic Garden Melbourne
+EVIDENCE GV8ZSGQL-QGDZAQ4N-p14
+110 Int J Biometeorol (2018) 62:97—112
+Appendix 1
+&, MONASH University
+Outdoor human thermal comfort survey
+Date: / / Time: =: ~—_ am/pm Survey location:
+Gender: [1 Male Hy Female Age O) 18-24 / Cp 25-44 / 13 45-64 / F4 65+
+Country /Postcode:
+Question 1: please circle how you feel now
+Cold Cool Slightly cool Neutral Slightly warm Warm Hot
+Question 1b: Would you like to be
+CO, Warmer Fo No change O., Cooler
+Question 2: For today, would you like to be
+OO More in the shade Oo No change (.; Less in the shade
+Question 2b: Which garden location would you like more shade?
+Question 3: please tick ALL clothing of the person
+Vest CZ Jacket
+CZ Singlet top 7 Long sleeved shirt
+C Short sleeved shirt / T-shirt
+[ Short skirt — Other long pants
+CO Long skirt
+ZC Socks C Thongs
+*DRESS = SHORT/LONG SLEEVED SHIRT/SINGLET TOP + SHORT/LONG SKIRT
+Question 4: Activity 5-10 minutes prior
+For the last 5-10 minutes have you been mainly
+OF, Lying down 1)>Sitting 3 Standing O,Walking s;Running (M, Other (please specify):
+Question 5: Exposure 5-10 minutes prior
+For the last 5-10 minutes were you mainly in
+C1 Outdoor, exposed (in the sun) [> Outdoor, shaded (including tree shade)
+[33 Indoor (no air conditioning) TO, Air-conditioned
+Question 6: What is your main reason of visiting the garden? (Choose one option)
+O relaxation [> garden’s scenery [3 time with family/friends C4 enjoy outdoors 1s exercise
+Ce view plant species (7 Other reasons (please specify):
+The questionnaire used in this study (modified from Spagnolo and de Dear 2003)
+@) Springer
+
+
+### UCA28PGZ Study on outdoor thermal comfort of older people in age-friendly communities in cold regions
+EVIDENCE UCA28PGZ-B3BSLGPL-p6
+L. Li et al. Energy & Buildings 329 (2025) 115265
+rr
+Outdoor thermal comfort questionnaire for older people I
+
+ate : ime = ocation: ometown:
+I D Ti Li i H
+ender: ge: eight °: eight :
+I Gend A Heigh Weigh I
+I Part1. Personal information I
+I 1. Please tick the clothing combination you are wearing at this moment
+I Head: Hat O Scarf I
+er body: Sleeveless Vest T-shirt(Short-sleeve T-shirt MLong-sleeve T.shirt) K1Long underwear top CSweater ODress DJack/Coat I
+I Lower body: Long underwear bottoms OShorts OStraight trousers(thin) DStraight trousers(thick) Skirts(1Short skirts OLong skirts) |
+I Dress (Short sleeve dress Long sleeve dress) I
+| Feet :OSocks OShoes OBoots
+I If this subj 7 $ | cify:
+ject wear other clothes please specify:
+
+I
+: at have you been doing for the past 20 minutes? I
+I UiIntense activity 0 Moderate intensity activity DLow intensity activity l
+I Part2. Thermal perception |
+I 3.What is your current thermal sensation? I
+I OCold OCool OSlightly cool | ONeutral OSlightly wam = OWarm OHot I
+I hI LOO I
+I (-3) (-2) CD (0) qd) (2) (3) |
+I 4.What is your current thermal comfort? l
+I OVery comfortable(-3) Duncomfortable(-2) OSlightly uncomfortable(-1) ONeutral(0) OSlightly comfortable(1) KComfortable(2) |
+I OVery Comfortable(3) I
+I 5.What is your acceptable level for the current thermal environment?
+OUnacceptable(-1) DAcceptable(1) I
+, 6.What is your preference for current meteorological parameters? I
+I Air temperature: QWarmer(1) ONo change(0) OCooler(-1) |
+I Relative humidity: OWetter(1) [No change(0) ODrier(-1) l
+I Wind speed : OHigher(1) OINo change(0) OLower(-1)
+I Solar radiation : OStronger(1) CINo change(0) MWeaker(-1) ,
+Part3. Factors affecting thermal perception in the elderly I
+I 7.How long have you lived in the local area? I
+| 00-5 years 06-10 years 0111-20 years 121-30 years (More than 30 years |
+I 8.Are you coming alone or with a companion? I
+I OSingle Multiplayer
+I 9.What is your purpose here? I
+OSocializing OExercise OPassing by/Short stay D Sunbathing etc. I
+I 10. How satisfied are you with the current space? |
+I ODissatisfied(-1) A] Moderate(0) OSatisfied(1) I
+I 11.What is your household income? I
+I OBelow 30,000 yuan 130,000-50,000 yuan 150,000-100,000 yuan + [100,000-200,000 yuan 1
+I I
+; 11200,000-300,000 yuan 11300, 000-400, 000 yuan 11400,000-5000,000 yuan 115,000,000 yuan or more ,
+I 12.Do you suffering from one or more of the following diseases: ]
+I (1)Cerebrovascular Diseases: (hypertension O Coronary heart disease DHigh cholesterol MHeart disease etc.) |
+I (2)Respiratory diseases :«( ORhinitis OCough Pneumonia Asthma OBronchitis etc.) I
+| (3) Endocrine diseases :«( Diabetes DOsteoporosis DObesity OGout Thyroid disease etc.) |
+I (4)Health
+
+I
+13. In the current season, when you feel cold/hot outside, without returning indoors, you will: I
+I Cold: Moving to sunshine DAdding clothes OTaking exercise Drinking hot water |
+I Hot : Mowing to the shade DRemoving clothing DUsing umbrella OPutting hat on ODrinking water I
+I I
+ee |
+
+Fig. 4. Thermal comfort questionnaire.
+6
+
+
+### ARWBQYRG The integrated influence of waterfront landscapes on thermal sensation, emotions, and perceived restorativeness from an urban microclimatic perspective
+EVIDENCE ARWBQYRG-TJFUMSDT-p17
+L. Li et al. Urban Climate 66 (2026) 102837
+(continued )
+-3 —2 -1 0 1 2 3
+3. I feel that Iam merely perceiving images. (—3: Completely disagree, 3: Totally agree)
+-3 —2 -1 0 1 2 3
+4. I lack a sense of actually being present in the virtual environment. (—3: Completely disagree, 3: Totally agree)
+-3 —2 -1 0 1 2 3
+5. A feeling of moving through the virtual space, rather than operating it externally. (—3: Completely disagree, 3: Totally agree)
+-3 —2 -1 0 1 2 3
+6. How much were you aware of the real world around you during the virtual experience? (e.g., sound, room temperature, other people, etc.) (—3: Keenly aware, 3:
+Totally unaware)
+-3 —2 -1 0 1 2 3
+7. I felt completely detached from the actual physical environment. (—3: Completely disagree, 3: Totally agree)
+-3 —2 -1 0 1 2 3
+8. I was fully immersed in the virtual world. (—3: Completely disagree, 3: Completely agree)
+-3 —2 -1 0 1 2 3
+9. Iam completely immersed in the virtual world. (—3: Completely disagree, 3: Completely agree)
+-3 —2 -1 0 1 2 3
+10. How realistic did the virtual world appear to you? (—3: Extremely realistic, 3: Not at all realistic)
+-3 —2 -1 0 1 2 3
+11. To what extent was your experience in the virtual environment consistent with that in the real world? (—3: Not at all consistent, 3: Highly consistent)
+-3 —2 -1 0 1 2 3
+12. How realistic did the virtual world appear to you? (—3: Not at all realistic, 3: Indistinguishable from the real world)
+-3 —2 -1 0 1 2 3
+13. The virtual world appeared more realistic than the real world. (—3: Completely disagree, 3: Completely agree)
+-3 —2 -1 0 1 2 3
+Appendix 3. The Thermal Environment Questionnaire
+Gender: Age: Weight: Height:
+1. How would you describe your current thermal sensation? (—3: Very Cold, —2: Cold, —1: Cool, 0: Neutral, 1: Warm, 2: Hot, 3: Very Hot)
+-3 —2 —1 0 1 2 3
+2. How would you rate your current thermal comfort? (—3: Very Uncomfortable, —2: Uncomfortable, —1: Slightly Uncomfortable, 0: Neutral, 1: Slightly
+Comfortable, 2: Comfortable, 3: Very Comfortable)
+-3 —2 —1 0 1 2 3
+3. How pleasurable do you find the current thermal environment? (—3: Very Unpleasurable, —2: Unpleasurable, —1: Slightly Unpleasurable, 0: Neutral, 1: Slightly
+Pleasurable, 2: Pleasurable, 3: Very Pleasurable)
+Air Temperature —-—3 —2 -1 0 1 2 3
+Wind velocity -3 -2 -1 0 1 2 3
+Humidity -3 —2 —1 0 1 2 3
+Solar radiation -3 -2 -1 0 1 2 3
+4. How would you prefer the thermal environment to change at this moment? (—3: Much Cooler, —2: Cooler, —1: Slightly Cooler, 0: No Change, +1: Slightly
+Warmer, +2: Warmer, +3: Much Warmer)
+-3 —2 —1 0 1 2 3
+5. How satisfied are you with the current overall thermal environment? (—1: Dissatisfied, 0: Neutral, +1: Satisfied)
+—1 0 1
+Appendix 4. The Positive and Negative Affect Schedule
+Number Feelings Not at all Slightly Moderately Very Extremely
+1 Interested
+2 Upset
+3 Energetic
+4 Distressed
+5 Determined
+6 Guilty
+7 Scared
+8 Hostile
+9 Enthusiastic
+10 Proud
+11 Irritable
+12 Attentive
+13 Ashamed
+14 Inspired
+15 Nervous
+16 Focused
+17 Alert
+(continued on next page)
+17
+

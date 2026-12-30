@@ -1,0 +1,18 @@
+                                                           D. Lai et al. / Energy and Buildings 151 (2017) 476–486                                            479
+
+
+
+
+
+                                                                       Fig. 3. Questionnaire used in this study.
+
+
+
+
+
+                                                    Fig. 4. Heat transfer between a human body and the outdoor environment.
+
+
+the sky and from solid surfaces such as building fac¸ades and the      The rate of short-wave radiative heat gain RS is the summation
+ground.                                                                of the direct solar radiative heat gain (Rdir) and the diffuse solar
+                                                                        radiative heat gain (Rdif ). They are calculated as:

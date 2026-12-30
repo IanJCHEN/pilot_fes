@@ -1,0 +1,37 @@
+716 D. Lai et al. / Energy and Buildings 68 (2014) 713-720
+Outdoor Thermal Comfort Questionnaire
+Date: / / Time: os Gender: ()Male/(2)Female
+Location: (1)The Park/(2)The Square Under: (1)Sun/(2)Shade
+Age:
+()<10, (2)11-20, 21-35, 436-50, G)41-50, ©)51-65, (66-80, (8)>81
+Activity: for the LAST 30 MINUTES, you’ve been mainly:
+Barending Children (Seated), 2)Attending Children (Standing), @)Charting (Seated),
+(4) Charting (Standing), )Exercising, ©)Strolling, (7)Playing, or) (Please specify)
+Clothing: please tick the clothes you are wearing at this moment (Multiple choices):
+(T-Shirt (Short sleeves), T-Shirt (Long sleeves),@)Shorts OR short skirt,
+(Long Pants OR long skirt, (5) Vest, ©)Sport Skirt, 7) Jacket, or®)___(Please specify)
+Please tick your feeling about the following weather conditions at this moment:
+@)Cold
+Wind | @)Weak | @Pleasant | @ Windy
+[Sun | @)Weak
+How do you feel?
+(1)Uncomfortable | Q)Acceptable G)Comfortable
+How often will you come to outdoors?
+()Seldom, @)1 or 2 times per week, @)Oncea day, @Twice a day, or
+‘6) (Please indicate)
+How long will you stayin this place?
+@<15 min, @)15-30 min, @)30-60 min, @)>1 hour
+Why did you choose this place? (Multiple choice)
+@Thermal comfort, (2)Convenience (close to home, shop, etc.), @)Functionality,
+@Quiet, ©<Air Quality, QBeauty, MSafety, or@) (Please specify)
+Fig. 3. Selected part of the questionnaire used in this study.
+Table 2
+Microclimatic conditions as measured during the interviews.
+Season Ta (°C) RH (%) G (W/m?) V(m/s)
+Park Square Park Square Park Square Park Square
+Summer Mean 29.3 27.8 63.8 69.8 97.1 38.5 0.9 0.8
+Max. 36.1 34,7 83.6 86.6 659.4 79.4 17 2.8
+Min. 18.3 18.0 44.6 49.1 0.6 0.6 0.2 0.0
+Autumn Mean 21.5 22.5 56.0 59.5 199.9 259.8 07 0.7
+Max. 25.7 24.8 91.5 87.6 598.1 513.1 1.5 17
+Min. 17.1 17.8 37.8 49.7 0.6 44 0.0 0.0

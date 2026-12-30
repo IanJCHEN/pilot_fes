@@ -1,0 +1,233 @@
+L. Chen et al. / Building and Environment 94 (2015) 644-653
+
+647
+
+Questionnaire for thermal comfort survey
+
+Date: yyyy/mm/dd
+
+Time: hh:mm
+
+Location: osun oshade
+
+Gender:
+
+oM
+
+oF
+
+1.Age: 0<29
+
+030-49
+
+o>50
+
+2. How do you feel the current environment (single choice)
+
+avery cold
+
+ocold
+
+aa bit cold
+
+oneutral
+
+oa bit hot
+
+chot
+
+avery hot
+
+3. You feel... (single choice)
+
+cuncomfortable
+
+Oneutral
+
+ccomfortable
+
+4. You will be more comfortable if the environment (single choice for each)
+
+aa bit colder
+
+Osame
+
+Da bit hotter
+
+ohotter
+
+temperature: Ocolder
+
+wind speed: olower
+
+ca bit lower
+
+Osame
+
+da bit higher
+
+ohigher
+
+humidity: odrier
+
+oa bit drier
+
+Osame
+
+na bit wetter
+
+Owetter
+
+sunshine: Oweaker
+
+Oa bit weaker
+
+Osame
+
+Oa bit stronger
+
+Ostronger
+
+5. Your purpose for this visit is (single choice)
+
+Opass by
+
+cmeet with friend
+
+orest
+
+Dexercise
+
+cothers(please specify)
+
+6. Were you in air-conditioned environment for the past 15 minutes? (single choice)
+
+oY
+
+oN
+
+7. What is your activity for the past 15 minutes? (single choice)
+
+Usports (intense)
+
+Osports (medium)
+
+Osports(low)
+
+ositting
+
+ostanding
+
+owalking
+
+8. How long have you been here (single choice)
+
+o<15 min
+
+015-30 min
+
+030-60 min
+
+o>60 min
+
+9. You choose this place because (multiple choices)
+
+Oconvenient
+
+usafe
+
+othermal comfort
+
+oquiet
+
+ogood air
+
+ogood scene
+
+cothers
+
+10. Are you a more urban person (enjoying streets, shops, air-conditioning) or a more natural person (enjoying
+
+parks, grass and trees)?
+
+cNatural
+
+ua bit natural
+
+oneutral
+
+oa bit urban
+
+ourban
+
+11.How long have you been in Shanghai?
+
+o<1 month
+
+ol—3 month
+
+o3—6 month
+
+o00.5—1 year
+
+ol—3 years
+
+o>3 years
+
+Fig. 3. Thermal comfort questionnaire used in this study.
+
+lunch, resulting in very low attendance count.
+
+14:00 for each survey day. And Fig. 6 shows the Ty;¢ map at 10:00,
+
+12:00, and 14:00 for each survey day. It could be seen that the local
+
+3.2. Meteorological conditions
+
+micro-meteorological condition in the square was greatly affected
+
+by the buildings over 200 m tall to the west of the square. For all
+
+Table 4 gives the statistical summary of the local micro-
+
+survey days, after 14:00 most of the square was in shadow casted by
+
+meteorological conditions at the study site during survey period
+
+the buildings, resulting very low Tmt in winter (below 15 °C). In
+
+measured by two micro-meteorological stations. It can be seen that
+
+contrast, in the morning there was plenty of sunshine in the square,
+
+the two days of NOV-04 and NOV-14 represent the climatic feature
+
+and local Ty; could be over 40 °C in autumn in sunlit area.
+
+of typical autumn weather in Shanghai, with mean T, around 20 °C,
+
+and RH less than 50%. On the other hand, the coldest day occurred
+
+3.4. Thermal sensation vote
+
+on JAN-08, with mean T, around 11.8. All 5 days were calm days,
+
+with mean wind speed around 1—2 m/s.
+
+Fig. 7 shows the percentage distributions of thermal sensation
+
+votes (TSV) in the study site for autumn and winter. Both distri-
+
+3.3. Micro-meteorological simulation
+
+butions follow a “distorted” normal distribution pattern, with the
+
+left side of the bell (cold side) significantly higher than the right
+
+The computer software of SOLWEIG was calibrated with mea-
+
+side (hot side). Notably, for the autumn season when the weather
+
+surement data. Fig. 5 shows the shadow map at 10:00, 12:00, and
+
+was cool, the highest percentage of TSV was “neutral”, being 69.9%,

@@ -1,0 +1,677 @@
+
+### 32D8Q5SH Impact of age on children's outdoor thermal sensation in a hot and humid climate
+EVIDENCE 32D8Q5SH-6N25LHX2-p18
+S. Wang et al. Building and Environment 271 (2025) 112652
+stages, resulting in different requirements for playground designs. Given Acknowledgments
+that the impact of age on children’s thermal sensation and the accept-
+able Ta range has been clarified in this study, urban designers can adjust This paper is supported by the Guangzhou Science and Technology
+the landscape design to optimize microclimate targeting for children of Plan Project (202201011084), Beijing Postdoctoral Research Founda-
+different age stages. Landscape design toolkits that can improve mi- tion (2023-zz-143) and the Beijing Key Laboratory of Green Building
+croclimates include the addition of shading devices, which increase the and Energy-Efficiency Technology Open Foundation.
+albedo of the ground surface, as well as the possibility of planting more
+trees. For example, a shaded zone achieves 90 % solar radiation Appendix
+reduction, that is, approximately 8.2 °C of PET and 5.3 °C of UTCI [42].
+This study has two main limitations. First, various microclimate Children’s outdoor thermal environment comfort questionnaire
+conditions were selected on different days, from summer to winter, to To all our dear children and parents:
+ensure the diversity of the test scenarios. However, owing to the Hello! Children are the sun at seven or eight o’clock in the morning
+schedule of universities, data in August and February, when the uni- and the future hope of our country. In order to better focus on children’s
+versity was shut down for vacation, failed to be collected, which resulted physical health during outdoor activities and to study the current situ-
+in an uneven data sample distribution in Ta. Second, the prediction ation of children’s comfort in the thermal environment of outdoor
+models for TSV and TCV were built using binary logistic regression with spaces, we are conducting this questionnaire survey. This questionnaire
+outputs of 1 and 0; scores other than 0 were simplified to 1 rather than does not involve personally identifiable information and will only be
+kept at their original value. This limits the universal application of the used for data research and analysis for this project, with a view to
+derived TSV and TCV prediction models. Collecting more data samples suggesting improvements for children’s growing environment.
+and applying multiple logistic regression models or machine learning We appreciate you taking the time to fill out this questionnaire for
+algorithms to build TSV and TCV models are suggested for future work the healthy development of our children!
+to cover more weather scenarios and enrich the universal applicability Guardian to fill out the section:
+of TSV and TCV prediction models.
+1. Is your child a boy or a girl: Boy Q Girl
+5. Conclusions 2. How old is your child (years):
+3. What is your child’s height (cm):
+This study examined the impact of age on children’s outdoor thermal 4. How much does your child weigh (kg):
+sensation in hot and humid climates. Using data collected through field 5. How long have you been here with your child: <15 mins T] >15 mins
+research, the impact of age on children’s outdoor thermal sensation was Oo
+evaluated qualitatively and quantitatively using correlation analysis, 6. How your child is dressed:
+quadratic equation fitting, and logistic regression. The findings are
+summarized as follows. Tops: short-sleeved t-shirts, long-sleeved t-shirts, long-sleeved shirts,
+Age affects children’s outdoor thermal sensation. Younger children fall clothes, sweaters, outerwear (thin, thick)
+are more sensitive and less adaptable to high and low temperatures than Underwear: long outer pants, fall pants, short outer pants or skirts
+younger children. The acceptable Ta range notably reduces as children Children were guided by the experimenter to fill in the sections:
+become younger. The acceptable Ta range in warm weather expands
+with age increasing from 26 ~31 °C to 26~34 °C. Similar trends were 1. How do you feel now (thermal sensation vote):
+found in cooler weather with a Ta acceptable range from 16~22 °C to Divided into 5 levels: cold(—2)Q] cool(—1)L] medium(0)L slightly
+11~23 °C. Children’s outdoor dissatisfaction can be accurately pre- hot(1) hot(2) O
+dicted using age and Ta as inputs. Thermal sensation and comfort votes 2. Are you comfortable now with (thermal comfort vote):
+can be accurately predicted using Ta, relative humidity, age, metabolic
+rate, weight, and thermal resistance of clothing as inputs. Among the ComfortableL] Slightly uncomfortableL] Uncomfortable] Extremely
+aforementioned inputs, age, Ta, and metabolic rate are essential. uncomfortable]
+These findings provide useful references for outdoor microclimate Experimenters fill out the section:
+research and design and temperature alerts delivered to children of 1. Time:
+different age stages to ensure their health during outdoor activities. 2. The child’s ongoing activities:
+Future studies should include more data samples to cover more seasonal 3. The thermal resistance of the children’s clothing is:
+scenarios and apply advanced algorithms to fit children’s outdoor
+thermal sensation prediction models. Data availability
+CRediT authorship contribution statement Data will be made available on request.
+Shanshan Wang: Writing — original draft, Visualization, Validation, References
+Software, Methodology, Investigation, Data curation, Conceptualiza-
+tion. Lan Wang: Writing -— original draft, Visualization, Validation, [1] G. Bento, G. Dias, The importance of outdoor play for young children’s healthy
+a . te . development, Porto biomedical j. 2 (5) (2017) 157-160.
+Supervision, Software, Resources, Project administration, Methodology, [2] E. Kikas, The development of word definitions in children, J. Russian & East
+Investigation, Funding ac
+
+### N7YM6PD7 Thermal comfort in urban green spaces: a survey on a Dutch university campus
+EVIDENCE N7YM6PD7-URJ9GEAX-p12
+98 Int J Biometeorol (2017) 61:87-101
+Appendix 1
+The questionnaire for the thermal comfort survey at the Zernike Campus
+Thermal comfort survey at the Zernike Campus
+Survey Date: .................0... Time: .......cceeeeeee Location: ........ cere NOD ce eeecece eee
+Current activity:
+Oo Reclining o Seated quiet o Standing relaxed a Light activity
+oc Medium activity co High activity
+SECTION ONE
+AGO? occ cece eee ec ee eneeeee need Nationality: 0.0.0.0... eed Gender: Male/Female
+Weight (kg): 0... eee eee Height (cm): ............. eee
+What is your clothing now?
+O Shorts O Casual clothing O Light summer cloths OO Street suit
+O Suit and cotton coat C1 Winter suit and coat OF Other........ es
+SECTION TWO
+la. How do you experience/feel the present temperature?
+O Cold O Cool 0 Slightly cool O Neutral O Slightly warm O Warm 0 Hot
+1b. How would you prefer the temperature to be?
+4 Much warmer 0 A bit warmer O No change 0 A bit cooler O Much cooler
+2a. How do you experience the air movement (windiness)?
+O Very high OO High O Slightly high O Neither high nor low
+0 Slightly low O Low 0 Very low
+2b. How would you prefer to have the air movement?
+O Much more air movement O A bit more air movement O No change
+0 A bit less air movement O Much less air movement
+3a. How do you experience the humidity (wetness fraction)?
+O Very humid O Humid O Slightly humid O Neither humid nor dry
+O Slightly dry O Dry O Very dry
+val Springer
+
+EVIDENCE N7YM6PD7-URJ9GEAX-p13
+Int J Biometeorol (2017) 61:87-101 99
+3b. How would you prefer the humidity to be?
+O Muchdrier OF Abitdrier O Nochange O Abit more humid OO Much more humid
+4. How would you rate your overall comfort at this moment?
+O Very comfortable O Moderately comfortable O Slightly comfortable 0 Neutral
+O Slightly uncomfortable [© Moderately uncomfortable 1 Very uncomfortable
+5. What measures would you prefer to take if you felt it is too hot?
+LO Move to shaded place O Open umbrella/wear hat O Get more to drink
+O Reduce clothing O Nothing/go away
+SECTION THREE
+1. If you are not Dutch, how long have you been in Zhe Netherlands?
+2. Why do you come to this specific location at the campus?
+3. How long have you been to this specific location?
+4. How often do you come to this specific location?
+5. Where have you been in the Jast 15/20 minutes?
+6. What activities have you done in the Jast 15/20 minutes?
+Q Springer
+
+
+### M7BHCHPC Thermal comfort and urban microclimate response: A new thermal environment assessment model for waterfront spaces in historic ancient towns
+EVIDENCE M7BHCHPC-B2TPHZA3-p20
+Y. Wang et al. Energy & Buildings 331 (2025) 115393
+Appendix A
+Nanxun Ancient Town Outdoor Thermal Comfort Questionnaire (Winter Edition).
+
+I. Basic Information and Behavioral Habits
+
+1. Gender: A. Male B. Female
+
+2. Age: A. 18 years old and below B. 19-35 years old C. 36-60 years old D. 60 years old and above
+
+3. Identity: A. Local resident (within 5 years, more than 5 years) B. Tourist
+
+4. Clothing when receiving the questionnaire:
+
+Upper Garment Long-sleeved Shirt Cotton/Knitwear Sweater Thick Coat Cotton Padded Jacket Down Jacket
+
+Lower Garment Long Skirt Capri Pants Long Pants Cotton Pants
+
+Headwear Sun Hat Sun Umbrella Knitted Hat Cotton Hat
+
+Footwear Sports Shoes Canvas Shoes Sneakers Leather Shoes Cotton Shoes Snow Boots
+
+5. Spatial situation of the location at the time of the survey: A. Street B. Alley C. Riverside
+
+6. Greenery situation of the location at the time of the survey (multiple choices): A. Under Deciduous Trees B. Next to Shrubs C. Next to Lawns D. No Greenery
+
+7. Building shading situation of the location at the time of the survey: A. No shading B. Open-air Style C. Veranda Style D. Arcade Style E. Eaves Style
+
+8. Water body situation of the location at the time of the survey: A. With water body (within 1 m, about 3 m away) B. Without water body
+
+9. Direction of the water body at the location at the time of the survey: A. East B. South C. West D. North E. Below
+
+10. The physical activity before the test is:
+
+Sedentary sitting Sitting with minimal Stationary Standing with minimal _Intense exercise Slow walking Fast walking
+
+activity standing activity
+
+II. Subjective Comfort Situation
+
+1. thermal sensation
+
+Hot (+3) Warm (+2) Slightly warm Neutral (0) Slightly cool (—1) Cool (—2) Very cold (—3)
+
+GD
+2. moisture sensation
+Very humid (+3) Humid Slightly humid Neutral Slightly dry (—1) Dry Very dry
+4-1) as TT
+(+2) 0 (-2) (-3)
+3. perception of air velocity
+Very Strong (+3) Strong Slightly Strong Neutral Slightly Weak Quite Weak (—2) Very Weak
+rr Co rs Cor | TT
+(42) +1) 0 (-1) (-3)
+4. Sunlight intensity
+Very Strong (+3) Strong (+2) Slightly Strong Neutral (0) Slightly Weak Quite Weak (—2) Very Weak (—3)
+(41) (-1)
+5. Thermal comfort
+Extremely Relatively Comfortable  Comfortable(+1) Neutral (0) Uncomfortable Relatively Extremely
+Comfortable (+3) (42) (-1) Uncomfortable (—2) Uncomfortable (—3)
+
+Questionnaire distributors record real-time information during the surveys:
+
+Date: Time: Location:
+
+Air temperature: Relative Humidity: Air velocity: Black Globe Temperature:___
+
+Data availability [7] J. Han, A. Chong, J. Lim, et al., Microclimate spatio-temporal prediction using deep
+learning and land use data, Build. Environ. 253 (2024) 111358, https://doi.org/
+. . 10.1016/j.buildenv.2024.111358.
+Data will be made available on request. [8] H.Y. Zang, C.M. Hsieh, Y. Cang, et al., Microclimate adaptability analysis of
+waterfront traditional villages: a case study of Mingyuewan Village in Suzhou,
+References J. Water Clim. Change 14 (9) (2023) 3329-3344, https://doi.org/10.2166/
+wec.2023.415.
+. . : . . [9] M. Santamouris, Cooling the cities—a review of reflective and green roof mitigation
+
+[1] J. Rodriguez-Algeciras, et al., Influence of aspect ratio and orientation on large technologies to fight heat island and improve comfort in urban environments, Sol.
+courtyard thermal conditions in the historical centered of Camagiiey-Cuba, Renew. Energy 103 (2014) 682-703, https: //doi.org/10.1016/j.solener.2012.07.003.
+Energy 125 (2018), https:// doi.org/ 10.1016/j.renene.2018.01.082. . [10] S. Shooshtarian, C.K.C. Lam, I. Kenawy, Outdoor thermal comfort assessment: a
+
+[2] A.L. Pisello, V.L. Castaldo, C. Piselli, et al., Microclimate mitigation for reducing review on thermal comfort research in Australia, Build. Environ. 177 (2020)
+summer overheating in historic district. ISES EuroSun Conference, 2016. 106917, https: //doi.org/10.1016/j.buildenv.2020.106917.
+
+[3] W. Ghaffour, M.N. Ouissi, M.A.V. Dabat, Analysis of urban thermal environments [11] W. Triyuly, S. Triyadi, S. Wonorahardjo, Synergising the thermal behaviour of
+based on the perception and simulation of the microclimate in the historic city of water bodies within thermal environment of wetland settlements, Int. J. Energy
+Tlemcen, Smart Sustain. Built Environ. 2 (2021) 10, https://doi.org/10.1108/ Environ. Eng. 12 (1) (2021) 55-68, https://doi.org/10.1007/s40095-020-00355-z.
+SASBE-12-2019-0166. [12] J. Anders, S. Schubert, T. Sauter, et al., Modelling the impact of an urban
+
+[4] G. Li, N. He, C. Zhan, Evaluation of tree shade effectiveness and its renewal strategy development project on microclimate and outdoor thermal comfort in a mid-
+in typical historic districts: a case study in Harbin, China, Environ. Plann. b: Urban latitude city, Energ. Build. 296 (2023) 113324, https://doi.org/10.1016/j.
+
+Anal. City Sci. 49 (3) (2022) 898-914, https://doi.org/10.1177/ enbuild.2023.113324.
+2399808321 1029653, . : : [13] S.Y. Chan, C.K. Chau, T.M. Leung, On the study of thermal comfort and perceptions
+
+[5] D. Camuffo, Microclimate for Cultural Heritage: Conservation, Restoration, and of environmental features in urban parks: a structural equation modeling
+Maintenance of Indoor and Outdoor Monuments, 2013. approach, Build. Environ. 122 (2017) 171-183, https://doi.org/10.1016/j.
+
+[6] Y. Li, M. Yang, H. Bai, et al., A novel outdoor thermal comfort simulation model for buildenv.2017.06.014.
+heritage environments (OTC-SM-HE): verify the effectiveness in Gulangyu, China, [14] L. Liu, J. Wu, Z. Liang, et al., Spatio-temporal analysis of local thermal
+Build. Environ. 242 (8) (2023), https://doi.org/10.1016/j.buildenv.2023.110568, environment in waterfront blocks along the both sides of pearl river in Guangzhou,
+
+20
+
+
+### XLQJEM3W Study on the outdoor thermal environment and thermal comfort around campus clusters in subtropical urban areas
+EVIDENCE XLQJEM3W-X7YNBLXR-p5
+166 T. Xi et al. / Building and Environment 52 (2012) 162—170
+Table 3 _ ; neutral SET* of young students is about 24 °C in subtropical cities;
+Information on the measurement instruments, however, it seems that about 10% of the students voted their neutral
+Test factor Type of product Manufacturing Accuracy SET* to be over 24 °C. The relationship between the MRT and TSV is
+location shown in Fig. 6, and it is shown that the outdoor neutral MRT in
+Dry-bulb TR-72ui & double ‘Japan +0.3 °C & +5% RH Guangzhou is about 27 °C. No clear relationship is found between
+anne 7 air duct the TSV and the air temperature, revealing that the MRT plays
+relative humi ity . . ’ ‘ «
+Wind velocity ODF-6 & flag Taiwan 43x a more important role than temperature in people’s subjective
+Globe temperature GL-200 & Globe ball Japan +0.5% (20—50 °C) response to the outdoor thermal environment. .
+(0.15 m diameter) & +1% (50-120 °C) When the TSV is between —1.5 and 1.5, the thermal environ-
+Ground surface BES-01 China £0.5 °C ment is considered acceptable, which was first discussed by Fanger
+temperature in 1970 [12]. The occupied percentage of TSV, which is lower than
+1.5 in different SET* intervals is plotted in Fig. 7. It is shown that
+a 100% acceptable rate is observed when SET* is lower than 30 °C.
+where a; and V are the convective heat transfer coefficient and When SET* is lower than 32 °C a 78% acceptable rate is expected,
+wind velocity, respectively. The metabolic rate was set to 1.2, the and when SET* is between 32 °C and 34 °C the acceptable rate is
+cloth insulation was set following the instructions of the ASHRAE about 65%. The acceptable rate decreases sharply to about 30%
+Standard [11], and underwear was supposed to be medium. when the SET* is higher than 34 °C; however, the number of
+samples that the SET* is between 34 °C and 35 °C is very small.
+4. Results and analysis
+4.2. Outdoor thermal environment and thermal comfort in campus
+4.1. Subjective responses of the young students to the outdoor clusters in subtropical areas
+thermal environment in subtropical areas
+4.2.1. Outdoor thermal environment around campus clusters in
+The relationship between the thermal sensation vote (TSV) and subtropical areas
+SET* is analyzed using a simple regression method and shown in The temperature of all measurement points is shown in Figs. 8
+Fig. 5. The result of the short period investigation shows that the and 9, and it is found that the temperature swing of the
+Table 4
+Questions in the questionnaire survey of this study.
+Question | Please tick the scale to indicate how you feel at the moment.
+-3 -2 -1 0 1 2 3
+fooorrtirirtiriritiiviitiriitiiriitirirritirviifiriitiiiifiriiitiriii|
+Cold Cool Slightly cool Neutral Slightly Warm Warm Hot
+Would you like to be (circle appropriate answer)?
+Warmer No change Cooler
+Question 2 Would you like (circle appropriate answer)?
+More air movement No change Less air movement
+Question 3 Would you like (circle appropriate answer)?
+More sun No change More shade
+Question 4 Circle all the items closest to what you are wearing at this moment.
+Shorts OR short skirts Jeans OR other long pants OR long skirts
+Jumper OR/AND jacket Vest OR single top
+Short sleeved shirt Long sleeved shirt
+Shoes OR/and socks Sandals OR thongs
+Are your cloths mainly light or dark?
+Light Neutral Dark
+Question 5 Please tick the scale to indicate how you feel at the moment.
+0 1 2 3
+ee a ee ee ee a Ser oe ee ee
+Very comfortable Comfortable Slightly uncomfortable Uncomfortable
+
+
+### K22ZCYRE Constantly Tracking and Investigating People’s Physical, Psychological, and Thermal Responses in Relation to Park Strolling in a Severe Cold Region of China—A Case Study of Stalin Waterfront Park
+EVIDENCE K22ZCYRE-XSL38UJV-p6
+Sustainability 2023, 15, 7043 6 of 28
+a 9-point thermal scale to cater to actual climate conditions, in areas such as Guangzhou
+(13.3~28.4 °C), Changsha (8.6~30.2 °C), and Israel (8~30 °C) [83-85]. Harbin is an ex-
+ceptionally cold climate city and has an extremely cold winter, with the recorded lowest
+temperature being —37.7 °C [86]. Therefore, considering this particular outdoor thermal
+environment, the ASHRAE 7-point scale needs to be extended to a greater-precision scale
+(11-point scale) [62,86,87]. The 11-point scale of thermal sensation (LTS/OTS) that we used
+was as follows: —5: unbearably cold, —4: very cold, —3: cold, —2: cool, —1: slightly cool, 0:
+neutral, 1: slightly warm, 2: warm, 3: hot, 4: very hot, and 5: unbearably hot. The thermal
+acceptability vote was evaluated by using a 4-point scale (—2: completely unacceptable,
+—1: unacceptable, 1: acceptable, 2: completely acceptable), and thermal comfort was as-
+sessed by using a 7-point scale (—3: very uncomfortable, —2: uncomfortable, —1: slightly
+uncomfortable, 0: neutral, 1: slightly comfortable, 2: comfortable, 3: very comfortable), as
+in ordinary research.
+Name: Age: Gender: Height: Weight:
+Test Date: Time: Spot:
+1.Overall thermal sensation vote:
+ty __—___—
+-5, unbearably 4, very -3, -2, -1, slightly 0, 1, slightly 2, 3, 4, very 5, unbearably
+cold cold cold cool cool neutral warm warm hot hot hot
+2.Overall thermal comfort vote: 5. Thermal acceptability vote
+—-_—_—— -_-_-_———< cuc— <<  — —“cunuqwuwm
+-3, very -2, -1, slightly 0, 1, slightly 2, 3, very 2, completely
+uncomfortable uncomfortable uncomfortable neutral comfortable comfortable comfortable acceptable .
+3.Physical fitness index:
+1,
+-3, very -2, 1, tightly 0, 1, slightly 2, 3, very acceptable
+tired tired tired neutral energetic energetic energetic
+4.Emotional valence index: ws ceeplable
+-3, very 72, -1, slightly 0, 1, slightly 2, 3, very
+bored bored bored neutral pleased pleased pleased -2, completely
+unacceptable
+Local thermal sensation vote
+5, unbearably
+hot
+4, very
+hot
+4, very
+hot
+Vi slightly
+warm
+0,
+neutral
+-1, slightly
+cool
+cool
+an
+cold
+-4,very
+cold
+-5 unbearably
+cold
+Fore- chest back  fore- upper- hand thigh calf foot neck ear
+head arm arm
+Figure 3. Questionnaire of the psychological state and thermal response.
+
+
+### 2FYB6QCC Primary Exploration of Leisure Path Design along Songhua River by a Small Number of Sample Experiment, Considering Several Multiple Indexes
+EVIDENCE 2FYB6QCC-25M5IWMZ-p7
+Atmosphere 2022, 13, 1165 7 of 19
+Combining previous studies and the “eight-point measurement” recommended by EN
+ISO 9886:2004 standard ergonomics, physiological measures of thermal strain were evalu-
+ated [52]. Therefore, ten parts (as shown in Figure 5), including forehead, neck, back, breast,
+upper arm, lower arm, hand, thigh, lower leg, and foot, were selected as the loci of local skin
+temperature of the human body. The skin temperatures of these loci were automatically
+monitored and recorded by iButton, and the measurement and recording period was 1 min.
+Figure 5 shows the instrument and layout of human partial skin temperature and body
+core temperature measurement.
+
+Please fill in the blanks. ' Please mark it at the corresponding node.
+Personal Information Sheet Overall thermal sensation vote:
+{ -3 -2 -1 0 +1 +2 +3
+Serial number:______ ior ee
+very cool cool slightly cool neutral slightly hot hot very hot
+ARCI ees Thermal comfort vote:
+Gender: 3 -2 “1 9 +1 +2 +3 |
+Height: very uncomfortable ehgtviy neutral slightly comfortable very’
+Weight: i uncomfortable uncomfortable comfortable coniforteble
+SM: ' Physical fitness index vote:
+! -3 -2 -1 0 +1 +2 +3
+Body's core temperature: st ae ! i
+very active active slightly active neutral slightly tired tired very tired
+Date: Thermal pleasure index vote:
+Se i 3 2 “i 0 +1 2 +3
+Time: H \ \ ! I I
+------ [
+i very unpleasant _ slightly neutral slightly pleasant vert
+unpleasant unpleasant pleasant pleasant
+Please mark it at the corresponding node.
+Local thermal sensation vote:
+very hot i]
+hot | - -
+slightly hot _| _ . 4 5
+neutral B 5 5 ial x
+slightly cool _ | I . J I 5 L
+cool @ 4 - = = = 5 = 5 - 5
+forehead neck breast back upper arm thigh lower arm _ lower leg hand foot
+Figure 4. Questionnaire used for each participant in the experiment.
+
+The main season for visiting Stalin Park is summer, with the largest visitor flow in
+June, July, and August [53]. During the peak tourism period, the pattern of visitors in the
+park is as follows:
+
+e From 9:00 a.m. to 11:00 a.m.: the number of visitors begins to rise significantly.
+
+e =From 11:00 a.m. to 1:00 p.m.: the number of visitors remains stable or increases slightly.
+
+e From 1:00 p.m. to 5:00 p.m.: the number of visitors increases significantly for the
+second time.
+
+Moreover, more than 50% of visitors stay for 1~3 h [42].
+
+To ensure the universality of the sample data, the experiment was conducted over
+two periods when the number of visitors was relatively concentrated: 10:00-12:00 and
+12:30-14:30. Based on the transient research results of thermal comfort, Jim C.Y. proposed
+an improved method for an outdoor thermal comfort evaluation of “1-h acceptable thermal
+temperature range” [54]. Therefore, the experimental process of this study lasted for 2h
+each time and the outdoor experiment lasted for 1 h.
+
+
+### R25P482S Spatiotemporal analysis of microclimatic and environmental interactions with visualcompensation for thermalcomfort: Case studies in Hangzhou's urban waterfronts
+EVIDENCE R25P482S-8RHMZXDY-p7
+R. Xia et al. Urban Climate 61 (2025) 102428
+(a)Thermocouple recorder ia > td (d)Total radiation sensor
+UX100-014M bad ie ina 7 S-LIB-M003
+yy y ed
+(b)T-type thermocouple f P eC an
+TC6-T \ ye | Ke a
+ig | 5c 7 te ba bid spestend direction sensor
+cae al
+f ‘s is ley ———— — ’
+@ait temperature and humidity sensor € ee T ~w V4 Se .
+<<e me (recorder
+H21-USB
+(a) Mobile Weather Station
+\, — < © SS =
+4 hae ” —= wit Sa |
+a) =o. le ator SY Pal
+al ae eA ATO A > ee
+Cs a AQ Ria = wel...
+nie Ce \ OVO | Be ee =
+2 | he vr se ee ee
+| gee N. Vy Cel le
+gy 2 ; oo pee.
+(b) Setup of Mobile Weather Station on Site
+Fig. 4. Mobile Weather Station & Setup on Site.
+Table 2
+Questionnaire votes.
+Votes Gender Age Activity in last 10 Thermal comfort Thermal More shading/Cooling facilities Shading facilities
+mins sensation required? prefer
+-4 / / / uncomfortable much cool / /
+—3 / / / / cool / /
+—2 / / / slightly slightly cool / /
+uncomfortable
+0 / / / neutral neutral / /
++2 / / / slightly comfortable slightly warm / /
++3 / / / / warm / /
++4 / / / comfortable much warm / /
+
+1 male <17 sitting / / yes plants
+
+2 female 18-40 standing / / no shade structures
+
+3 / 41-65 walking / / / /
+
+4 / >65 running / / / /
+
+5 / / other / / / /
+
+In the present study, the Universal Thermal Climate Index (UTCI) is employed as the primary metric for evaluating outdoor thermal
+comfort. The UTCI is defined as the air temperature under reference conditions that elicits the same heat balance between the core and
+skin temperatures as experienced in the actual environment (UTCI official website, http://www.UTCL.org/). This study’s selection of
+the UTCI is underpinned by a detailed comparative analysis with other widely used indices. There are already some studies further
+validate UTCI’s efficacy in capturing TCV variations: (1) By combining the thermal comfort indices Physiological Equivalent Tem-
+perature (PET) and Universal Thermal Climate Index (UTCD, an analysis of the factory environment was conducted (He et al., 2023).
+
+7
+
+
+### 5U2TNVMD Experimental study and theoretical discussion of dynamic outdoor thermal comfort in walking spaces: Effect of short-term thermal history
+EVIDENCE 5U2TNVMD-QQLT2YMG-p13
+Y. Xie et al. Building and Environment 216 (2022) 109039
+Appendix A. Questionnaire [8] K. Shaaban, D. Muley, D. Elnashar, Temporal variation in walking behavior: an
+empirical study, Case Stud. Transport Pol. 5 (2017) 671-680, https://doi.org/
+. a . 10.1016/j.cstp.2017.07.001.
+1. What is the most accurate description of your thermal sensation [9] L.J. Carr, S.I. Dunsiger, B.H. Marcus, Walk Score™ as a global estimate of
+feeling at this moment? neighborhood walkability, Am. J. Prev. Med. 39 (2010) 460-463, https://doi.org/
+10.1016/j.amepre.2010.07.007.
+. . [10] H. Jin, S. Liu, J. Kang, Thermal comfort range and influence factor of urban
+A. Very cold; B. Cold; C. Cool; D. Slightly cool; E. Neutral; F. Slightly pedestrian streets in severe cold regions, Energy Build. 198 (2019) 197-206,
+warm; G. Warm; H. Hot; I. Very hot. https://doi.org/10.1016/j.enbuild.2019.05.054.
+[11] S.W. Kim, R.D. Brown, Pedestrians’ behavior based on outdoor thermal comfort
+. : ue and micro-scale thermal environments, Austin, TX, Sci. Total Environ. 808 (2022)
+; 9 > » TX,
+2. What is the sun’s relative position to you? 152143, https://doi.org/10.1016/j.scitotenv.2021.152143.
+[12] L.S.H. Lee, P.K. Cheung, C.K.W. Fung, C.Y. Jim, Improving street walkability:
+A. In front of me; B. Behind me; C. At my left side; D. At my right side; Diometeorological assessment of articiar paral shade structures in summer
+“14: sunny conditions, Int. J. Biometeorol. 64 (2020) 547-560, https://doi.org/
+E. Cloudy/Shaded by buildings/Shaded by trees. 10.1007/s00484.019-01840-9,
+[13] K. Labdaoui, S. Mazouz, M. Moeinaddini, M. Cools, J. Teller, The Street Walkability
+3. What is the most accurate description of your thermal comfort and Thermal Comfort Index (SWTCI): a new assessment tool combining street
+. design measurements and thermal comfort, Sci. Total Environ. 795 (2021) 148663
+D) . .
+status at this moment? https://doi.org/10.1016/j.scitotenv.2021.148663.
+[14] Y. Zhang, J. Liu, Z. Zheng, Z. Fang, X. Zhang, Y. Gao, Y. Xie, Analysis of thermal
+A. I feel very uncomfortable; B. I feel uncomfortable; C. I feel neither comfort during movement in a semi-open transition space, Energy Build. 225
+comfortable nor uncomfortable; D. I feel comfortable; E. I feel very (2020) 110312, https://doi.org/10.1016/j.enbuild.2020.110312, :
+[15] J. Li, J. Niu, T. Huang, C.M. Mak, Dynamic effects of frequent step changes in
+comfortable. outdoor microclimate environments on thermal sensation and dissatisfaction of
+pedestrian during summer, Sustain. Cities Soc. (2022) 103670, https://doi.org/
+4. What is your evaluation of the air temperature at this moment? 10,1016 /).2c8.2022,103670, ; ; ; ;
+[16] T.-P. Lin, Thermal perception, adaptation and attendance in a public square in hot
+and humid regions, Build. Environ. 44 (2009), https://doi.org/10.1016/j.
+A. Very low; B. Low; C. A little bit low; D. Just right; E. A little bit buildenv.2009.02.004, 2017-2026.
+high; F. High; G. Very high. [17] S. Lenzholzer, S. de Vries, Exploring outdoor thermal perception—a revised model,
+Int. J. Biometeorol. 64 (2020) 293-300, https://doi.org/10.1007/s00484-019-
+01777-z.
+5. What is your evaluation of the sunlight at this moment? [18] J.F. Nicol, M.A. Humphreys, Thermal comfort as part of a self-regulating system,
+Build. Res. Pract. 1 (1973) 174-179.
+. . . . . dap. . . [19] J.F. Nicol, M.A. Humphreys, Adaptive thermal comfort and sustainable thermal
+A. Very weak; B. Weak; C. A little bit weak; D. Just right; E. Alittle bit standards for buildings, Energy Build. 34 (2002) 563-572, https://doi.org/
+strong; F. Strong; G. Very strong. 10.1016/S0378-7788(02)00006-3.
+[20] R.J. de Dear, G.S. Brager, Developing an adaptive model of thermal comfort and
+. . : . 9 preference, Build. Eng. 104 (1998) 19.
+6. What is your evaluation of the wind speed at this moment? [21] ASHRAE Standard Committee, ANSI/ASHRAE Standard 55-2017: “Thermal
+Environmental Conditions for Human Occupancy,”, ASHRAE, Atlanta USA, 2017.
+A. Very weak; B. Weak; C. A little bit weak; D. Just right; E. A little bit [22] ASHRAE Standard Committee, 2017 ASHRAE Handbook: Fundamentals, SI edition,
+ASHRAE, Atlanta, USA, 2017.
+strong; F. Strong; G. Ve strong. > ° °
+8 8 8 G. Vv ty 8 [23] A. Middel, N. Selover, B. Hagen, N. Chhetri, Impact of shade on outdoor thermal
+comfort—a seasonal field study in Tempe, Arizona, Int. J. Biometeorol. 60 (2016)
+7. What is your evaluation of the humidity at this moment? 1849-1861, https://doi.org/10.1007/s00484-016-1172-5.
+[24] X. Chen, P. Xue, L. Liu, L. Gao, J. Liu, Outdoor thermal comfort and adaptation in
+. . . . . severe cold area: a longitudinal survey in Harbin, China, Build. Environ. 143
+A. Very dry; B. Dry; C. A little bit dry; D. Just right; E. A little bit (2018) 548-560, https://doi.org/10.1016/j.buildenv.2018.07.041.
+humid; F. Humid; G. Very humid. [25] J. Yu, G. Cao, W. Cui, Q. Ouyang, Y. Zhu, People who live in a cold climate:
+thermal adaptation differences based on availability of heating, Indoor Air 23
+: sng (2013) 303-310, https://doi.org/10.1111/ina.12025.
+8. What is the most accurate description of your level of accept- [26] Y.-C. Wu, A. Mahdavi, Assessment of thermal comfort under transitional
+ability for the current thermal environment? conditions, Build. Environ. 76 (2014) 30-36, https://doi.org/10.1016/j.
+buildenv.2014.03.001.
+A. Very unacceptable, I would like to go indoors immediately: [27] E.L. Kriiger, C.A. Tamura, P. Brode, M. Schweiker, A. Wagner, Short- and long-term
+om y P ? 8g ae : Y> acclimatization in outdoor spaces: exposure time, seasonal and heatwave
+B. Slightly unacceptable, but I can bear with it for a while; adaptation effects, Build. Environ. 116 (2017) 17-29, https://doi.org/10.1016/j.
+C. There is no feeling of unacceptance, I neither hate it nor like it; buildenv.201
+
+### XAHVYPMQ Synergistic effects of spatial morphology and thermal comfort on pedestrian activities in residential areas: A field-based study in Wuhan, China
+EVIDENCE XAHVYPMQ-C9BIWIVK-p20
+S. Xu et al. Building and Environment 287 (2026) 113782
+Point 1-D 50 Point 2-D
+a ay ie . o | oh
+35 '
+10 40 F 12
+30 : 35 | 10
+ops 8 30 |
+2 Z g 8
+= 20 ; 5 5 |
+E ° 5 20 6
+15 < 5 <
+4 15 7 i.
+0 10 4
+| | | ; | | | |
+9:00 10:00 11:00 15:00 16:00 17:00 9:00 10:00 11:00 15:00 16:00 17:00
+Point 1-E 55 Point 2-E
+26
+as 50 B
+35 jy 2 45
+30 20 40 a
+25 i 35 = 18
+20
+o 14 P30 16 E
+os Y 96 14
+g 10 2 & 20 ff 12 3
+5 102 5 1 ! ee:
+5 - 8 15 | 8
+0 LS. 6 10 . 6
+5 4 5 i q i 4
+‘3 al ala ae
+-15 0 -5 0
+9:00 10:00 11:00 15:00 16:00 17:00 9:00 10:00 11:00 15:00 16:00 17:00
+Point 1-F Point 2-F
+35 16 40 A 18
+30 14 35 is
+5 25 12 5 30
+we 20 10 £25 { 12
+15 < 1s gs <
+6
+10 10 6
+ws | | gn a | 4 —y 4
+' | 5 | | | | P
+2 \ \ 2
+of] le WL 0 :
+9:00 10:00 11:00 15:00 16:00 17:00 9:00 10:00 11:00 15:00 16:00 17:00
+Summer attendance —@R— 3=SummerUTCI The temperature ! range of
+Ls Winter attendance §=—®— = Winter UTCI
+Fig. Al. (continued).
+Appendix B
+Questionnaire on thermal comfort and residents’ activities
+Date:__Year__Month__Day Time:__:_ _ Spot: 01 02 013 014 05 016
+First: Basic information
+Age Gender: []Male []Female Height: cm Weight kg
+1. How long have you been here?
+Less than 5 min [J5~10 min [More than 5 min
+20
+
+EVIDENCE XAHVYPMQ-C9BIWIVK-p21
+S. Xu et al. Building and Environment 287 (2026) 113782
+2. What was the main activity in the past 15 min?
+LStand (Sit DLight activity (walking, walking the dog, stretching)
+LAppropriate exercise (equipment, brisk walking, jogging, dancing)
+LVigorous exercise (running, skipping, ball games)
+Second: Environmental comfort voting
+3. How hot or cold do you feel right now?
+LWery cold (—3) (Cold (—2) [Cool (—1) Neutral (0) Warm (1) (Hot (2)DVery hot(3)
+4. How comfortable do you feel about the current climate?
+[Very uncomfortable (—2) [JUncomfortable (—1) [JNeutral (0) (JComfortable (1)
+[Very comfortable(2)
+5. How do you feel about the outdoor air quality now?
+Good (—2) [Fair (—1) [Moderate (0) [Poor (1) [Severe (2)
+6. How do you accept the current climate environment?
+(1Completely unacceptable TJunacceptable (JModerate LJacceptable[JCompletely acceptable
+7. What are your expectations for the current environment?
+Colder Oi -2 O-1 mae) Ol O2 Hotter
+Less wind Oo -2 oO-1 O10 ol o2 More wind
+Drier oO -2 oO-1 Oo ol O2 More moist
+More shade Oo -2 oO-1 O10 ol o2 Less shade
+8. What are the main factors that influence your choice of activity venue within the community? (Multiple selections allowed)
+(1Comfortable temperature
+(Sunshine
+(Breeze
+L1Good green environment
+LShort distance (high accessibility)
+LActivity facilities (fitness equipment, basketball court, etc.)
+(1Commercial services (stores, convenience stores, grocery stores, restaurants)
+Leisure facilities (chairs, slides, swings, chess and card tables)
+LJOpen space
+LPrivate space
+Third: Physical activity survey
+9. Do you have a regular fitness routine?
+(Yes [JNo
+10. How much time do you spend in the community on average every day?
+(0~15 min []15~30 min []30~60 min (]1~2 h (More than 3 h
+@ Activity time period from to o’clock
+11. Where do you most often go for activities or sports in the community in this season?
+CRelatively open main square of the community [JOpen space between residential buildings Community trails Building overhead [Fitness
+equipment area [Leisure seats, pavilions, etc. next to green landscapes []Basketball courts, badminton courts and other professional sports venues
+LLeisure space near commercial areas
+@ What is your main activity?
+Light activities: such as sitting quietly, walking, chatting, etc.
+(Mo¢derate-intensity activities: such as brisk walking, dancing, etc.
+CKHigh-intensity activities: such as jogging, skipping, cycling, etc.
+(Others
+@ How often do you do activities?
+(11~2 times a week []3~5 times a week [JAlmost every day
+Data availability [2] D.J. Sailor, M. Georgescu, J.M. Milne, M.A. Hart, Development of a national
+anthropogenic heating database with an extrapolation for international cities,
+Atmos Environ 118 (2015) 7-18.
+Data will be made available on request. [3] Z. Wang, Nearby outdoor environments and seniors physical activities, Front Archit
+Res 3 (3) (2014) 265-270.
+References Ha jothing and activity of tourists and local people ina severely cold climate city,
+Build Environ 173 (2020) 106757.
+
+[1] Q. Cao, D. Yu, M. Georgescu, J. Wu, W. Wang, Impacts of future urban expansion [5] H. Lian, X. Li, W. Zhou, J. Zhang, H. Li, Pedestrian vitality characteristics in
+on summer climate and heat-related human health in eastern China, Environ Int pedestrianized commercial streets-considering temporal, spatial, and built
+112 (2018) 134-146. environment factors, Front Archit Res 14 (3) (2025) 630-653.
+
+21
+
+
+### X9W76WKA An analysis of influential factors on outdoor thermal comfort in summer
+EVIDENCE X9W76WKA-NV2TUHE3-p7
+Appendix. Thermal comfort questionnaire
+Date: __— (day) (month), (year)
+1.Age __;Gender_
+2. Where is your former place of residence?
+A. Urban Areas B.Town C. Suburbs D. Industrial Estates F. Rural Areas
+3. How long have you lived in Nanjing? ___——s months.
+4. What are you wearing now? ____—(A. Jacket ~—B.T-shirt)
+5. What do you think the maximum temperature is? ____—(°C).
+A.<26 B.27-29 C.29-31 D.31-33 E.33-35  F. 35-37 G37-39
+H.39-41 141-43 J.43-45 K.45-47 L.47-49 M.49-51 N51
+6. Rate the comfort level of this weather.
+A.Very comfortable B.Comfortable C.Normal D.Uncomfortable E.Very uncomfortable
+7.What is your perception of humidity today?___.
+A.Very damp B.Damp C.Normal D.Dry_ E.Very low
+8. What do you think about the strength of the solar radiation today? ___.
+A.Very weak B.Weak C.Normal D.Strong E.Very strong
+9. What do you think of the wind speed today?___.
+A. Comparatively high B.High C.Normal D.Low  E.Very low
+10. For how long do you exercise at a time (on average)? __—smiinutes.(Not applicable if you
+don’t exercise.)
+A.S20 B.20-40 C.40-60 D.60-80 E.80-100 F.100-120 G2120..
+How often do you exercise? ___ per time.
+A.lday B.2days C.3days D.4days E.5days F.6days G1-2weeks H. 22 weeks
+11. Do you have any of the following conditions? —
+A.Cold B.Stomach Upset C. Respiratory Disease D.None
+12. Do you have any of the following conditions? ___.( Mulltiple-Choice Questions)
+A.Myocarditis B.Coronary Disease C.Hypertension D.Hyperglycaemia E.Hyperlipidemia
+F. Heart Disease G Cerebrovascular Disease H.Pneumonia I. Diabetes J.None
+13. How do you feel? . A.Bad_ B. Not Bad
+® Springer
+

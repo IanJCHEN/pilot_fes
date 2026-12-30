@@ -1,0 +1,352 @@
+{
+  "totalResults": 3,
+  "returned": 3,
+  "start": 0,
+  "hasMore": false,
+  "nextStart": null,
+  "items": [
+    {
+      "key": "L4CRHQIN",
+      "version": 4473,
+      "library": {
+        "type": "user",
+        "id": 15895286,
+        "name": "My Library",
+        "links": {
+          "self": {
+            "href": "http://localhost:23119/api/users/15895286",
+            "type": "application/json"
+          },
+          "alternate": {
+            "href": "https://www.zotero.org/users/15895286",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/15895286/items/L4CRHQIN",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/15895286/items/L4CRHQIN",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "http://localhost:23119/api/users/15895286/items/VDVDP9BK",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 26350063
+        }
+      },
+      "meta": {
+        "creatorSummary": "Zhang et al.",
+        "parsedDate": "2026-01",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "L4CRHQIN",
+        "version": 4473,
+        "itemType": "journalArticle",
+        "title": "Analyzing spatial disparities in thermal comfort in a coastal city: A multi-parameter comparative study based on local climate zones",
+        "abstractNote": "Outdoor Thermal Comfort (OTC) serves as a critical indicator for evaluating sustainable and livable urban environments, where establishing urban thermal benchmarks provides scientific guidance for optimizing outdoor activities during extreme temperature seasons. Although OTC is conventionally associated with urban spatial morphology and frequently simulated through climatic parameters, it is significantly influenced by personal, social, and psychological factors. This study integrated questionnaire surveys with field measurements to investigate summer OTC characteristics in 14 public spaces within the main urban area of Dalian, Liaoning Province, China, classified under Local Climate Zones (LCZ). The research aimed to identify thermal benchmarks in typical environments and elucidate dominant influencing factors. Key findings revealed: (1) Significant variations in thermal perception across built environments, with LCZ A and LCZ 4 demonstrating superior thermal comfort, while LCZ 1\u20132 (compact high-rise/mid-rise zones) exhibited pronounced thermal discomfort. (2) Distinct thermal benchmarks emerged among different built environments during summer, despite similarities within LCZ classifications. (3) LCZ 5 (open mid-rise zones) displays the highest Neutral Universal Thermal Climate Index (NUTCI) threshold (23.28 \u25e6C), contrasting with the minimum value of LCZ 4 (20.46 \u25e6C). (4) Thermal perception is shaped by multidimensional interactions among physical, psychological, social, and personal factors, with spatial variations in dominant influences. This study provides empirical evidence for understanding the differential impacts of built environments on OTC in coastal cities during summer, while offering actionable insights for urban planning strategies to enhance outdoor thermal environments and resident well-being.",
+        "date": "01/2026",
+        "language": "en",
+        "shortTitle": "Analyzing spatial disparities in thermal comfort in a coastal city",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2210670725009011",
+        "accessDate": "2026-08-04T08:24:17Z",
+        "volume": "136",
+        "pages": "107031",
+        "publicationTitle": "Sustainable Cities and Society",
+        "DOI": "10.1016/j.scs.2025.107031",
+        "journalAbbreviation": "Sustainable Cities and Society",
+        "ISSN": "22106707",
+        "creators": [
+          {
+            "firstName": "Hongchi",
+            "lastName": "Zhang",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Yuqiu",
+            "lastName": "Wang",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Bingru",
+            "lastName": "Chen",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Jin",
+            "lastName": "Bai",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Jun",
+            "lastName": "Zhao",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Fei",
+            "lastName": "Guo",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Peisheng",
+            "lastName": "Zhu",
+            "creatorType": "author"
+          }
+        ],
+        "tags": [
+          {
+            "tag": "local climate zones"
+          },
+          {
+            "tag": "outdoor thermal comfort"
+          },
+          {
+            "tag": "thermal perception"
+          },
+          {
+            "tag": "urban climatology"
+          },
+          {
+            "tag": "urban planning"
+          }
+        ],
+        "collections": [
+          "LRCSDTU4",
+          "IALH9LQ7",
+          "X2JYG772",
+          "M8ELP63R",
+          "RLLYAIKE",
+          "FAF4HAXE",
+          "WXVG39JH",
+          "GF32IRNV",
+          "Z23HQNKQ",
+          "E2CJ3SKC",
+          "J7UZNMF7",
+          "CAHSIRNK"
+        ],
+        "relations": {
+          "dc:relation": [
+            "http://zotero.org/users/15895286/items/YGTAJK9Z"
+          ],
+          "dc:replaces": [
+            "http://zotero.org/users/15895286/items/3EYQY97I",
+            "http://zotero.org/users/15895286/items/YQBA6WI9"
+          ]
+        },
+        "dateAdded": "2026-03-04T07:42:38Z",
+        "dateModified": "2026-08-18T07:16:03Z"
+      }
+    },
+    {
+      "key": "XD6VK9K3",
+      "version": 4467,
+      "library": {
+        "type": "user",
+        "id": 15895286,
+        "name": "My Library",
+        "links": {
+          "self": {
+            "href": "http://localhost:23119/api/users/15895286",
+            "type": "application/json"
+          },
+          "alternate": {
+            "href": "https://www.zotero.org/users/15895286",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/15895286/items/XD6VK9K3",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/15895286/items/XD6VK9K3",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "http://localhost:23119/api/users/15895286/items/SHK4VZQK",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 6745489
+        }
+      },
+      "meta": {
+        "creatorSummary": "Ma et al.",
+        "parsedDate": "2021-05",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "XD6VK9K3",
+        "version": 4467,
+        "itemType": "journalArticle",
+        "title": "How to design comfortable open spaces for the elderly? Implications of their thermal perceptions in an urban park",
+        "date": "05/2021",
+        "language": "en",
+        "shortTitle": "How to design comfortable open spaces for the elderly?",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721000516",
+        "accessDate": "2026-03-04T07:10:24Z",
+        "volume": "768",
+        "pages": "144985",
+        "publicationTitle": "Science of The Total Environment",
+        "DOI": "10.1016/j.scitotenv.2021.144985",
+        "journalAbbreviation": "Science of The Total Environment",
+        "ISSN": "00489697",
+        "creators": [
+          {
+            "firstName": "Xiaoyan",
+            "lastName": "Ma",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Yu",
+            "lastName": "Tian",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Meng",
+            "lastName": "Du",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Bo",
+            "lastName": "Hong",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Borong",
+            "lastName": "Lin",
+            "creatorType": "author"
+          }
+        ],
+        "tags": [
+          {
+            "tag": "elderly"
+          },
+          {
+            "tag": "microclimate"
+          },
+          {
+            "tag": "outdoor thermal comfort"
+          },
+          {
+            "tag": "thermal perception"
+          },
+          {
+            "tag": "urban parks"
+          }
+        ],
+        "collections": [
+          "X2JYG772",
+          "M8ELP63R",
+          "RLLYAIKE",
+          "FAF4HAXE",
+          "WXVG39JH",
+          "GF32IRNV",
+          "J7UZNMF7",
+          "WDQMA2QE",
+          "CAHSIRNK"
+        ],
+        "relations": {
+          "dc:relation": [
+            "http://zotero.org/users/15895286/items/YGTAJK9Z"
+          ]
+        },
+        "dateAdded": "2026-03-04T07:10:24Z",
+        "dateModified": "2026-04-23T09:09:34Z"
+      }
+    },
+    {
+      "key": "DLMGBCJP",
+      "version": 4468,
+      "library": {
+        "type": "user",
+        "id": 15895286,
+        "name": "My Library",
+        "links": {
+          "self": {
+            "href": "http://localhost:23119/api/users/15895286",
+            "type": "application/json"
+          },
+          "alternate": {
+            "href": "https://www.zotero.org/users/15895286",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "http://localhost:23119/api/users/15895286/items/DLMGBCJP",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/users/15895286/items/DLMGBCJP",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "http://localhost:23119/api/users/15895286/items/X8VYND7S",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 8793773
+        }
+      },
+      "meta": {
+        "creatorSummary": "\u2068Lau\u2069 and \u2068Choi\u2069",
+        "parsedDate": "2021-12",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "DLMGBCJP",
+        "version": 4468,
+        "itemType": "journalArticle",
+        "title": "The influence of perceived aesthetic and acoustic quality on outdoor thermal comfort in urban environment",
+        "abstractNote": "Thermal comfort in outdoor space is essential for human health and human wellbeing. The comfortable outdoor space enhances urban livability and sustainability. Currently, the influence of environmental quality on human thermal comfort is not conclusive. Research on the interrelation between perceived environmental quality and subjective human thermal comfort is needed to have a concrete argument. This paper examines the relationship between perceived aesthetics, perceived acoustics, and the outdoor thermal comfort in Hong Kong during the hot summer, by conducting questionnaires and on-site meteorological measurement. Thermal sensation vote (TSV) showed a strong, negative association with the perceived aesthetics vote and acoustics vote as calculated for 1 \u25e6C UTCI bin. It was also revealed that the groups with satisfactory of perceived acoustic and aesthetics have a significantly higher comfort vote than that of unsatisfactory groups. Findings suggest that humans in a perceptually quiet and beautiful outdoor environment have a significantly higher thermal tolerance, and lower thermal sensitivity. This work provides valuable data on the effects of perceived environmental quality on outdoor thermal comfort in subtropical hot summers in high density urban settings. These findings help the urban development in the outdoor urban environment in our changing climate. Urban planner and designer can create a more satisfactory aesthetic and acoustic environment to improve the thermal tolerance and adaptation of individuals in the outdoor urban environment.",
+        "date": "12/2021",
+        "language": "en",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0360132321007307",
+        "accessDate": "2026-02-03T13:39:14Z",
+        "volume": "206",
+        "pages": "108333",
+        "publicationTitle": "Building and Environment",
+        "DOI": "10.1016/j.buildenv.2021.108333",
+        "journalAbbreviation": "Building and Environment",
+        "ISSN": "03601323",
+        "creators": [
+          {
+            "firstName": "Kevin Ka-Lun",
+            "lastName": "Lau",
+            "creatorType": "author"
+          },
+          {
+            "firstName": "Chun Yin",
+            "lastName": "Choi",
+            "creatorType": "author"
+          }
+        ],
+        "tags": [],
+        "collections": [
+          "33L59YXX",
+          "8WANHWZI",
+          "M8ELP63R",
+          "WDQMA2QE",
+          "CAHSIRNK"
+        ],
+        "relations": {
+          "dc:replaces": [
+            "http://zotero.org/users/15895286/items/WFPQA5LH"
+          ]
+        },
+        "dateAdded": "2025-09-08T08:22:38Z",
+        "dateModified": "2026-03-02T07:30:44Z"
+      }
+    }
+  ]
+}

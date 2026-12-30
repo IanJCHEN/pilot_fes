@@ -1,0 +1,35 @@
+www.nature.com/scientificreports/
+
+
+
+
+
+                                Fig. 4.  Questionnaire about visiting patterns in parks in summer.
+
+
+                             Statistical analysis
+                         To better study the thermal comfort characteristics of the elderly, this research divided the respondents into
+                          two groups: the elderly (those aged 60 and over) and the non-elderly (those under 60). An independent sample
+                                     t-test was used to test the environmental differences between shaded and unshaded spaces. Linear regression
+                          was adopted to derive the relationships between the thermal sensation vote (TSV) and SET, humidity sensation
+                              vote (HSV) and RH, and percentage dissatisfied (PD) and SET. Covariance analysis was used to test the
+                                  significant differences between various regression lines. In this study, the SET is defined under the ideal standard
+                           environment characterized by a radiation temperature that is roughly equal to the air temperature, a relative
+                            humidity of 50%, a metabolic rate consistent with the real environment, and standard clothing insulation and
+                                    air velocity that vary with the metabolic rate, aligned with correct standard environment in SET definition in29.
+                         Due to the large volume of on-site data, the “bin” method was repeatedly used in this study to ensure that
+                              the sample analysis more accurately represented the majority. Specifically, the data were divided into bins by
+                               operative temperature in 0.5 °C steps, and the values of the variables were averaged for each bin to analyze the
+                              averages by their weighted sample size. All statistical analyses were conducted using SPSS v 22.0 software (IBM,
+                     New York, NY, US), and all differences were accepted as significant at a 0.05 level.
+
+                       Results
+                          Microclimate’s parameters
+                              Table 2 presents the thermal environment parameters for shaded and unshaded open spaces during the survey
+                               period. According to one-way analysis of variance (ANOVA), significant differences were found between the
+                              meteorological parameters under shaded and unshaded conditions. The air temperature, globe temperature,
+                         and mean radiant temperature under shaded conditions were significantly lower than those under unshaded
+                               conditions, showing that the cooling effect of trees on the microclimate of the park was evident. The RH under
+                           shaded conditions was higher than that under unshaded conditions, resulting from the transpiration of the trees.
+
+Scientific Reports |    (2025) 15:23276                               | https://doi.org/10.1038/s41598-025-06785-1                                  5

@@ -1,0 +1,302 @@
+[
+  {
+    "block": 1,
+    "text": "Appendix C",
+    "tag": "p"
+  },
+  {
+    "block": 2,
+    "text": "Outdoor thermal comfort survey (Melbourne)",
+    "tag": "p"
+  },
+  {
+    "block": 3,
+    "text": "Date: ___/___/____ Time: ____:____am/pm     Survey location:______________________",
+    "tag": "p"
+  },
+  {
+    "block": 4,
+    "text": "Gender: 1 Male 0 Female              Age 1 18-24 / 2 25-44 / 3 45-64 / 4 65+",
+    "tag": "p"
+  },
+  {
+    "block": 5,
+    "text": "Country /Postcode: _______________________",
+    "tag": "p"
+  },
+  {
+    "block": 6,
+    "text": "Question 1: please circle how you feel now",
+    "tag": "p"
+  },
+  {
+    "block": 7,
+    "text": "Cold-3\nCool-2\nSlightly cool-1\nNeutral0\nSlightly warm1\nWarm2\nHot3",
+    "tag": "tbl"
+  },
+  {
+    "block": 8,
+    "text": "Question 1b: Would you like to be ",
+    "tag": "p"
+  },
+  {
+    "block": 9,
+    "text": "1 Warmer0 No change-1 Cooler ",
+    "tag": "p"
+  },
+  {
+    "block": 10,
+    "text": "Question 2: For today, would you like to be",
+    "tag": "p"
+  },
+  {
+    "block": 11,
+    "text": "1 More in the shade0 No change-1 Less in the shade ",
+    "tag": "p"
+  },
+  {
+    "block": 12,
+    "text": "Question 2b: Which garden location would you like more shade?Question 3: please tick ALL clothing of the person",
+    "tag": "p"
+  },
+  {
+    "block": 13,
+    "text": "Upper body:\n Hat Vest Singlet top\n Jumper Jacket Long sleeved shirt Short sleeved shirt / T-shirt\nLower body:\n Shorts Short skirt\n Jeans Other long pants Long skirt\nFootwear:\n Shoes Socks\n Sandals Thongs",
+    "tag": "tbl"
+  },
+  {
+    "block": 14,
+    "text": "*DRESS = short/long sleeved shirt/singlet top + short/long skirt",
+    "tag": "p"
+  },
+  {
+    "block": 15,
+    "text": "Question 4: Activity 5-10 minutes prior",
+    "tag": "p"
+  },
+  {
+    "block": 16,
+    "text": "For the last 5-10 minutes have you been mainly",
+    "tag": "p"
+  },
+  {
+    "block": 17,
+    "text": "1 Lying down  2 Sitting    3 Standing     4 Walking     5 Running   6 Other (please specify):",
+    "tag": "p"
+  },
+  {
+    "block": 18,
+    "text": "Question 5: Exposure 5-10 minutes prior",
+    "tag": "p"
+  },
+  {
+    "block": 19,
+    "text": "For the last 5-10 minutes were you mainly in",
+    "tag": "p"
+  },
+  {
+    "block": 20,
+    "text": "1 Outdoor, exposed (in the sun)2 Outdoor, shaded (including tree shade)",
+    "tag": "p"
+  },
+  {
+    "block": 21,
+    "text": "3 Indoor (no air conditioning)4 Air-conditioned ",
+    "tag": "p"
+  },
+  {
+    "block": 22,
+    "text": "Question 6: What is your main reason of visiting the garden? (Choose one option)",
+    "tag": "p"
+  },
+  {
+    "block": 23,
+    "text": "1 relaxation 2 garden’s scenery 3 time with family/friends 4 enjoy outdoors 5 exercise 6 view plant species  7 Other reasons (please specify):________________________",
+    "tag": "p"
+  },
+  {
+    "block": 26,
+    "text": "Outdoor thermal comfort survey (Guangzhou and Zhuhai)",
+    "tag": "p"
+  },
+  {
+    "block": 27,
+    "text": "Date: ___/___/____ Time: ____:____ Survey location:_______",
+    "tag": "p"
+  },
+  {
+    "block": 28,
+    "text": "Weather condition：1 sunny 2 partly cloudy 3 cloudy",
+    "tag": "p"
+  },
+  {
+    "block": 29,
+    "text": "Gender: 1 Male 0 Female  Age 1 17-24 / 2 25-44 / 3 45-64 / 4 65+                 ",
+    "tag": "p"
+  },
+  {
+    "block": 30,
+    "text": "Origin (Province and city) ____________________ ",
+    "tag": "p"
+  },
+  {
+    "block": 31,
+    "text": "How long have you been to Guangzhou/Zhuhai? 1 <3 months 2 3-12 months 3 1-3yrs 4 3-10yrs 5 >10yrs",
+    "tag": "p"
+  },
+  {
+    "block": 32,
+    "text": "Q1: How do you feel about the temperature right now? (please circle only one)",
+    "tag": "p"
+  },
+  {
+    "block": 33,
+    "text": "Cold-3\nCool-2\nSlightly cool-1\nNeutral0\nSlightly warm1\nWarm2\nHot3",
+    "tag": "tbl"
+  },
+  {
+    "block": 34,
+    "text": "Q2: How would you like to feel right now? (please circle only one)",
+    "tag": "p"
+  },
+  {
+    "block": 35,
+    "text": "Cold-3\nCool-2\nSlightly cool-1\nNeutral0\nSlightly warm1\nWarm2\nHot3",
+    "tag": "tbl"
+  },
+  {
+    "block": 36,
+    "text": "Q3: How do you feel about the humidity now? (Tick only one option)",
+    "tag": "p"
+  },
+  {
+    "block": 37,
+    "text": "1 Very dry 2 Dry  3 Neutral 4 Humid 5 Very humid",
+    "tag": "p"
+  },
+  {
+    "block": 38,
+    "text": "Q4: How do you feel about the wind now? (Tick only one option)",
+    "tag": "p"
+  },
+  {
+    "block": 39,
+    "text": "1 No wind 2 Little wind  3 Neutral  4 Windy 5 Too much wind",
+    "tag": "p"
+  },
+  {
+    "block": 40,
+    "text": "Q5: Are you under shade now? 1Yes 2No",
+    "tag": "p"
+  },
+  {
+    "block": 41,
+    "text": "Q6: How are you feeling now about the sunlight? (please circle only one)",
+    "tag": "p"
+  },
+  {
+    "block": 42,
+    "text": "Too dark-3\ndark-2\nSlightly dark-1\nNeutral0\nSlightly bright1\nBright 2\nToo bright3",
+    "tag": "tbl"
+  },
+  {
+    "block": 43,
+    "text": "Q7: For the current spot you are at now, would you like it to be…? ",
+    "tag": "p"
+  },
+  {
+    "block": 44,
+    "text": "1 Brighter2 No change3 Darker",
+    "tag": "p"
+  },
+  {
+    "block": 45,
+    "text": "Q8: For the current spot you are at now, would you like it to be…?",
+    "tag": "p"
+  },
+  {
+    "block": 46,
+    "text": "1 More in the shade2 No change3 Less in the shade ",
+    "tag": "p"
+  },
+  {
+    "block": 47,
+    "text": "Q9: For the current spot you are at now, would you like it to be…?",
+    "tag": "p"
+  },
+  {
+    "block": 48,
+    "text": "1 More humid2 No change 3 Less humid",
+    "tag": "p"
+  },
+  {
+    "block": 49,
+    "text": "Q10: For the current spot you are at now, would you like it to be…?",
+    "tag": "p"
+  },
+  {
+    "block": 50,
+    "text": "1 More windy2 No change 3 Less windy",
+    "tag": "p"
+  },
+  {
+    "block": 51,
+    "text": "Q11: Right now, how do you feel overall?",
+    "tag": "p"
+  },
+  {
+    "block": 52,
+    "text": "0 Very comfortable1 Comfortable 2 Uncomfortable 3 Very comfortable",
+    "tag": "p"
+  },
+  {
+    "block": 53,
+    "text": "Q12: In the past 15 minutes, have you been mainly…? (Tick only one option)",
+    "tag": "p"
+  },
+  {
+    "block": 54,
+    "text": "1 Lying down2 Sitting 3 Standing  4 Walking  5 Running  6 Other (please specify):_________________",
+    "tag": "p"
+  },
+  {
+    "block": 55,
+    "text": "Q13: In the past 15 minutes, were you mainly…? (Tick only one option)",
+    "tag": "p"
+  },
+  {
+    "block": 56,
+    "text": "1 Outdoor, exposed (in the sun) 2 Outdoor, shaded (including tree shade) 3 Indoor (no air con) 4 Air-con ",
+    "tag": "p"
+  },
+  {
+    "block": 61,
+    "text": "Tick all appropriate boxes to indicate respondent’s current attire. (*DRESS = SHORT/LONG SLEEVED SHIRT/SINGLET TOP + SHORT/LONG SKIRT)",
+    "tag": "p"
+  },
+  {
+    "block": 62,
+    "text": "Upper body\n Singlet top \n Short sleeved shirt\n Long sleeved shirt\n Topless\n\n Hat\n Headscarf\n Jacket\n Sunglasses\nLower body\n Shorts\n Yoga pants/tights\n Jeans\n Other long pants\n\n Short skirt\n Long skirt\n\n\nFootwear\n Shoes\n Socks\n Sandals\n Slippers",
+    "tag": "tbl"
+  },
+  {
+    "block": 63,
+    "text": "For the clothing insulation values of individual clothing garments used in the survey of Melbourne, Guangzhou and Zhuhai, please refer to Table C.1",
+    "tag": "p"
+  },
+  {
+    "block": 65,
+    "text": "Table C.1 Clothing insulation values of individual clothing garments (derived from ISO 9920 (2007)). The clothing insulation value of panties or panties and bra is 0.03 (ISO 9920, 2007), which is added to the overall clothing insulation values of survey respondents.",
+    "tag": "p"
+  },
+  {
+    "block": 66,
+    "text": "Garment description\nClothing insulation (Clo)\nSinglet top\n0.04\nShort-sleeved shirt\n0.15\nLong-sleeved shirt\n0.25\nVest\n0.20\nTopless\n0\nHat (cap)\n0.01\nHeadscarf*\n0.27\nJumper\n0.28\nJacket (light summer jacket)\n0.25\nShorts\n0.06\nYoga pants/tights\n0.25\nJeans\n0.25\nOther long pants\n0.25\nShort skirt\n0.15\nLong skirt\n0.25\nShoes\n0.02\nSocks\n0.02\nSandals/thongs\n0.02\nSlippers\n0.02",
+    "tag": "tbl"
+  },
+  {
+    "block": 67,
+    "text": "* Headscarf = 0.26 (Long-sleeve turtleneck (thin)) + 0.01 (cap)",
+    "tag": "p"
+  }
+]

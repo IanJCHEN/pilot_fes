@@ -1,0 +1,121 @@
+L. Li et al.
+
+Urban Climate 66 (2026) 102837
+
+the mean negative emotion score increased by 14.53. Under extreme heat, emotional responses became unstable. For instance,
+
+at 36.7 °C, viewing the scene increased the mean positive emotion score by 11.07 and the negative emotion score by 12.93.
+
+(4) Waterfront landscapes demonstrate restorative effects. Results from the PRS questionnaire indicated that, after viewing the
+
+scene, participants scored highest on Being away and Fascination, followed by Compatibility, and lowest on Extent. Under hot
+
+conditions in waterfront landscapes, higher wind speeds enhanced the restorative effect. For example, at a SET temperature of
+
+36.7 °C, compared to 32.1 °C and 34.3 °C, the mean scores for Being away, Fascination, and Compatibility increased signifi-
+
+cantly when wind speed was 1.5 m/s.
+
+(5) The design of therapeutic waterfront landscapes should consider the distance from the water, along with planting design and
+
+plant color. Close or medium distances are preferable. They provided both views of water and vegetation. Planting colors should
+
+avoid monotone green and incorporate red and pink tones to enhance restorative effects. Mass planting is effective for creating
+
+lush landscapes, whereas isolated planting should emphasize trunk aesthetics. Linear planting can enhance spatial expan-
+
+siveness and guide visual orientation.
+
+CRediT authorship contribution statement
+
+Li Li: Supervision, Methodology, Data curation, Conceptualization. Zixuan Zhang: Methodology, Data curation, Conceptualiza-
+
+tion. Riyi Li: Writing —- review & editing, Writing — original draft, Visualization. Wenhao Qiu: Visualization. Kexin Zhou: Method-
+
+ology. Nan Zhang: Resources. Lihua Zhao: Supervision. Qinglin Meng: Supervision.
+
+Author statement
+
+The paper conforms to the stated format requirements:
+
+(1) Abstract of 236 words;
+
+(2) Keywords: Waterfront landscapes; Thermal comfort; Virtual reality; Emotions; Perceived restorativeness;
+
+(3) Co-author assent: all co-authors are aware of and approve this submission;
+
+(4) Statement of prior publication: the paper has not been and will not be submitted simultaneously to other journals;
+
+(5) The information reported in the paper is accurate according to the best knowledge of the authors;
+
+(6) The authors are aware of the policy on plagiarism and self-plagiarism.
+
+Declaration of competing interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to
+
+influence the work reported in this paper.
+
+Acknowledgements
+
+This study was supported by the Guangdong Provincial Department of Education Innovation Team Project (No. 2023KCXTDO71).
+
+Appendix 1. The Realism Questionnaire
+
+Gender: —— Age: ——
+
+Please rate how realistic the virtual environment appeared to you from 1 to 7, where: 1 = Completely Unrealistic; = Neutral; 7 = Completely Realistic
+
+Sky
+
+1
+
+Tree
+
+1
+
+Shrub
+
+1
+
+Grass
+
+Water
+
+1
+
+Bridge
+
+Shadow
+
+1
+
+Appendix 2. The Igroup Presence Questionnaire
+
+You will now see a series of statements about the experience. There are no right or wrong answers in this questionnaire — your honest opinion is what matters most.
+
+You may notice that some items appear very similar. This is intentional and serves statistical purposes. Please respond to all questions solely based on this single
+
+experience.
+
+1. I experience a strong sense of presence in the VR world. (—3: Completely disagree, 3: Totally agree)
+
+-3
+
+—2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+2. I perceive the virtual environment as encompassing and surrounding me. (—3: Completely disagree, 3: Totally agree)
+
+(continued on next page)
+
+16

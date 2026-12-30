@@ -1,0 +1,423 @@
+P.K. Cheung, C.Y. Jim
+
+Building and Environment 151 (2019) 303-317
+
+Table 7
+
+Summary of questionnaire survey results.
+
+No.
+
+Question
+
+Variable
+
+Choice/statistics
+
+Frequency or
+
+%
+
+statistics
+
+Gender
+
+Female
+
+423
+
+51.0
+
+(By observation)
+
+Male
+
+407
+
+49.0
+
+Which of the following age group are you in?
+
+Age
+
+<15
+
+27
+
+3.3
+
+15-24
+
+173
+
+20.8
+
+25-44
+
+446
+
+53.7
+
+45-64
+
+163
+
+19.6
+
+> 64
+
+21
+
+2.5
+
+Mean
+
+0.57
+
+N/A
+
+How many and what types of garments are you wearing?
+
+Clothing insulation (clo)
+
+Median
+
+0.49
+
+SD
+
+0.29
+
+Min.
+
+0.12
+
+Max
+
+1.64
+
+What is your height and weight? (BMI is subsequently calculated and grouped)
+
+BMI (kg/m?)
+
+Underweight (< 18.5)
+
+107
+
+12.9
+
+Normal (18.5—23.0)
+
+477
+
+57.5
+
+Overweight (23.0-25.0)
+
+131
+
+15.8
+
+Obese (> 25.0)
+
+115
+
+13.9
+
+Exercise
+
+No
+
+772.
+
+93.0
+
+Did you do any physical exercise today?
+
+Yes
+
+58
+
+7.0
+
+How long have you been living in Hong Kong?
+
+Residence length (year)
+
+<5
+
+27
+
+3.3
+
+5-10
+
+24
+
+2.9
+
+10-15
+
+45
+
+5.4
+
+15-20
+
+102
+
+12.3
+
+> 25
+
+632
+
+76.1
+
+Outdoor time (min)
+
+<10
+
+260
+
+31.3
+
+How long have you been staying outdoor?
+
+11-20
+
+206
+
+24.8
+
+21-30
+
+148
+
+17.8
+
+31-60
+
+96
+
+11.6
+
+> 60
+
+120
+
+14.5
+
+How often do you come to this park?
+
+Visit frequency
+
+First time
+
+254
+
+30.6
+
+Weekly
+
+168
+
+20.2
+
+Monthly
+
+106
+
+12.8
+
+128
+
+15.4
+
+Yearly
+
+Less than once a year
+
+174
+
+21.0
+
+Which kind of lifestyle do you prefer?
+
+Lifestyle
+
+City (e.g. shopping)
+
+110
+
+13.3
+
+240
+
+28.9
+
+No preference
+
+Nature (e.g. hiking)
+
+480
+
+57.8
+
+10
+
+Do you feel uncomfortable with the sunlight and glare?
+
+Glare
+
+No
+
+569
+
+68.6
+
+Yes
+
+261
+
+31.4
+
+11
+
+Do you feel uncomfortable with the air quality?
+
+Air quality
+
+No
+
+632
+
+76.1
+
+Yes
+
+198
+
+23.9
+
+12
+
+Acoustics
+
+No
+
+642
+
+77.3
+
+Do you feel uncomfortable with the acoustic environment?
+
+Yes
+
+188
+
+22.7
+
+13
+
+Do you feel uncomfortable with the smell of the environment?
+
+Odour
+
+No
+
+789
+
+95.1
+
+Yes
+
+41
+
+4.9
+
+14
+
+What is your thermal sensation at this moment?
+
+TSV
+
+Very cold = —4
+
+0.1
+
+Cold = —3
+
+1.1
+
+Cool = —2
+
+61
+
+7.3
+
+164
+
+19.8
+
+Slight cool = —1
+
+Neutral = 0
+
+258
+
+31.1
+
+Slightly warm = +1
+
+109
+
+13.1
+
+Warm = +2
+
+100
+
+12.0
+
+Hot = +3
+
+100
+
+12.0
+
+Very hot = +4
+
+28
+
+3.4
+
+15
+
+Want cooler = —1
+
+420
+
+50.6
+
+Do you prefer the thermal environment to be cooler, warmer or no change?
+
+Thermal preference
+
+Want no change = 0
+
+353
+
+42.5
+
+Want warmer =
+
++1
+
+57
+
+6.9
+
+(continued on next page)
+
+308

@@ -1,0 +1,83 @@
+Buildings 2026, 16, 1303
+
+27 of 30
+
+summer. Meanwhile, psychological adaptation and environmental disturbances may
+
+increase the variability of subjective thermal evaluations.
+
+(3)
+
+Spatial elements play a significant role in regulating outdoor thermal comfort. Spatial
+
+openness, represented by the Sky View Factor (SVF), shows a positive correlation
+
+with PET, with the strongest influence occurring during midday when solar radiation
+
+is most intense. Water bodies exhibit a clear cooling effect within a proximity range
+
+of 0-1 m. In addition, composite surface materials demonstrate more stable thermal
+
+environmental performance compared with single materials.
+
+(4)
+
+Based on these findings, the optimization of thermal comfort in rural public spaces
+
+should focus on three aspects: regulation of spatial openness, optimization of water-
+
+body layouts, and diversification of surface materials. Strategies such as increasing
+
+tree shading, rationally organizing waterfront activity spaces, and optimizing paving
+
+material combinations can effectively improve outdoor thermal environments and
+
+enhance spatial comfort during summer.
+
+Author Contributions: Conceptualization, X.Y., X.L. and R.Z.; methodology, X.Y. and X.L.; soft-
+
+ware, X.Y.; validation, X.Y.; formal analysis, X.Y.; investigation, X.Y. and X.L.; data curation, X.Y.;
+
+writing—original draft preparation, X.Y.; writing—review and editing, X.Y. and X.L.; visualization,
+
+X.Y.; supervision, R.Z. All authors have read and agreed to the published version of the manuscript.
+
+Funding: This research was funded by the Postgraduate Practice and Innovation Program of Jiangsu
+
+Province (Grant No. SJCX25_1315).
+
+Institutional Review Board Statement: The study was conducted in accordance with the Declara-
+
+tion of Helsinki, and approved by the Ethics Committee of Medical Ethics Committee of Jiangnan
+
+University (protocol code JUN202506RBO70, June 2025).
+
+Informed Consent Statement: Informed consent was obtained from all subjects involved in the study.
+
+Data Availability Statement: The raw data supporting the conclusions of this article will be made
+
+available by the authors on request.
+
+Acknowledgments: The authors would like to thank the local village committees and residents
+
+for their cooperation during the field investigation. During the preparation of this manuscript, the
+
+authors used ChatGPT (OpenAI, GPT-4) for language editing and text refinement. The authors have
+
+reviewed and edited the output and take full responsibility for the content of this publication.
+
+Conflicts of Interest: The authors declare no conflicts of interest.
+
+Appendix A
+
+Outdoor Thermal Comfort Questionnaire
+
+Dear Sir/Madam, Hello! I am a postgraduate student from the School of Design,
+
+Jiangnan University. Iam conducting a questionnaire survey on outdoor thermal comfort.
+
+Please tick the appropriate box (,/) and fill in the correct information on the blank lines.
+
+Thank you for your cooperation!
+
+https: / /doi.org/10.3390/buildings16071303

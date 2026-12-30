@@ -1,0 +1,65 @@
+280 Int J Biometeorol (2020) 64:277-291
+the questionnaire. Participants assessed their thermal sensa- thermal environment resulting from the effect of the solar an-
+tion and its variation as they moved through the spatial se- gles and the sun and shade patterns in the space at different
+quence from one point to the other. The questionnaire was __ times of the day. There were 5 to 10 participants per day, re-
+designed with a benchmark of actual sensation vote recorded _ peating both walks. The initial part of the questionnaire includ-
+for every focus point of the walk. This facilitates the compar- ed completing general data about gender, age range, clothing
+ative analyses of ASVs between walking points, but also the —_level to indicate clothing insulation and, finally, food and/or
+recording of the perceived differential ASV (dASV, i.e. the — drink consumption. General data concerning the time span of
+variation in thermal sensation between two interconnected — the walk was completed by the researcher at the time of ques-
+urban spaces). The thermal walks questionnaire was devel- _ tionnaire collection. Due to the nature of the research that uses
+oped including the evaluation of various aspects of thermal _ sense-walking techniques, the engagement of participants on a
+perception: thermal sensation, wind sensation, sunlight sensa- _—_ long-term basis (repeating the same walk twice in the same
+tion, perceived thermal comfort and differential thermal sen- day) and the duration of every survey (30-40 min), the recruit-
+sation (AASV), shown in Table 2. ment of participants was challenging.
+
+Participants were randomly selected. The groups of partici- The study is based on a longitudinal approach with some
+pants consisted mainly of people working in the street, re- —_— participants engaging in a dynamic assessment of their ther-
+searchers and general inhabitants of the city, who were shortly — mal perception (Table 3). Completed questionnaires are usu-
+briefed about the nature of the research before the walk. An _ ally twice the number of participants, as 90% of those partic-
+open-ended question on the quality of space allowed for any —_ipated in both walks of the day of fieldwork. The age range is
+biased appreciations of the walks. They were studied ina natural _fairly well represented with one peak at the category of 25-34.
+situation that would inherently involve walking, to evaluate their © Clothing levels for summer and winter conditions vary be-
+perception of the thermal and spatial environment. The survey — tween 0.30-0.70 and 1.00—1.65 respectively which are con-
+was completely structured and prearranged with people froma _ sidered appropriate for each season.
+wide range of background that had given consent of participation
+beforehand. In the structured questionnaire, the participants were
+asked to concentrate on the variations that might occur between The microclimate of two spatial sequences
+different points of the walk, in terms of their thermal sensation,
+preferences and characteristics of the space around them. A series of graphs (and DEMs) show the combination of
+
+Overall 314 thermal walks questionnaires were completed — multiparametric data that depict the variations in microclimatic
+in London and Rome. Participants walked and evaluated their — conditions (graphs (c) and (d)) and actual sensation votes
+thermal sensation, state of comfort and the surrounding space at —_ (graphs (a) and (b)) during the thermal walks. Figure 2 focuses
+six different points along the given route, completing the rele- —_ on the thermal walks in Rome during summer 2012 for every
+vant questionnaire section with both close- and open-ended — minute of the walk from point A to point F at 12 noon and
+questions. The walks were repeated daily during the monitoring 2 pm. At 12 noon the most thermally pleasant variation
+periods at 12 pm and 2 pm, to evaluate the differences in the (approx. 60% of participants) occurred in spaces D (H/W = 6,
+Table 2 The questionnaire was designed to record changes in the thermal sensation of pedestrians during their movement (in a 5-point scale: colder,
+cooler, none, warmer, hotter) and perceived comfort condition
+Question 1 (ASV)
+
+How do you find the thermal environment at this precise moment?
+
+Temperature
+
+a) Cold b) Cool c) Neither warm nor cool d) Warm e) Hot
+
+Wind
+
+a) No wind b) Breeze c) OK d) Windy e) Too windy
+Sun
+
+a) Would like more b) OK c) too much sun
+
+Question 2 (AASV)
+
+Do you feel a thermal variation in relation to your previous sensation?
+
+a) Colder b) Cooler c) No variation d) Warmer e) Hotter
+Question 3 (PTC)
+
+You find this:
+
+a) Uncomfortably cold b) Uncomfortably cool c) Comfortable d) Uncomfortably warm e) Uncomfortably hot
+a Springer

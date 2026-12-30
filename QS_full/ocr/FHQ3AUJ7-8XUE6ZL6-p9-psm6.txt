@@ -1,0 +1,48 @@
+J. Spagnolo, R. de Dear! Building and Environment 38 (2003) 721—738 729
+Outdoor Thermal Comfort Questionnaire
+NOTE: This questionnaire is entirely voluntary. If you do not wish to complete it,
+or any part of it, you are under no obligation to do so
+Date:__ f/f Time: __:__ am/pm Gender: Male / Female
+eee
+Question 1: TEMPERATURE
+Dressed as you are at the moment, please tick the scale to indicate how YOU
+currently feel.
+Sightty Sighiy
+Cold Cool Cool Neutral Warm Wam Hot
+ee ee eee
+Would you like to be (circle appropriate answer)?
+Warmer No change Cooler
+ee
+Question 2: WIND
+Would you like (circle appropriate answer):
+More air movement No change Less air movement
+eee
+Question 3: SUN
+Would you like (circle appropriate answer):
+More sun No change more shade
+Question 4: CLOTHING
+Circle ALL the items closest to what you are wearing at this moment:
+Shorts OR short skirt Jeans OR other long pants OR long skirt
+Jumper AND/OR Jacket Vest OR singlet top
+Short sleeved shirt Long sleeved shirt
+Shoes AND/OR socks Sandals OR thongs
+Are your clothes mainly LIGHT or DARK in colour (circle appropriate answer).
+Question 5: ACTIVITY
+For the last half hour have you been mainly (circle appropriate answer):
+Sleeping Sitting Standing Waiking
+Fig. 2. The questionnaire used in this project.
+wind in the former index. The winter mean OUT_SET™ was Fig. 3 shows the distribution of subjective thermal comfort
+higher than ET* due to the increased clothing insulation of votes by season. The distribution of votes on the ASHRAE
+the winter subjects, however this was partially offset by wind scale (ASH in Fig. 3a) showed a seasonal skewing towards
+effects. the “cool” end of the scale in winter and the “warm” end in
+As shown in Table 3, the temperatures experienced by summer, as expected. The air temperature preference votes
+our subjects were consistent with the climatology of Syd- (Fig. 3b) showed a large proportion of the sample in both
+ney described in the Methods section, and while the wind seasons wanting “no change” in the air temperature and
+speeds measured were considerably lower than the mean also the same seasonal biases. A similar pattern was evident
+recordings, many of the sites visited had some form of wind for air movement preference votes (Fig. 3c) with, again, a
+break. From a data-analytic point of view more extreme days large proportion of both summer and winter samples want-
+(unusually hot days in summer and unusually cold days in ing “no change” in air movement, and further evidence of
+winter) would have been desirable. However the complex a seasonal bias. The winter results for sun/shade preference
+legal and logistical processes leading up to each field cam- (Fig. 3d) showed the majority of the sample voted “want
+paign precluded any purposive weather selection within our more sun” but in summer, the largest proportion of the sam-
+sampling procedure. ple voted “no change” . It is likely that both summer and

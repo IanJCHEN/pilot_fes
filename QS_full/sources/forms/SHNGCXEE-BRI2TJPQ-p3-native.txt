@@ -1,0 +1,68 @@
+                          ARTICLE IN PRESS
+
+                       M. Nikolopoulou, S. Lykoudis / Building and Environment 41 (2006) 1455–1470                         1457
+
+ A  grey  globe thermometer was  considered more     handle the bulk of the data and ensure the validity of the
+appropriate for comfort studies outdoors, as opposed      results. Overall, nearly 10,000 interviews were carried
+to the customary black coloured globe thermometer. A     out at the seven different cities across Europe, which
+black thermometer without correction for people’s solar     forms a signiﬁcant database with a wealth of informa-
+thermal reﬂectivity assumes that all people in the sun are      tion. More speciﬁcally, the number of people  inter-
+black wearing black clothing, therefore overestimating     viewed at the different cities and seasons is presented in
+MRT in these conditions. To ensure consistency among     Table 2.
+the different teams that would be carrying out the ﬁeld
+surveys, a globe of matt grey colour of 0.5 reﬂectance      3.1. Microclimatic data
+was employed.
+  For the acoustic and luminous environment, sound    A summary of the average climatic information for
+pressure levels and illuminance levels were recorded.        the different interview periods, at the different  cities
+                                                            across Europe, is presented in Table 3. Air temperature
+2.1.2. Human monitoring—questionnaire                      (1C), relative humidity (%), wind speed (m s  1) and
+  People were studied in their natural environment, to     globe  temperature  (1C)  as an  indication  of  solar
+evaluate their perception of the thermal, luminous and      radiation are presented for the  different monitoring
+acoustic environment. Issues affecting the use of space       sites, the closest meteorological station and the long-
+(patterns of use, groups of people using the space,     term climatic average for the respective seasons.
+preferences within the area, etc.) were also investigated        Overall,  the  microclimatic  data  recorded  at  the
+in a questionnaire compiled for the study. This paper      interview  periods  are  in accordance with  the data
+concentrates on evaluation of the thermal environment     recorded at the meteorological station for all cities and
+and comfort conditions.                                     seasons, with small differences attributed to the effect of
+  The interviewees were reporting their evaluation of     the urban fabric. Similarly, the large differences in wind
+different microclimatic parameters either on a 5- or 3-     speeds are due to the fact that at the different sites wind
+point scale, as well as their assessment of their overall     speed was measured at about 1 m high, whereas at the
+comfort state (Table 1).                                    meteorological station the respective height  is 10 m,
+                                                        unobstructed by buildings and vegetation.
+                                                     However, comparing  the recorded data with  the
+                                                         average climatic data there are signiﬁcant differences,3. Data analysis
+                                                            as far as the air temperature  is concerned. Based on
+                                                               climatic analysis performed by the Climatic Research  Extensive statistical treatment of the data was carried
+                                                     Unit of the University of East Anglia [9], this could beout and a statistical analysis scheme was developed to
+                                                          explained by the fact that the years 2001 and 2002, when
+                                                     our surveys were carried out, have been within the 10
+Table 1                                                         hottest years for Europe since 1856. This is the case for
+Extract from the questionnaire related to the thermal environment
+                                                                            all cities and particularly apparent for spring and winter,
+At the moment, do you ﬁnd it:                               where e.g. in Firbourg the winter departure is 7 1C, while
+                                   very cold                          in Milan and Cambridge,  in  spring,  the  difference
+                                   cool                         between the meteorological data and average climatic
+                                     neither cool nor warm
+                                                        data for the period is nearly 11 1C and 14 1C, respec-
+                          warm
+                                   very hot                             tively. Autumn values are in the same cases cooler than
+What do you think of the sun at this moment? (only asked if sunny)
+                         You would prefer more
+                    OK
+                                                                    Table 2                                 too much sun
+What do you think of the wind at this moment?                     Number of interviews carried out at the different cities, at different
+                                                                            seasons, in the context of RUROS                                         stale
+                                                  little wind
+                                                                      Summer   Autumn   Winter   Spring   Year
+                    OK
+                               windy                                                                 Athens            418       360       418      307     1503
+                                 too much wind                                                                         Thessaloniki        600       509       335      369     1813
+What do you think of the humidity at this moment?
+                                                                Milan             308       393       207      265     1173
+                          damp                                                                    Fribourg           452       427       540      501     1920
+                    OK                                                               Cambridge         341       185        85      337      948
+                                 dry                                                                        Shefﬁeld           301       216       200      291     1008
+Are you feeling comfortable?
+                                                                       Kassel             301       209        74      240      824
+                                    yes
+                             no                                  Total per season   2721      2299      1859     2310     9189

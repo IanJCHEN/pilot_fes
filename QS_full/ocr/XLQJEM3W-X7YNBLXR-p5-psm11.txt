@@ -1,0 +1,287 @@
+166
+
+T. Xi et al. / Building and Environment 52 (2012) 162—170
+
+Table 3
+
+Information on the measurement instruments.
+
+neutral SET* of young students is about 24 °C in subtropical cities;
+
+however, it seems that about 10% of the students voted their neutral
+
+Test factor
+
+Type of product
+
+Manufacturing Accuracy
+
+SET* to be over 24 °C. The relationship between the MRT and TSV is
+
+location
+
+shown in Fig. 6, and it is shown that the outdoor neutral MRT in
+
+Dry-bulb
+
+TR-72ui & double
+
+Japan
+
++0.3 °C & +5% RH
+
+Guangzhou is about 27 °C. No clear relationship is found between
+
+temperature &
+
+air duct
+
+the TSV and the air temperature, revealing that the MRT plays
+
+relative humidity
+
+a more important role than temperature in people’s subjective
+
+Wind velocity
+
+QDF-6 & flag
+
+Taiwan
+
++3%
+
+Globe temperature
+
+GL-200 & Globe ball Japan
+
++0.5% (20—50 °C)
+
+response to the outdoor thermal environment.
+
+(0.15 m diameter)
+
+& +£1% (50-120 °C)
+
+When the TSV is between —1.5 and 1.5, the thermal environ-
+
+Ground surface
+
+BES-01
+
+China
+
++£0.5 °C
+
+ment is considered acceptable, which was first discussed by Fanger
+
+temperature
+
+in 1970 [12]. The occupied percentage of TSV, which is lower than
+
+1.5 in different SET* intervals is plotted in Fig. 7. It is shown that
+
+a 100% acceptable rate is observed when SET* is lower than 30 °C.
+
+where a; and V are the convective heat transfer coefficient and
+
+When SET* is lower than 32 °C a 78% acceptable rate is expected,
+
+wind velocity, respectively. The metabolic rate was set to 1.2, the
+
+and when SET* is between 32 °C and 34 °C the acceptable rate is
+
+cloth insulation was set following the instructions of the ASHRAE
+
+about 65%. The acceptable rate decreases sharply to about 30%
+
+Standard [11], and underwear was supposed to be medium.
+
+when the SET* is higher than 34 °C; however, the number of
+
+samples that the SET* is between 34 °C and 35 °C is very small.
+
+4. Results and analysis
+
+4.2. Outdoor thermal environment and thermal comfort in campus
+
+4.1. Subjective responses of the young students to the outdoor
+
+clusters in subtropical areas
+
+thermal environment in subtropical areas
+
+4.2.1. Outdoor thermal environment around campus clusters in
+
+The relationship between the thermal sensation vote (TSV) and
+
+subtropical areas
+
+SET* is analyzed using a simple regression method and shown in
+
+The temperature of all measurement points is shown in Figs. 8
+
+Fig. 5. The result of the short period investigation shows that the
+
+and 9, and it is found that the temperature swing of the
+
+Table 4
+
+Questions in the questionnaire survey of this study.
+
+Question | Please tick the scale to indicate how you feel at the moment.
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+fooorrtirirtiriritiiviitiriitiiriitirirritirviifiriitiiiifiriiitiriii|
+
+Cold
+
+Cool
+
+Slightly cool
+
+Neutral
+
+Slightly Warm
+
+Warm
+
+Hot
+
+Would you like to be (circle appropriate answer)?
+
+Warmer
+
+Cooler
+
+No change
+
+Question 2 Would you like (circle appropriate answer)?
+
+More air movement
+
+No change
+
+Less air movement
+
+Question 3 Would you like (circle appropriate answer)?
+
+More sun
+
+No change
+
+More shade
+
+Question 4 Circle all the items closest to what you are wearing at this moment.
+
+Shorts OR short skirts
+
+Jeans OR other long pants OR long skirts
+
+Jumper OR/AND jacket
+
+Vest OR single top
+
+Short sleeved shirt
+
+Long sleeved shirt
+
+Shoes OR/and socks
+
+Sandals OR thongs
+
+Are your cloths mainly light or dark?
+
+Light
+
+Neutral
+
+Dark
+
+Question 5 Please tick the scale to indicate how you feel at the moment.
+
+0
+
+1
+
+2
+
+I
+
+1
+
+1
+
+rn
+
+1
+
+!
+
+1
+
+1
+
+1
+
+1
+
+|
+
+1
+
+1
+
+1
+
+rn
+
+!
+
+1
+
+1
+
+1
+
+1
+
+|
+
+1
+
+rn
+
+1
+
+rn
+
+i]
+
+1
+
+1
+
+1
+
+t
+
+Very comfortable
+
+Comfortable
+
+Slightly uncomfortable
+
+Uncomfortable

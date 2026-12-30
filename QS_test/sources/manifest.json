@@ -1,0 +1,621 @@
+[
+  {
+    "key": "DLMGBCJP",
+    "attachment_key": "X8VYND7S",
+    "pdf_pages": [
+      11
+    ],
+    "locator": "Appendix 1",
+    "evidence_type": "questionnaire form",
+    "path": "/Users/ianchenj/Zotero/storage/X8VYND7S/Lau and Choi - 2021 - The influence of perceived aesthetic and acoustic quality on outdoor thermal comfort in urban enviro.pdf",
+    "title": "The influence of perceived aesthetic and acoustic quality on outdoor thermal comfort in urban environment",
+    "date": "12/2021",
+    "doi": "10.1016/j.buildenv.2021.108333",
+    "authors": "Lau, Kevin Ka-Lun; Choi, Chun Yin",
+    "zotero_link": "zotero://select/library/items/DLMGBCJP",
+    "selection_reason": "Raster appendix with environmental and thermal items",
+    "source_sha256": "6c8df72f012d210be6f1efe0692530fcd1b6bb0fe05e228c8f62a4d0c70e7f47",
+    "metadata": {
+      "key": "DLMGBCJP",
+      "version": 4468,
+      "itemType": "journalArticle",
+      "title": "The influence of perceived aesthetic and acoustic quality on outdoor thermal comfort in urban environment",
+      "abstractNote": "Thermal comfort in outdoor space is essential for human health and human wellbeing. The comfortable outdoor space enhances urban livability and sustainability. Currently, the influence of environmental quality on human thermal comfort is not conclusive. Research on the interrelation between perceived environmental quality and subjective human thermal comfort is needed to have a concrete argument. This paper examines the relationship between perceived aesthetics, perceived acoustics, and the outdoor thermal comfort in Hong Kong during the hot summer, by conducting questionnaires and on-site meteorological measurement. Thermal sensation vote (TSV) showed a strong, negative association with the perceived aesthetics vote and acoustics vote as calculated for 1 ◦C UTCI bin. It was also revealed that the groups with satisfactory of perceived acoustic and aesthetics have a significantly higher comfort vote than that of unsatisfactory groups. Findings suggest that humans in a perceptually quiet and beautiful outdoor environment have a significantly higher thermal tolerance, and lower thermal sensitivity. This work provides valuable data on the effects of perceived environmental quality on outdoor thermal comfort in subtropical hot summers in high density urban settings. These findings help the urban development in the outdoor urban environment in our changing climate. Urban planner and designer can create a more satisfactory aesthetic and acoustic environment to improve the thermal tolerance and adaptation of individuals in the outdoor urban environment.",
+      "date": "12/2021",
+      "language": "en",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0360132321007307",
+      "accessDate": "2026-02-03T13:39:14Z",
+      "volume": "206",
+      "pages": "108333",
+      "publicationTitle": "Building and Environment",
+      "DOI": "10.1016/j.buildenv.2021.108333",
+      "journalAbbreviation": "Building and Environment",
+      "ISSN": "03601323",
+      "creators": [
+        {
+          "firstName": "Kevin Ka-Lun",
+          "lastName": "Lau",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Chun Yin",
+          "lastName": "Choi",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "33L59YXX",
+        "8WANHWZI",
+        "M8ELP63R",
+        "WDQMA2QE",
+        "CAHSIRNK"
+      ],
+      "relations": {
+        "dc:replaces": [
+          "http://zotero.org/users/15895286/items/WFPQA5LH"
+        ]
+      },
+      "dateAdded": "2025-09-08T08:22:38Z",
+      "dateModified": "2026-03-02T07:30:44Z"
+    },
+    "safety_status": "CLEARED",
+    "safety_basis": "Published paper and blank questionnaire instrument from authorized local library",
+    "evidence": [
+      {
+        "evidence_id": "DLMGBCJP-p11",
+        "format": "pdf_page",
+        "pdf_page": 11,
+        "page_width_pt": 595.2760009765625,
+        "page_height_pt": 793.7009887695312,
+        "image": "sources/DLMGBCJP-p11.png",
+        "dpi": 300,
+        "native_text": "sources/DLMGBCJP-p11-native.txt",
+        "native_characters": 769,
+        "ocr": [
+          {
+            "psm": 6,
+            "tokens": 465,
+            "mean_token_confidence": 88.46,
+            "low_confidence_tokens": 45,
+            "text": "ocr/DLMGBCJP-p11-psm6.txt",
+            "boxes": "ocr/DLMGBCJP-p11-psm6.tsv"
+          },
+          {
+            "psm": 11,
+            "tokens": 455,
+            "mean_token_confidence": 88.58,
+            "low_confidence_tokens": 44,
+            "text": "ocr/DLMGBCJP-p11-psm11.txt",
+            "boxes": "ocr/DLMGBCJP-p11-psm11.tsv"
+          }
+        ]
+      }
+    ],
+    "instrument_region_pt": [
+      88,
+      135,
+      502,
+      701
+    ],
+    "instrument_image": "sources/DLMGBCJP-form.png",
+    "instrument_native_text": ""
+  },
+  {
+    "key": "XD6VK9K3",
+    "attachment_key": "SHK4VZQK",
+    "pdf_pages": [
+      6
+    ],
+    "locator": "Figure 4",
+    "evidence_type": "questionnaire form",
+    "path": "/Users/ianchenj/Zotero/storage/SHK4VZQK/Ma et al. - 2021 - How to design comfortable open spaces for the elderly Implications of their thermal perceptions in.pdf",
+    "title": "How to design comfortable open spaces for the elderly? Implications of their thermal perceptions in an urban park",
+    "date": "05/2021",
+    "doi": "10.1016/j.scitotenv.2021.144985",
+    "authors": "Ma, Xiaoyan; Tian, Yu; Du, Meng; Hong, Bo; Lin, Borong",
+    "zotero_link": "zotero://select/library/items/XD6VK9K3",
+    "selection_reason": "Raster multi-part form, matrix questions and health checklist",
+    "source_sha256": "848eaa1323cd12507f8f0a26f923578bbbfa7d246c63f17ebaf0f6a01e911574",
+    "metadata": {
+      "key": "XD6VK9K3",
+      "version": 4467,
+      "itemType": "journalArticle",
+      "title": "How to design comfortable open spaces for the elderly? Implications of their thermal perceptions in an urban park",
+      "date": "05/2021",
+      "language": "en",
+      "shortTitle": "How to design comfortable open spaces for the elderly?",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721000516",
+      "accessDate": "2026-03-04T07:10:24Z",
+      "volume": "768",
+      "pages": "144985",
+      "publicationTitle": "Science of The Total Environment",
+      "DOI": "10.1016/j.scitotenv.2021.144985",
+      "journalAbbreviation": "Science of The Total Environment",
+      "ISSN": "00489697",
+      "creators": [
+        {
+          "firstName": "Xiaoyan",
+          "lastName": "Ma",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yu",
+          "lastName": "Tian",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Meng",
+          "lastName": "Du",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Bo",
+          "lastName": "Hong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Borong",
+          "lastName": "Lin",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "elderly"
+        },
+        {
+          "tag": "microclimate"
+        },
+        {
+          "tag": "outdoor thermal comfort"
+        },
+        {
+          "tag": "thermal perception"
+        },
+        {
+          "tag": "urban parks"
+        }
+      ],
+      "collections": [
+        "X2JYG772",
+        "M8ELP63R",
+        "RLLYAIKE",
+        "FAF4HAXE",
+        "WXVG39JH",
+        "GF32IRNV",
+        "J7UZNMF7",
+        "WDQMA2QE",
+        "CAHSIRNK"
+      ],
+      "relations": {
+        "dc:relation": [
+          "http://zotero.org/users/15895286/items/YGTAJK9Z"
+        ]
+      },
+      "dateAdded": "2026-03-04T07:10:24Z",
+      "dateModified": "2026-04-23T09:09:34Z"
+    },
+    "safety_status": "CLEARED",
+    "safety_basis": "Published paper and blank questionnaire instrument from authorized local library",
+    "evidence": [
+      {
+        "evidence_id": "XD6VK9K3-p6",
+        "format": "pdf_page",
+        "pdf_page": 6,
+        "page_width_pt": 595.2760009765625,
+        "page_height_pt": 793.7009887695312,
+        "image": "sources/XD6VK9K3-p6.png",
+        "dpi": 300,
+        "native_text": "sources/XD6VK9K3-p6-native.txt",
+        "native_characters": 2041,
+        "ocr": [
+          {
+            "psm": 6,
+            "tokens": 605,
+            "mean_token_confidence": 87.86,
+            "low_confidence_tokens": 48,
+            "text": "ocr/XD6VK9K3-p6-psm6.txt",
+            "boxes": "ocr/XD6VK9K3-p6-psm6.tsv"
+          },
+          {
+            "psm": 11,
+            "tokens": 592,
+            "mean_token_confidence": 91.66,
+            "low_confidence_tokens": 25,
+            "text": "ocr/XD6VK9K3-p6-psm11.txt",
+            "boxes": "ocr/XD6VK9K3-p6-psm11.tsv"
+          }
+        ]
+      }
+    ],
+    "instrument_region_pt": [
+      125,
+      52,
+      470,
+      593
+    ],
+    "instrument_image": "sources/XD6VK9K3-form.png",
+    "instrument_native_text": ""
+  },
+  {
+    "key": "NTXF2JYZ",
+    "attachment_key": "54RLBZ86",
+    "pdf_pages": [
+      4
+    ],
+    "locator": "Figure 2",
+    "evidence_type": "questionnaire form",
+    "path": "/Users/ianchenj/Zotero/storage/54RLBZ86/Xue et al. - 2020 - Outdoor Thermal Comfort at a University Campus Studies from Personal and Long-Term Thermal History.pdf",
+    "title": "Outdoor Thermal Comfort at a University Campus: Studies from Personal and Long-Term Thermal History Perspectives",
+    "date": "2020-11-09",
+    "doi": "10.3390/su12219284",
+    "authors": "Xue, Jiao; Hu, Xiao; Sani, Shu Nuke; Wu, Yuanyuan; Li, Xinyu; Chai, Liang; Lai, Dayi",
+    "zotero_link": "zotero://select/library/items/NTXF2JYZ",
+    "selection_reason": "Tiled raster questionnaire with multiple response matrices",
+    "source_sha256": "6dadd7270d81079daf2d7c79ec1d324629a0f3ed6460b4cca229f0e9b3e47f97",
+    "metadata": {
+      "key": "NTXF2JYZ",
+      "version": 0,
+      "itemType": "journalArticle",
+      "title": "Outdoor Thermal Comfort at a University Campus: Studies from Personal and Long-Term Thermal History Perspectives",
+      "abstractNote": "Thermally comfortable outdoor spaces have contributed to high-quality urban living. In order to provide a further understanding of the inﬂuences of gender and long-term thermal history on outdoor thermal comfort, this study conducted ﬁeld surveys at a university campus in Shanghai, China by carrying out microclimatic monitoring and subjective questionnaires from May to October, 2019. The analysis of collected data found that, during our survey, 57% of the occupants felt comfortable overall and 40–60% of them perceived the microclimate variables (air temperature, humidity, solar radiation, and wind speed) as “neutral”. The universal thermal climate index (UTCI) provided a better correlation with occupant thermal sensation than the physiologically equivalent temperature (PET). Females were more sensitive to the outdoor thermal environment than males. Older age led to lower thermal sensation, but the thermal sensitivities for age groups of <20, 20–50, and >50 were similar. Occupants who had resided in Shanghai for a longer period showed higher overall comfort rating and lower thermal sensation. Interviewees who came from hot summer and cold winter climate regions were less eﬀected by the change of UTCI than those from severe cold or cold climate regions.",
+      "date": "2020-11-09",
+      "language": "en",
+      "shortTitle": "Outdoor Thermal Comfort at a University Campus",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "url": "https://www.mdpi.com/2071-1050/12/21/9284",
+      "accessDate": "2026-03-04T07:08:38Z",
+      "volume": "12",
+      "pages": "9284",
+      "publicationTitle": "Sustainability",
+      "DOI": "10.3390/su12219284",
+      "issue": "21",
+      "journalAbbreviation": "Sustainability",
+      "ISSN": "2071-1050",
+      "creators": [
+        {
+          "firstName": "Jiao",
+          "lastName": "Xue",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xiao",
+          "lastName": "Hu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Shu Nuke",
+          "lastName": "Sani",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yuanyuan",
+          "lastName": "Wu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xinyu",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Liang",
+          "lastName": "Chai",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Dayi",
+          "lastName": "Lai",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "outdoor thermal comfort"
+        },
+        {
+          "tag": "microclimate"
+        },
+        {
+          "tag": "gender differences"
+        },
+        {
+          "tag": "universal thermal climate index"
+        },
+        {
+          "tag": "thermal history"
+        }
+      ],
+      "collections": [
+        "X2JYG772",
+        "M8ELP63R",
+        "RLLYAIKE",
+        "FAF4HAXE",
+        "WXVG39JH",
+        "GF32IRNV",
+        "J7UZNMF7"
+      ],
+      "relations": {
+        "dc:relation": [
+          "http://zotero.org/users/15895286/items/YGTAJK9Z"
+        ]
+      },
+      "dateAdded": "2026-03-04T07:08:38Z",
+      "dateModified": "2026-04-23T09:09:24Z"
+    },
+    "safety_status": "CLEARED",
+    "safety_basis": "Published paper and blank questionnaire instrument from authorized local library",
+    "evidence": [
+      {
+        "evidence_id": "NTXF2JYZ-p4",
+        "format": "pdf_page",
+        "pdf_page": 4,
+        "page_width_pt": 595.2760009765625,
+        "page_height_pt": 841.8900146484375,
+        "image": "sources/NTXF2JYZ-p4.png",
+        "dpi": 300,
+        "native_text": "sources/NTXF2JYZ-p4-native.txt",
+        "native_characters": 439,
+        "ocr": [
+          {
+            "psm": 6,
+            "tokens": 272,
+            "mean_token_confidence": 90.49,
+            "low_confidence_tokens": 17,
+            "text": "ocr/NTXF2JYZ-p4-psm6.txt",
+            "boxes": "ocr/NTXF2JYZ-p4-psm6.tsv"
+          },
+          {
+            "psm": 11,
+            "tokens": 275,
+            "mean_token_confidence": 94.35,
+            "low_confidence_tokens": 2,
+            "text": "ocr/NTXF2JYZ-p4-psm11.txt",
+            "boxes": "ocr/NTXF2JYZ-p4-psm11.tsv"
+          }
+        ]
+      }
+    ],
+    "instrument_region_pt": [
+      80,
+      142,
+      517,
+      742
+    ],
+    "instrument_image": "sources/NTXF2JYZ-form.png",
+    "instrument_native_text": ""
+  },
+  {
+    "key": "BFVKR4WF",
+    "attachment_key": "3B5H9QYF",
+    "pdf_pages": [
+      5
+    ],
+    "locator": "Table 3",
+    "evidence_type": "questionnaire reproduced in table",
+    "path": "/Users/ianchenj/Zotero/storage/3B5H9QYF/Xiong et al. - 2023 - A study of waterside microenvironmental factors and their effects on summer outdoor thermal comfort.pdf",
+    "title": "A study of waterside microenvironmental factors and their effects on summer outdoor thermal comfort in a Cfa-climate campus",
+    "date": "10/2023",
+    "doi": "10.1016/j.jtherbio.2023.103700",
+    "authors": "Xiong, Jie; Cheng, Bin; Zhang, Jian; Liu, Yisha; Tan, Xinyu; Shi, Manjiang; He, Xumei; Guo, Jierui",
+    "zotero_link": "zotero://select/library/items/BFVKR4WF",
+    "selection_reason": "Table-form questionnaire with embedded response options",
+    "source_sha256": "de7fd90f61c90f689414a83e42473cb43d70a035111925ff521c5fddcdcd0790",
+    "metadata": {
+      "key": "BFVKR4WF",
+      "version": 0,
+      "itemType": "journalArticle",
+      "title": "A study of waterside microenvironmental factors and their effects on summer outdoor thermal comfort in a Cfa-climate campus",
+      "abstractNote": "Outdoor thermal comfort (OTC) studies explore outdoor subjects’ responses to their thermal environment, usually evaluated using the neutral temperature (NT). This study investigated the influences of microenvironmental factors around a waterbody on thermal perceptions, using questionnaires and meteorological measurements at the Central Lake of Southwest University of Science and Technology (SWUST) in Mianyang. Microenvironmental factors included sky view factor (SVF) and distance from the lake (DFL). It was found that people felt most comfortable in the shade of trees although some volunteers voted artificial canopy as their preferred thermal adaptation element. In addition, a linear regression yielded an NT of 28.44 ◦C in Mianyang during the summer of 2022. There were NT variations among different measurement sites (e.g., on the east shore, it was 28.18 ◦C on the waterside, 27.11 ◦C away from the lake, and 25.53 ◦C far from the lake; while it was 27.57 ◦C under the tree crown, 25.11 ◦C on the lawn, and 29.13 ◦C in the square). This variation may be due to human adaptation towards microenvironmental factors and their effects on microclimate. The variation in thermal responses owing to microenvironmental differences (different NTs at various types of sites) might be a novel finding in the field of OTC. This study provides important directions for microenvironment design in the future for OTC improvement.",
+      "date": "10/2023",
+      "language": "en",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306456523002413",
+      "accessDate": "2026-08-03T13:54:44Z",
+      "volume": "117",
+      "pages": "103700",
+      "publicationTitle": "Journal of Thermal Biology",
+      "DOI": "10.1016/j.jtherbio.2023.103700",
+      "journalAbbreviation": "Journal of Thermal Biology",
+      "ISSN": "03064565",
+      "creators": [
+        {
+          "firstName": "Jie",
+          "lastName": "Xiong",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Bin",
+          "lastName": "Cheng",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jian",
+          "lastName": "Zhang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yisha",
+          "lastName": "Liu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xinyu",
+          "lastName": "Tan",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Manjiang",
+          "lastName": "Shi",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Xumei",
+          "lastName": "He",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jierui",
+          "lastName": "Guo",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "collections": [
+        "H6TQSN5B",
+        "E2CJ3SKC"
+      ],
+      "relations": {},
+      "dateAdded": "2026-08-03T13:54:44Z",
+      "dateModified": "2026-08-04T10:39:50Z"
+    },
+    "safety_status": "CLEARED",
+    "safety_basis": "Published paper and blank questionnaire instrument from authorized local library",
+    "evidence": [
+      {
+        "evidence_id": "BFVKR4WF-p5",
+        "format": "pdf_page",
+        "pdf_page": 5,
+        "page_width_pt": 595.2760009765625,
+        "page_height_pt": 793.7009887695312,
+        "image": "sources/BFVKR4WF-p5.png",
+        "dpi": 300,
+        "native_text": "sources/BFVKR4WF-p5-native.txt",
+        "native_characters": 3343,
+        "ocr": [
+          {
+            "psm": 6,
+            "tokens": 736,
+            "mean_token_confidence": 94.32,
+            "low_confidence_tokens": 9,
+            "text": "ocr/BFVKR4WF-p5-psm6.txt",
+            "boxes": "ocr/BFVKR4WF-p5-psm6.tsv"
+          },
+          {
+            "psm": 11,
+            "tokens": 726,
+            "mean_token_confidence": 94.89,
+            "low_confidence_tokens": 4,
+            "text": "ocr/BFVKR4WF-p5-psm11.txt",
+            "boxes": "ocr/BFVKR4WF-p5-psm11.tsv"
+          }
+        ]
+      }
+    ],
+    "instrument_region_pt": [
+      110,
+      56,
+      486,
+      495
+    ],
+    "instrument_image": "sources/BFVKR4WF-form.png",
+    "instrument_native_text": "Table 3\nQuestionnaire survey."
+  },
+  {
+    "key": "WJIG5IUR",
+    "attachment_key": "V37QNIZW",
+    "pdf_pages": [],
+    "locator": "Supplement Appendix I, parts 1–3",
+    "evidence_type": "questionnaire form",
+    "path": "/Users/ianchenj/Zotero/storage/V37QNIZW/1-s2.0-S0360132323010284-mmc1.docx",
+    "title": "Study on thermal comfort of elderly in community parks: An exploration from the perspectives of different activities and ages",
+    "date": "12/2023",
+    "doi": "10.1016/j.buildenv.2023.111001",
+    "authors": "Wang, Wenqing; Li, Yanhan; Li, Liang; Wang, Ruosang; Wang, Yiqi",
+    "zotero_link": "zotero://select/library/items/WJIG5IUR",
+    "selection_reason": "Separate Word supplement with explicit multi-section questionnaire",
+    "source_sha256": "fef1dbd4972183eb038b4cc26325bbbc852ad5f2fdf8a4249738f0bbf69ddfeb",
+    "metadata": {
+      "key": "WJIG5IUR",
+      "version": 0,
+      "itemType": "journalArticle",
+      "title": "Study on thermal comfort of elderly in community parks: An exploration from the perspectives of different activities and ages",
+      "abstractNote": "Community parks are significant green spaces for outdoor activities among the elderly in urban areas, further serving as crucial environments for their social interaction and mental restoration. This study comprehensively investigated outdoor thermal perception among the elderly in community parks during the winter in Huangshan, utilizing meteorological measurements, questionnaires, interviews and activity observations. It delved into the relationship between the elderly’s outdoor thermal perception, age, and activities. Findings are as follows: 1) Ta and Tg were the primary factors influencing thermal perception in the elderly, with RH also being an important factor. Additionally, thermal sensation among individuals aged 80 and above was influenced by wind speed. 2) The NPET was 5.84 ◦C, with NPETR of 0.22–11.46 ◦C. The 80% TAR was 3.32–28.91 ◦C. Outdoor thermal benchmarks varied significantly among elderly individuals in different age groups. 3) The intensity and content of activities significantly influenced the elderly’s outdoor thermal perception from physiological and psychological perspectives. Moreover, spatial satisfaction, thermal experience, and thermal adaptation behavior also influence outdoor thermal perception among the elderly. 4) Planning and design strategies for urban public spaces were proposed to enhance elderly residents’ outdoor thermal comfort. The findings can guide community park designers in meeting the specific needs of elderly individuals and promoting healthy aging.",
+      "date": "12/2023",
+      "language": "en",
+      "shortTitle": "Study on thermal comfort of elderly in community parks",
+      "libraryCatalog": "DOI.org (Crossref)",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0360132323010284",
+      "accessDate": "2026-03-04T07:24:24Z",
+      "volume": "246",
+      "pages": "111001",
+      "publicationTitle": "Building and Environment",
+      "DOI": "10.1016/j.buildenv.2023.111001",
+      "journalAbbreviation": "Building and Environment",
+      "ISSN": "03601323",
+      "creators": [
+        {
+          "firstName": "Wenqing",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yanhan",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Liang",
+          "lastName": "Li",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Ruosang",
+          "lastName": "Wang",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Yiqi",
+          "lastName": "Wang",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "older adults"
+        },
+        {
+          "tag": "thermal comfort"
+        },
+        {
+          "tag": "urban planning"
+        },
+        {
+          "tag": "community parks"
+        },
+        {
+          "tag": "winter climate"
+        }
+      ],
+      "collections": [
+        "X2JYG772",
+        "M8ELP63R",
+        "RLLYAIKE",
+        "FAF4HAXE",
+        "WXVG39JH",
+        "GF32IRNV",
+        "J7UZNMF7"
+      ],
+      "relations": {
+        "dc:relation": [
+          "http://zotero.org/users/15895286/items/YGTAJK9Z"
+        ]
+      },
+      "dateAdded": "2026-03-04T07:24:24Z",
+      "dateModified": "2026-04-23T09:10:10Z"
+    },
+    "safety_status": "CLEARED",
+    "safety_basis": "Published paper and blank questionnaire instrument from authorized local library",
+    "evidence": [
+      {
+        "evidence_id": "WJIG5IUR-word",
+        "format": "docx_xml",
+        "artifact": "sources/WJIG5IUR-word-blocks.json",
+        "block_count": 36
+      }
+    ]
+  }
+]

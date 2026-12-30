@@ -1,0 +1,55 @@
+CSC thermal comfort questionnaire
+Location: —__ Time: Length of time living locally: | Hometown: __
+Gender: cMale cFemale Age: Height: | Weight: |
+You are here: cAlone oWith others
+Means of transportation: OSelf-driving oTour bus oSubway oBus oWalking oBike
+Education: oPostgraduate oUndergraduate oJunior college student oSenior high school student / Secondary students
+oJunior high school students / Below the junior middle school
+Monthly income: 0>3000 103000—5000 25000—8000 18000—10000 o> 10000
+1.Please tick the clothing combination you are wearing at this moment:
+Upper Body: oSleeveless Vest T-shirt: (GShort-sleeve T-shirt oLong-sleeve T-shirt)
+oJacket/Coat
+Lower Body: oShorts oStraight trousers (thin) Skirts: (aShort skirts cLong skirts)
+Dress: (cShort-sleeve dress oLong-sleeve dress)
+Feet: GSocks OShoes oBoots
+Others: Hat
+If you wear other clothes, please specify:
+2.Your major activities in the past 20 min:
+(1) Jogging, fast running, ball sports, etc.
+(2) Square dancing, brisk walking, etc.
+(3) Fast walking, singing, etc.
+(4) Walking
+(5) Standing
+(6) Siting
+3.How often do you come to/pass this place?
+oEvery Day oEvery Week oEvery Month oRarely oF irst time
+4.If you were outdoors, how long have you spent in this particular outdoor place?
+o<15minago o15-30min 030-60 min o>60 min
+5.What is your main reason of visiting the scenic?
+oRelaxation oWith family/friends cScenic spot oCultural attraction
+OEnjoy outdoors oExercise oOther reasons
+6.Did you enjoy your trip in this scenic spot?
+oDissatisfied oSlightly dissatisfied cModerate oSlightly satisfied oSatisfied
+7.Please describe your current thermal sensation:(Voting instruction: Please vote according to your actual feeling at this
+moment, and mark on the corresponding scale, as shown in the figure below.)
+Cold Cool Slightly cool Neutral Slightly warm Warm Hot
+ee ee,
+
+-3 -2 -1 0 1 2 3
+8.Please describe your thermal comfort level:(Voting instruction: Please vote according to your actual feeling at this
+moment, and mark on the corresponding scale, as shown in the figure below.)
+
+Discomfort Slightly discomfort Neutral Slightly comfort Comfort
+i ee ee
+-2 -1 0 1 2
+9.How would you prefer the following meteorological parameters to be?
+Air Temperature Cooler)
+Relative Humidity Drier ()
+Wind Speed Weaker ()
+Solar Radiation Weaker ()
+10.Please describe your acceptable level for current thermal environment:
+oUnacceptable oAcceptable
+11.In the current season, when you feel cold/hot outdoors, without returning indoors, you will:
+Cold: GMoving into sunlight oAdding clothes oTaking exercises oDrinking hot water
+Hot: cMoving to tree shade oMoving to building shade oRemoving clothes oDrinking water
+oWearing sun hats oOpening an umbrella

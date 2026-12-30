@@ -1,0 +1,137 @@
+Sustainability 2021, 13, 678
+
+10 of 29
+
+Table 3. Cont.
+
+LJ] Knitwear (0.28)
+
+L] Hoodie (0.3)
+
+LJ Jacket (0.35)
+
+LJ Woolen Jacket (0.45)
+
+(1) Wadded Jacket (0.5)
+
+LJ Down Jacket (0.55)
+
+C1] Thermal Underwear
+
+Lower Part:
+
+LJ Shorts (0.08)
+
+Individual Activity
+
+Clothing Insulation Level (Clo) on
+
+(0.1)
+
+Section 4
+
+and Clothing
+
+Human Body
+
+LJ Thin Skirt (0.15)
+
+LI Dress (0.2)
+
+LC Thick Skirt (0.25)
+
+LJ Thin Trouser (0.24)
+
+LJ Thick Trouser (0.28)
+
+Feet:
+
+CI Thick
+
+C1 Thin Socks (0.02)
+
+Socks (0.05)
+
+C1 Boots (0.08)
+
+L] Leather Shoes (0.06)
+
+LJ Sandal (0.02)
+
+C1 Slippers (0.02)
+
+LJ —3 (Very Cold)
+
+L] —2 ( Cold)
+
+LJ —1(Cool)
+
+Thermal Sensations Vote (TSV)
+
+LJ —0.5( Slightly Cool)
+
+C1 0 (Neutral)
+
+LJ 0.5 (Slightly Warm)
+
+C4 (Warm)
+
+C1 2 (Hot)
+
+LJ 3 (Very Hot)
+
+Section 5
+
+Thermal Analysis
+
+L]-1
+
+Thermal Comfort Vote (TCV)
+
+a) (Very
+
+(Slightly Un-
+
+C1 0 (Com-
+
+LJ 1 Glightly Comfortable)
+
+Ll2 (Very Comfortable)
+
+Uncomfortable)
+
+fortable)
+
+comfortable)
+
+Thermal Acceptability Vote (TAV)
+
+LJ] Quite Unacceptable (1)
+
+C1 Just Unacceptable (2)
+
+C1 Quite Acceptable (3)
+
+CI Just Acceptable (4)
+
+LJ Wearing Gloves
+
+LC] Utilizing Umbrella
+
+LC] Wearing a Hat
+
+Section 6
+
+Alterations
+
+Adaptive Behaviors (AB)
+
+O Staying Under the Sun
+
+CO Going to the shaded place
+
+LJ Taking off clothes
+
+LC] Putting on Extra Clothes
+
+LJ] No Changes

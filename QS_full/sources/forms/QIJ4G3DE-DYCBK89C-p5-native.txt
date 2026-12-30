@@ -1,0 +1,47 @@
+T. Galindo, M.A. Hermida                                                                                                                    Building and Environment 138 (2018) 235–249
+
+
+Table 1
+Detail of the measurement instruments.
+
+  Probea                       Measured          Description                                                  Uncertainty of measurement   Measurement range
+                                parameter
+
+  Delta OHM TP3207         Tw (°C)           Temperature probe Sensor type: Pt100 thin ﬁlm.                Class 1/3 DIN           −40 ÷ 100 °C.
+  Delta OHM TP3275            Tg (°C)            Globe thermometer probe Ø = 150 mm according to ISO 7243   Class 1/3 DIN           −10 ÷ 100 °C.
+                                                                               - ISO 7726
+                                                    Sensor type: Pt100 thin ﬁlm.
+  Delta OHM AP3203           Va (m/s)           Omnidirectional hot wire probe.              ± 0,02 m/s (0,05÷1 m/s)    0,05÷5 m/s
+                                                    Sensor type: NTC 10Kohm                 ± 0,1 m/s (1÷5 m/s)        0 °C ÷ 80 °C
+  Delta OHM HP3217R          Ta (°C), RH (%)    Combined probe temperature and relative humidity. It is used   Temperature: 1/3 DIN        Temperature: −10 °C ÷
+                                                          in the measurements of environmental comfort indexes.        Relative humidity: ± 2.5%    80 °C
+                                              Type sensors:                                                                                  Relative humidity: 5% RH
+                                                                               - Pt100 of thin ﬁlm for temperature                           ÷ 98% RH
+                                                                               - Capacitive sensor for relative humidity.
+  Microclimatic stationa
+  Delta OHM HD 32.1 Thermal    Pr (hPa)          Data logger. Microclimatic station manufactured to study,
+      Microclimate                                measure and check the microclimate.
+
+   a Two of these were used simultaneously in each site during the 3 weeks of measurement.
+
+
+
+
+
+                                                                Fig. 4. Questionnaire, part 1 and 2.
+
+
+
+date-time info linked to each smartphone device and performed next      facilitate an international comparability of results. PET is deﬁned as
+to each microclimatic station. One researcher and six architecture     the physiological equivalent temperature at any given place (either
+students were required during the measurement period in both sites     inside or outside), for example: a person in an outdoor sunny spot with
+(Fig. 2).                                                           a PET value of 43 °C will experience the same heat sensation as if he
+   PET (Physiological Equivalent Temperature) and UTCI (Universal    were inside a room at 43 °C; if that person moved from that sunny spot
+Thermal Climate Index) are both notable OTC indexes [45]. PET is    towards the shadow (exterior), the PET value would be reduced 14 K
+based on human comfort and UTCI is based on human physiological     to 29 °C [49]. In other words, PET evidence "great sensitivity to variation
+strain, but with a high correlation coeﬃcient between them (r = 0.96)      in the human–biometeorological parameters" [50], which makes it ap-
+[48]. However, PET presents a particularly high employment in dif-     plicable to diﬀerent climates of the world and throughout the year
+ferent climate-zones [14]; hence, this index was used in order to     [49]. Consequently, the PET thermal scale and neutral sensation vary
+
+
+                                                                       239

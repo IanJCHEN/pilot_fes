@@ -1,0 +1,10 @@
+﻿group_id,instrument_id,source_label,stem,instructions,evidence_id
+DLMGBCJP-13_14,DLMGBCJP-instrument,13_14,Height and weight of the interviewee,,DLMGBCJP-p11
+XD6VK9K3-5,XD6VK9K3-instrument,5,How would you prefer the following meteorological parameters to be?,,XD6VK9K3-p6
+XD6VK9K3-8,XD6VK9K3-instrument,8,"In the current season, when you feel cold/hot outdoors, without returning indoors, you will:",,XD6VK9K3-p6
+NTXF2JYZ-perception,NTXF2JYZ-instrument,perception,How do you perceive the following meteorological parameters at this moment?,,NTXF2JYZ-p4
+NTXF2JYZ-preferences,NTXF2JYZ-instrument,preferences,What are your preferences in regard to the following meteorological parameters:,,NTXF2JYZ-p4
+BFVKR4WF-4,BFVKR4WF-instrument,4,Please tell your body conditions and age,,BFVKR4WF-p5
+BFVKR4WF-8,BFVKR4WF-instrument,8,What is current time?,,BFVKR4WF-p5
+WJIG5IUR-part2.aspect_acceptability,WJIG5IUR-instrument,part2.aspect_acceptability,How would you rate the various aspects of the thermal environment you are in at this time?,,WJIG5IUR-word
+WJIG5IUR-part2.preferences,WJIG5IUR-instrument,part2.preferences,What is your preference for current meteorological parameters?,,WJIG5IUR-word

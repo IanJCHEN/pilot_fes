@@ -1,0 +1,187 @@
+J. Xiong et al.
+
+Journal of Thermal Biology 117 (2023) 103700
+
+Table 3
+
+Questionnaire survey.
+
+How do you currently feel thermally?
+
+-3 Cold ; -2 Cool ; -1 Slightly cool ; 0 Neutral ; 1 Slightly warm ; 2 Warm ; 3 Hot
+
+3
+
+-2
+
+1
+
+1
+
+What is your current thermal feeling?
+
+0 Comfortable; 1 Just acceptable; 2 Slightly uncomfortable; 3 Uncomfortable
+
+2
+
+What are you wearing currently?
+
+0.3 clo, Short trousers and short (T-)shirt/skirt;
+
+0.5 clo, Long trousers and short (T-)shirt;
+
+0.8 clo, Long trousers and thin coat;
+
+1.0 clo, Long trousers and thick coat;
+
+3
+
+Please tell your gender.
+
+M/F
+
+4
+
+Please tell your body conditions and age
+
+Weight :
+
+Height:
+
+age:
+
+5
+
+What was your activity condition 10 m ago?
+
+1.0 Steady sitting;
+
+1.4 Steady standing;
+
+2.2 Slightly walking;
+
+3.0 Fast walking;
+
+8.0 Running / Strong sports
+
+6
+
+What change would you like to have in the campus to improve your thermal feeling?
+
+More tree canopies;
+
+More artificial canopies;
+
+More non-canopying plants;
+
+More water surfaces;
+
+7
+
+What is your current location?
+
+A1BI C1;
+
+A2 B2 C2;
+
+A3 B3 C3;
+
+A4 B4 C4;
+
+AS BS C5;
+
+A6 B6 C6;
+
+8
+
+What is current time?
+
+dd.
+
+mm.
+
+YYYY
+
+cool. This showed that shaded sites were cooler. Water-nearby sites were
+
+They showed similar regulars values as T,. PET climbed after the mea-
+
+also cool, e.g., B1, B4, and B5. Nevertheless, not all near-water points
+
+surement at most points (B2, C2, & A3). PET at A5 jumped in the
+
+had lower temperatures, such as B3 and B6.
+
+morning but fell after peaking at nearly 80 °C (14:00-16:00). In contrast,
+
+Fig. 6 shows the RH waves of the 18 measured points. They varied
+
+PET at A6 increased from 9:00 to 13:00 continuously, a slight fall
+
+considerably but similar trends were witnessed. Among them, B6 has the
+
+emerged after 18:00. In addition, PET at Al, B1, C1, A4, B4 and C4
+
+highest maximum value (87.6% in the evening) and C5 has the lowest
+
+changed insignificantly. Those at A4 and B4 kept around 30 °C, totally
+
+minimum value (28.6% at noon). The overall relative humidity trend of
+
+between 26 °C and 35 °C. In detail, A6 (94.7 °C, 13:00) and A5 (79.1 °C,
+
+all measuring points initially decreased in the morning and then rose
+
+13:00) were warm, whilst A4 (28.1 °C, 13:00) was cool. PET values
+
+after the lowest at nearly 13:00, such as Al decreasing from 77% (9: 00)
+
+measured in the shade were lower than in squares and open lawns.
+
+to 45.7% (15:00) and then climbing to 54.6% (20:00). A4 had an un-
+
+Fig. 9 expresses the ranges of TSV for 18 points. Fourteen points (A1,
+
+usual trend (minimising at 50% at 18:00). A relatively low RH was
+
+B1, C1, A2, B2, A3, C3, C4, A5, B5, C5, A6, B6, & C6) had maximum
+
+usually seen at noon with strong solar radiation.
+
+values of 3. Two points had a relatively low TSV, Al (—1) and C6 (—1).
+
+Vz fluctuations of all samples are expressed in Fig. 7. Compared with
+
+The average values of TSV at Al was 1.6, and at C6 was 1.5. TSV at some
+
+T, and RH, they waved irregularly and several peaks emerged in one full
+
+points spanned widely, e.g., A2, A3, B6, & C6 had values spanning from
+
+day. B5 (15:00, approx. 2.5 m/s) has the highest maximum V, value,
+
+0 to 3. Two points (A5, & C5) had relatively narrow spans (2-3). A4 had
+
+while B1 and A2 have the lowest values (around 0.01 m/s at 9:00). Some
+
+the lowest TSV because of the shade. C3 had a similar TSV to C5, a
+
+points were slightly lower in the morning and evening but strong after
+
+higher TSV as being shade-off. However, there was a slight difference
+
+noon (Al and A2). C6 changed the least frequently, peaking at 14:00
+
+between all points; this resulted from the fact that the questionnaire at
+
+(1.6 m/s) and 19:00 (1.5 m/s). Overall, V, at all points varied remark-
+
+each point was carried out on both hot and slightly hot days.
+
+ably and certain regularities were hard to find.
+
+Fig. 10 shows the range of thermal comfort votes for the 18 points.
+
+Fig. 8 presents the temperature variation of PET throughout the day.
+
+The maximum value of 3 was witnessed at 10 points (A1, B1, C1, A2, A3,

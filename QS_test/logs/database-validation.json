@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "paper_count": 5,
+  "question_count": 97,
+  "response_option_count": 296,
+  "question_group_count": 9,
+  "quality_issue_count": 15,
+  "independent_human_validation": "pending",
+  "database_integrity": "ok",
+  "foreign_key_errors": 0,
+  "closed_items_with_options": 65,
+  "open_items": 32,
+  "unspecified_cardinality_items": 4,
+  "primary_categories": {
+    "thermal": 18,
+    "behavioural": 16,
+    "personal": 24,
+    "environmental": 22,
+    "administrative": 17
+  },
+  "response_types": {
+    "graphic_rating_scale": 5,
+    "single_choice": 7,
+    "binary": 10,
+    "open_numeric": 12,
+    "categorical_choice_unspecified": 4,
+    "time": 5,
+    "date": 4,
+    "open_text": 11,
+    "ordinal_scale": 30,
+    "likert_scale": 4,
+    "multiple_choice": 5
+  },
+  "question_source_link_coverage": 1.0,
+  "checked_source_digests": 5,
+  "questions_per_paper": {
+    "DLMGBCJP": 22,
+    "XD6VK9K3": 22,
+    "WJIG5IUR": 22,
+    "BFVKR4WF": 12,
+    "NTXF2JYZ": 19
+  },
+  "options_per_paper": {
+    "DLMGBCJP": 54,
+    "XD6VK9K3": 61,
+    "WJIG5IUR": 71,
+    "BFVKR4WF": 44,
+    "NTXF2JYZ": 66
+  }
+}

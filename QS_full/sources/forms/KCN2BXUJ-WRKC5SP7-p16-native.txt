@@ -1,0 +1,63 @@
+Buildings 2024, 14, 3036                                                                                                        16 of 19
+
+
+
+                       Appendix A
+
+                                Questionnaire
+
+                                   1.   What are your sensations for the current thermal feeling?
+                          Q1: Temperature sensation: Cool □−2 □−1 □0 □1 □2 Hot
+                          Q2: Humidity sensation: Dry □−2 □−1 □0 □1 □2 Humid
+                          Q3: Breeze sensation: Breezy □−2 □−1 □0 □1 □2 Breezeless
+
+                                   2.  How comfortable are you feeling at the present moment?
+                          Q4: Comfort: Uncomfortable □−2 □−1 □0 □1 □2 Comfortable
+                          Q5: Sweatless: Sweating □−2 □−1 □0 □1 □2 Without Sweat
+
+                                   3.   To what extent does your demand for current thermal regulation?
+                          Q6: Demand for cooling: Week □−2 □−1 □0 □1 □2 Strong
+                          Q7: Demand for dehumidify: Week □−2 □−1 □0 □1 □2 Strong
+                          Q8: Demand for breeze: Week □−2 □−1 □0 □1 □2 Strong
+
+                          Gender:
+                      □Male □Female
+                           Questionnaire Location:
+                            longitude______latitude______
+
+
+
+
+
+                              Figure A1. Statistics on the questionnaire scores.
+
+
+                             Table A1. Matrix of the principal components.
+
+       Latent             Observation                   Male                            Female
+      Variables              Variables        PC1   PC2   PC3   PC4   PC5   PC1   PC2   PC3   PC4   PC5
+
+                     Temperature sensation                    0.841                                    0.780
+      Thermal
+                   Humid sensation                       0.778                                    0.820
+      sensation
+                         Breeze sensation                       0.728                                    0.734
+
+      Thermal             Comfort                                           0.752                                    0.701
+      comfort               Sweatless                                           0.806                                    0.862
+
+                        Cooling demand               0.827                                    0.847
+   Demand for
+                     Dehumidify demand             0.810                                    0.767
+  current regulation
+                         Breeze demand                0.742                                    0.804
+
+                   Lawn within 20 m      0.843                                    0.826
+      Lawn         Lawn within 40 m      0.913                                    0.900
+                   Lawn within 60 m      0.914                                    0.874
+
+                          Tree within 20 m                               0.672                                    0.643
+     Tree canopy          Tree within 40 m                               0.854                                    0.862
+                          Tree within 60 m                               0.838                                    0.864
+
+                                  Note: PC is short for principal component.

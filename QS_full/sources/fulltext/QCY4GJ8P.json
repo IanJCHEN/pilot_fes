@@ -1,0 +1,207 @@
+[
+  {
+    "block": 1,
+    "text": "Outdoor thermal comfort in urban and rural open spaces: A comparative study in China's cold region",
+    "tag": "p"
+  },
+  {
+    "block": 2,
+    "text": "Tingting Yuan, Bo Hong*, Hongyun Qu, Aowei Liu, Yuange Zheng",
+    "tag": "p"
+  },
+  {
+    "block": 4,
+    "text": "College of Landscape Architecture & Arts, Northwest A&F University, Yangling 712100, China",
+    "tag": "p"
+  },
+  {
+    "block": 6,
+    "text": "*Corresponding author: Bo Hong, hongbo@nwsuaf.edu.cn, hongbo@nwafu.edu.cn",
+    "tag": "p"
+  },
+  {
+    "block": 8,
+    "text": "Thisfileincludes:",
+    "tag": "p"
+  },
+  {
+    "block": 9,
+    "text": "1.Technical details of meteorological equipment(Table S1).",
+    "tag": "p"
+  },
+  {
+    "block": 10,
+    "text": "2.The description of thermal comfort questionnaire",
+    "tag": "p"
+  },
+  {
+    "block": 11,
+    "text": "3.Simplified garment checklist (Figure. S1).",
+    "tag": "p"
+  },
+  {
+    "block": 12,
+    "text": "4.Respondents’ attribute (Table S2).",
+    "tag": "p"
+  },
+  {
+    "block": 13,
+    "text": "5.Meteorological parameter (Table S3).",
+    "tag": "p"
+  },
+  {
+    "block": 14,
+    "text": "6. Estimate results of Ordinal logistic regression model (winter) (Table S4).",
+    "tag": "p"
+  },
+  {
+    "block": 15,
+    "text": "7.Estimate results of Ordinal logistic regression model (spring) (Table S5).",
+    "tag": "p"
+  },
+  {
+    "block": 16,
+    "text": "8.Estimate results of Ordinal logistic regression model (summer) (Table S6).",
+    "tag": "p"
+  },
+  {
+    "block": 17,
+    "text": "9.Multivariate linear regression analysis for the surveyed TSV (Table S7).",
+    "tag": "p"
+  },
+  {
+    "block": 19,
+    "text": "Table S1.Technical details of meteorological equipment.",
+    "tag": "p"
+  },
+  {
+    "block": 20,
+    "text": "Instrumentation\nParameter\nRange\nAccuracy\nHOBO onset U23-001\nAir temperature \n‒40‒70 °C\n±0.21 °C\n\nRelative humidity\n0‒100%\n±2.5% \nKestrel 5500 \nWind speed\n0‒40 m/s \n0.1 m/s\nDeltaOHM HD 2107.2\nGlobe temperature \n‒30‒120 °C\n±0.25 °C\nJTR05\nGlobal radiation\n0‒2000 W/m2\n±2%",
+    "tag": "tbl"
+  },
+  {
+    "block": 22,
+    "text": "Thermal comfort questionnaire ",
+    "tag": "p"
+  },
+  {
+    "block": 23,
+    "text": "(English translation from the original Chinese)",
+    "tag": "p"
+  },
+  {
+    "block": 24,
+    "text": "Location:         Time:      Length of time living in the village/residential area:\nGender: □Male  □Female      Age:            Height:          Weight:\n1. Academic background: \n□Junior high school students / Below the junior middle school  □Senior high school student / Secondary students\n□Junior college student  □Undergraduate  □Postgraduate\n2. Monthly income: \n□≤1000   □1000—3000   □3000—5000   □5000—8000   □8000—10000   □≥10000\n3. Please tick the clothing combination you are wearing at this moment:\nUpper Body: T-shirt: (□Short-sleeve T-shirt   □Long-sleeve T-shirt)   \n□Sleeveless Vest    □Jacket/Coat           \nLower Body:□Straight trousers (thin)Skirts:(□Short skirts   □Long skirts)\nDress: (□Short-sleeve dress   □Long-sleeve dress)   □Shorts   □Straight trousers (thin)\nFeet:□Socks    □Shoes      □Boots\nOthers:□Hat\nIf you wear other clothes, please specify:\n4.Your major activities in the past 20 min:\n(1) Sitting\n(2) Standing\n(3) Walking, tai chi, dancing, fishing, singing, etc.\n(4) Square dancing, brisk walking, etc.\n(5) Jogging, fast running, ball sports, etc. \n5. Please describe your current thermal sensation: (Voting instruction: Please vote according to your actual feeling at this moment, and mark on the corresponding scale, as shown in the figure below.)\n\n6. Please describe your thermal comfort level: (Voting instruction: Please vote according to your actual feeling at this moment, and mark on the corresponding scale, as shown in the figure below.) \n\n7. How would you prefer the following meteorological parameters to be? \nAir Temperature\nWarmer ()\nNo change ()\nCooler ()\nRelative Humidity\nWetter ()\nNo change ()\nDrier ()\nWind Speed \nStronger ()\nNo change ()\nWeaker ()\nSolar Radiation\nStronger ()\nNo change ()\nWeaker ()\n\n8. Please describe your acceptable level for current thermal environment:\n□Unacceptable       □Acceptable\n9. How often do you come to/pass this place?\n□Every Day  □Every Week  □Every Month  □Rarely  □First time\n10. How long do you spend outdoors every day?\n□0-3hours   □3-6 hours   □6-9 hours   □≥9 hours\n11. How long have you spent in this particular outdoor place?\n□<15 min  □15-30 min  □30-60 min  □>60 min\n12. What is your daily heating / cooling mode?\nHeating method: □heating equipment  □air conditioning   □electric heating equipment (electric fan, electric mattress)\nCooling mode: □air conditioner   □electric fan  □fan \n13. How many days per week do you use heating / cooling equipment?\n□≤ 1 day   □ 1-3 days   □more than 3 days   □every day\n14. How many hours do you use heating / cooling equipment indoors every day?\n□0 hours   □0-3 hours   □3-6 hours   □more than 6 hours\n15. What is your main reason of visiting the space?\nReason 1: Social (Social network, appointment, habit)\nReason 2: Physical (doing exercise, health condition, activity)\nReason 3: Design (design of park, facilities, greenery)\nReason 4: Spatial (live nearby, passing by)\n16. Are you satisfied with this space？\n□Slightly dissatisfied   □Moderate   □Dissatisfied   □Slightly satisfied   □Satisfied\n17. In the current season, when you feel cold/hot outdoors, without returning indoors, you will: \nCold: □Moving into sunlight   □Adding clothes   □Taking exercises   □Drinking hot water\nHot: □Moving to tree shade   □Moving to building shade   □Opening an umbrella       \n□Removing clothes   □Drinking water   □Wearing sun hats   □Reducing exercise",
+    "tag": "tbl"
+  },
+  {
+    "block": 28,
+    "text": "\nFigure.S1. Simplified garment checklist.\n",
+    "tag": "tbl"
+  },
+  {
+    "block": 30,
+    "text": "Table S2. Respondents’ attribute.",
+    "tag": "p"
+  },
+  {
+    "block": 31,
+    "text": "\nUrban residents\nRural residents\n\nAll sample\nWinter\nSpring\nsummer\nAll sample\nWinter\nSpring\nSummer\nGender\n\n\n\n\n\n\n\n\nMale\n193(23.1%)\n43(40.6%))\n94(27.1%)\n56(14.7%)\n289(26.4%)\n24(18.2%)\n97(20.3%)\n168(34.6%)\nFemale\n641(76.9%)\n63(59.4%)\n253(72.9%)\n325(85.3%)\n806(73.6%)\n108(81.8%)\n380(79.7%)\n318(65.4%)\nAge\n\n\n\n\n\n\n\n\n<18\n86(10.3%)\n11(10.4%)\n31(8.9%)\n44(11.6%))\n41(3.7%)\n4(3.1%)\n13(2.7%)\n24(4.9%)\n18–65\n513(61.5%)\n77(72.6%)\n239(68.9%)\n197(51.7%)\n405(37.0%)\n58(43.9%)\n148(31.0%)\n199(40.9%))\n>65\n235(28.2%)\n18(17.0%)\n77(22.2%)\n140(36.7%)\n649(59.3%)\n70(53.0%)\n316(66.3%)\n263(54.2%)\nHeight (cm)\n\n\n\n\n\n\n\n\nMax.\n196.00\n186.00\n196.00\n186.00\n181.00\n174.00\n180.00\n181.00\nMin.\n100.00\n120.00\n100.00\n66.00\n110\n145.00\n110.00\n150.00\nMean±SD\n159.78±11.60\n162.37±10.18\n161.78±10.49\n157.61±10.08\n160.23±8.74\n159.34±6.06\n158.9±9.38\n161.72±8.50\nWeight (Kg)\n\n\n\n\n\n\n\n\nMax.\n99.00\n90.00\n99.00\n92.00\n100.00\n85.00\n100.00\n90.00\nMin.\n16.50\n22.00\n16.50\n20.00\n22.00\n42.00\n22.00\n40.00\nMean±SD\n58.66±12.45\n58.68±13.40\n59.58±12.12\n57.85±12.45\n61.39±10.87\n59.36±10.23\n61.22±11.24\n62.10±10.62\nClothing insulation (Clo)\n\n\n\n\n\n\n\n\nMax.\n2.07\n1.71\n2.07\n0.46\n2.17\n2.17\n1.83\n0.59\nMin.\n0.14\n0.86\n0.60\n0.14\n0.14\n1.05\n0.89\n0.14\nMean±SD\n0.75±0.40\n1.28 ±0.19\n1.018±0.19\n0.33±0.07\n0.87±0.49\n1.52 ±0.28\n1.21±0.149\n0.36 ±0.10\nMetabolic rate (W/m2)\n\n\n\n\n\n\n\n\nMax.\n180.00\n180.00\n180.00\n180.00\n180.00\n150.00\n180.00\n180.00\nMin.\n50.00\n60.00\n60.00\n50.00\n50.00\n60.00\n60.00\n50.00\nMean±SD\n93.82±31.86\n95.42 ±30.92\n92.54±30.39\n94.55 ±33.42\n67.22±27.63\n68.48 ±18.61\n70.35±25.82\n63.81 ±30.85",
+    "tag": "tbl"
+  },
+  {
+    "block": 34,
+    "text": "Table S3. Meteorological parameter.",
+    "tag": "p"
+  },
+  {
+    "block": 35,
+    "text": "\n\n\nUrban areas\nRural areas\n\n\n\nRB\nLP\nEP\nWP\nRB\nLP\nEP\nWP\nWinter\nTa(°C)\nMax.\n9.4\n11.1\n10.8\n10.8\n12.0\n11.1\n12.2\n12.3\n\n\nMin.\n1.3\n2.3\n1.8\n1.1\n2.8\n2.3\n2.9\n2.7\n\n\nMean±SD\n6.6 ±2.9\n7.9 ±3.1\n7.3 ±2.8\n7.4 ±3.4\n9.2±2.8\n7.9 ±3.1\n8.8 ±3.0\n9.2 ±3.2\n\nRH (%)\nMax.\n54.4\n50.0\n50.3\n55.5\n45.9\n50.0\n46.7\n48.9\n\n\nMin.\n33.5\n27.7\n26.3\n28.6\n22.7\n27.7\n23.0\n23.5\n\n\nMean±SD\n41.1±7.4\n35.9±8.3\n36.3±7.3\n38.3±9.8\n30.8±7.0\n35.9±8.3\n32.4±7.5\n32.6±8.1\n\nVa (m/s)\nMax.\n0.8\n0.5\n0.5\n0.4\n0.8\n1.5\n0.8\n0.8\n\n\nMin.\n0.0\n0.1\n0.0\n0.0\n0.0\n0.5\n0.0\n0.2\n\n\nMean±SD\n0.3±0.3\n0.3±0.1\n0.2±0.2\n0.2±0.1\n0.3±0.3\n1.0±0.3\n0.4±0.2\n0.5±0.2\n\nG (W/m2)\nMax.\n223.0\n280.6\n455.1\n448.1\n462.5\n386.6\n577.5\n477.6\n\n\nMin.\n43.3\n43.3\n27.1\n42.0\n29.6\n78.6\n87.3\n130.2\n\n\nMean±SD\n83.1±57.3\n92.1±69.5\n103.5±110.8\n131.5±139.1\n261.4±148.7\n253.0±111.9\n358.8±166.8\n346.9±112.3\n\nTg(°C)\nMax.\n10.4\n20.5\n4.9\n21.7\n21.3\n21.5\n21.7\n22.3\n\n\nMin.\n1.8\n2.1\n2.7\n1.7\n11.2\n9.8\n12.2\n12.0\n\n\nMean±SD\n7.2±2.9\n11.1±5.6\n3.3±0.7\n10.8±5.7\n16.3±3.4\n17.3±3.4\n18.4±3.0\n19.2±2.9\n\nTmrt(°C)\nMax.\n10.5\n37.5\n11.0\n37.5\n45.5\n57.9\n47.5\n48.2\n\n\nMin.\n3.4\n-3.9\n-7.4\n2.3\n11.6\n29.1\n13.9\n23.2\n\n\nMean±SD\n8.0±2.4\n15.9±11.3\n2.1±4.6\n13.7±10.1\n24.2±10.9\n44.1±10.2\n33.4±11.3\n36.0±7.6\nSpring\nTa(°C)\nMax.\n20.3\n20.8\n20.3\n21.2\n21.2\n20.5\n20.9\n21.2\n\n\nMin.\n11.8\n12.2\n11.6\n11.9\n11.9\n11.4\n11.6\n12.0\n\n\nMean±SD\n16.4±2.6\n17.0±2.6\n16.9±2.6\n17.2±2.8\n18.1±2.7\n17.1±2.4\n17.7±2.7\n17.9±2.7\n\nRH (%)\nMax.\n63.6\n61.5\n62.3\n63.6\n58.7\n63.3\n61.2\n60.7\n\n\nMin.\n17.0\n15.4\n15.2\n16.0\n14.3\n19.6\n16.6\n17.1\n\n\nMean±SD\n37.1±11.9\n35.1±11.7\n34.7±11.8\n35.3±12.2\n31.6±10.9\n35.3±12.3\n33.9±11.1\n33.9±10.8\n\nVa (m/s)\nMax.\n1.5\n1.9\n1.1\n1.5\n1.1\n2.6\n1.7\n1.5\n\n\nMin.\n0.0\n0.3\n0.3\n0.6\n0.4\n0.5\n0.4\n0.2\n\n\nMean±SD\n0.5±0.3\n1.0±0.4\n0.7±0.2\n1.1±0.2\n0.7±0.2\n1.7±0.5\n1.0±0.3\n1.0±0.3\n\nG (W/m2)\nMax.\n247\n790.5\n806.6\n868.7\n783.7\n365.0\n1008.4\n889.9\n\n\nMin.\n49.9\n20.0\n64.8\n41.9\n57.2\n50.8\n312.9\n279.7\n\n\nMean±SD\n175.7±35.5\n204.2±160.8\n262.4±243.9\n369.9±213.3\n472.3±242.0\n96.1±87.4\n744.6±213.9\n664.4±170.3\n\nTg(°C)\nMax.\n30.1\n24.7\n29.3\n30.5\n31.5\n24.6\n32.5\n32.9\n\n\nMin.\n12.2\n14.7\n12.9\n16.1\n16.4\n14.9\n19.8\n19.9\n\n\nMean±SD\n18.4±4.5\n19.3±2.4\n21.1±4.5\n24.6±3.8\n26.9±3.7\n19.8±2.4\n28.0±3.0\n28.0±3.1\n\nTmrt(°C)\nMax.\n60.2\n44.8\n63.2\n67.0\n63.0\n59.0\n70.5\n69.3\n\n\nMin.\n12.5\n20.0\n15.5\n28.9\n22.9\n14.6\n37.8\n34.3\n\n\nMean±SD\n22.8±9.8\n27.0±5.2\n32.2±13.5\n50.8±9.1\n48.9±12.1\n32.5±7.4\n59.3±8.7\n58.4±8.6\nSummer\nTa(°C)\nMax.\n38.7\n39.5\n40.5\n41.4\n39.8\n38.7\n40.0\n40.2\n\n\nMin.\n28.3\n29.0\n29.1\n33.6\n30.1\n28.4\n28.1\n29.9\n\n\nMean±SD\n34.7±3.0\n35.5±2.8\n36.1±3.4\n37.5±2.3\n36.1±2.5\n34.7±2.8\n35.4±3.1\n36.4±2.7\n\nRH (%)\nMax.\n52.6\n50.7\n50.3\n48.2\n52.3\n58.2\n58.3\n54.0\n\n\nMin.\n20.8\n20.2\n19.4\n26.7\n18.6\n21.2\n20.9\n21.8\n\n\nMean±SD\n36.6±7.3\n34.1±7.0\n33.6±7.5\n37.7±5.3\n34.1±6.9\n37.2±8.1\n36.1±8.1\n35.3±6.9\n\nVa (m/s)\nMax.\n1.2\n1.7\n1.0\n1.6\n0.9\n2.1\n1.3\n0.9\n\n\nMin.\n0.0\n0.4\n0.2\n0.4\n0.1\n0.5\n0.3\n0.2\n\n\nMean±SD\n0.5±0.3\n0.9±0.3\n0.6±0.2\n0.9±0.3\n0.4±0.2\n1.2±0.4\n0.7±0.3\n0.5±0.2\n\nG (W/m2)\nMax.\n853.8\n127.9\n895.6\n935.9\n872.7\n402.7\n963.0\n954.4\n\n\nMin.\n36.0\n14.7\n62.1\n119.4\n44.4\n44.0\n71.6\n161.1\n\n\nMean±SD\n274.5±293.7\n52.8±17.0\n562.7±282.4\n628.9±225.0\n330.5±292.7\n73.4±77.0\n637.4±322.3\n740.7±197.9\n\nTg(°C)\nMax.\n49.5\n41.6\n52.0\n51.5\n49.6\n44.2\n53.1\n53.5\n\n\nMin.\n30.4\n33.4\n32.1\n42.1\n37.1\n30.6\n30.4\n41.9\n\n\nMean±SD\n38.9±5.5\n38.1±2.0\n45.8±6.3\n47.0±2.0\n42.5±3.5\n37.4±3.1\n45.1±5.7\n48.6±2.9\n\nTmrt(°C)\nMax.\n68.8\n47.6\n77.1\n80.2\n66.0\n72.4\n80.2\n74.7\n\n\nMin.\n32.4\n38.4\n34.9\n53.9\n39.4\n36.1\n34.5\n47.0\n\n\nMean±SD\n44.3±10.8\n44.0±2.3\n61.9±13.5\n67.3±6.7\n49.9±7.7\n45.6±6.8\n63.2±13.3\n64.2±6.1",
+    "tag": "tbl"
+  },
+  {
+    "block": 36,
+    "text": "Table S4. Estimate results of Ordinal logistic regression model (winter).",
+    "tag": "p"
+  },
+  {
+    "block": 37,
+    "text": "\nModel 1: Thermal Sensation\nModel 2: Thermal Comfort \nModel 3: Thermal Acceptability\n\nUrban residents\nRural residents\nUrban residents\nrural residents\nUrban residents\nRural residents\n\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nPhysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n0.328\n0.006**\n0.119\n0.041*\n0.971\n0.023*\n-0.556\n0.353\n49.754\n0.998\n14.511\n0.999\nRH\n0.054\n0.747\n0.018\n0.939\n0.365\n0.022*\n-0.226\n0.303\n16.648\n0.998\n4.023\n0.999\nVa\n-1.976\n0.162\n-1.467\n0.031*\n-1.721\n0.195\n-1.12\n0.223\n181.97\n0.992\n-45.182\n0.998\nG\n-0.001\n0.821\n0.006\n0.001**\n0.004\n0.101\n0.002\n0.177\n-0.649\n0.994\n-0.005\n1\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nheight\n0.049\n0.22\n-0.025\n0.531\n0.013\n0.733\n-0.12\n0.003**\n-2.785\n0.999\n0.774\n1\nweight\n-0.033\n0.201\n0.017\n0.454\n-0.022\n0.381\n0.022\n0.315\n0.683\n0.999\n0.17\n1\nAge\n0.023\n0.18\n-0.096\n0.004**\n0.02\n0.212\n0.004\n0.897\n-0.299\n1\n-0.13\n1\nClothing insulation\n-0.66\n0.642\n-0.977\n0.23\n0.15\n0.907\n-1.103\n0.156\n-47.287\n0.999\n-10.902\n1\nActivity level\n0.002\n0.785\n0.037\n0.004**\n-0.01\n0.239\n-0.008\n0.472\n-1.123\n0.994\n-0.574\n0.999\nGender\n\n\n\n\n\n\n\n\n\n\n\n\n1.male\n0.427\n0.476\n-0.807\n0.523\n-0.277\n0.62\n2.601\n0.045*\n111.143\n0.997\n-7.796\n1\n2.female\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n\n\n\n\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n-0.036\n0.007**\n0.056\n0.048*\n-0.014\n0.758\n-0.003\n0.901\n0.305\n1\n-0.029\n1\nHeating days per week\n-0.993\n0.516\n-0.87\n0.023*\n-1.157\n0.426\n-0.496\n0.169\n142.565\n0.999\n-1.341\n1\nHeating time per day\n-0.268\n0.785\n-0.755\n0.015*\n-0.721\n0.435\n0.512\n0.083\n-56.327\n0.999\n-1.231\n1\nOutdoor activity days per week\n0.084\n0.782\n-0.072\n0.824\n0.59\n0.039*\n0.276\n0.369\n-29.466\n0.999\n-4.31\n1\nDuration of outdoor activities today\n-0.015\n0.951\n0.532\n0.776\n-0.023\n0.919\n0.136\n0.939\n-22.343\n0.997\n-36.734\n0.999\nFrequency of visits\n0.116\n0.602\n-0.521\n0.016*\n0.101\n0.626\n-0.117\n0.561\n4.375\n1\n4.704\n1\nMonthly income\n-0.246\n0.018*\n-1.633\n0.024*\n0.1\n0.558\n-0.209\n0.756\n13.495\n0.999\n13.732\n1\nAcademic background\n-0.259\n0.332\n0.346\n0.581\n-0.109\n0.666\n-0.602\n0.318\n11.609\n0.999\n-5.909\n1\nHeating mode\n\n\n\n\n\n\n\n\n\n\n\n\n1.heating\n-2.34\n0.278\n1.387\n0.349\n0.655\n0.77\n-0.711\n0.627\n-2.688\n1\n11.103\n1\n2.air conditioner\n-4.17\n0.14\n0.043\n0.963\n-1.882\n0.509\n0.84\n0.334\n-191.292\n0.997\n14.46\n0.999\n3.electric heating equipment\n-3.579\n0.245\n1.75\n0.034*\n-4.079\n0.202\n1.609\n0.047*\n-150.986\n0.998\n19.185\n1\nPsychological factors\n\n\n0a\n.\n\n\n\n\n\n\n\n\nOverall satisfaction\n0.649\n0.008**\n0.744\n0.02*\n0.402\n0.079\n0.181\n0.55\n5.092\n0.998\n-20.66\n0.997\nPurpose of visit\n\n\n\n\n\n\n\n\n\n\n\n\nReason 1: Social (Social network, appointment, habit)\n0.141\n0.85\n-0.073\n0.941\n0.165\n0.813\n0.41\n0.662\n-26.728\n0.999\n11.616\n1\nReason 2: Physical (doing exercise, health condition, activity)\n-0.043\n0.961\n-1.92\n0.048*\n-0.453\n0.573\n-0.408\n0.655\n-40.028\n0.998\n28.578\n0.999\nReason 3: Design (design of park, facilities, greenery)\n-4.987\n0.01*\n0.484\n0.69\n-3.09\n0.105\n0.853\n0.476\n110.965\n0.997\n25.74\n1\nReason 4: convenient (live nearby, passing by)\n-0.451\n0.62\n0.198\n0.849\n-1.859\n0.036*\n-0.488\n0.628\n-8.876\n1\n2.035\n1\nGoodness of Fit\n1.000\n1.000\n1.000\n1.000\n1.000\n1.000\nMcFadden Pseudo r-square\n0.167\n0.234\n0.157\n0.146\n0.353\n0.145",
+    "tag": "tbl"
+  },
+  {
+    "block": 38,
+    "text": "* Significance at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 39,
+    "text": "** Significance at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 40,
+    "text": "Notes: r2> 0.099 = very strong influence, r2> 0.066 = strong influence, r2> 0.033 = medium influence and r2< 0.033 = low influence.",
+    "tag": "p"
+  },
+  {
+    "block": 44,
+    "text": "Table S5. Estimate results of Ordinal logistic regression model (spring).",
+    "tag": "p"
+  },
+  {
+    "block": 46,
+    "text": "\nModel 1: Thermal Sensation\nModel 2: Thermal Comfort \nModel 3: Thermal Acceptability\n\nUrban residents\nRural residents\nUrban residents\nrural residents\nUrban residents\nRural residents\n\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nPhysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n0.118\n0.004**\n0.239\n0.000**\n-0.005\n0.909\n0.114\n0.02*\n-0.129\n0.443\n0.114\n0.793\nRH\n-0.027\n0.031*\n0.006\n0.634\n-0.024\n0.05*\n0.014\n0.239\n-0.021\n0.669\n-0.124\n0.247\nVa\n-0.081\n0.627\n-1.189\n0.000**\n0.143\n0.323\n-0.783\n0.000**\n0.354\n0.376\n2.45\n0.099\nG\n0.002\n0.008**\n0.004\n0.000**\n-0.001\n0.027*\n0.106\n0.04*\n-0.001\n0.845\n0.001\n0.599\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nHeight\n-0.007\n0.23\n-0.018\n0.019*\n-0.002\n0.764\n-0.015\n0.034*\n0.188\n0.176\n0\n0.998\nWeight\n-0.009\n0.445\n0.002\n0.85\n-0.005\n0.673\n-0.01\n0.206\n-0.048\n0.605\n0.027\n0.567\nAge\n0\n0.985\n-0.038\n0.001**\n0.042\n0.000**\n0\n0.973\n-0.016\n0.786\n-0.115\n0.265\nClothing insulation\n-0.118\n0.874\n3.445\n0.000**\n-1.885\n0.006**\n-0.257\n0.708\n-1.464\n0.715\n-4.193\n0.461\nActivity level\n0.006\n0.173\n0.003\n0.514\n-0.012\n0.003**\n-0.013\n0.001**\n-0.029\n0.308\n-1.927\n0.979\nGender\n\n\n\n\n\n\n\n\n\n\n\n\n1.male\n0.853\n0.007**\n0.217\n0.535\n-0.238\n0.404\n0.617\n0.046*\n-1.674\n0.403\n-7.063\n0.057\n2.female\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n\n\n\n\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n-0.001\n0.974\n0.026\n0.027*\n-0.025\n0.144\n0.012\n0.239\n0.072\n0.102\n0.187\n0.212\nHeating days per week\n-0.137\n0.718\n-0.245\n0.117\n-0.065\n0.851\n0.044\n0.75\n18.216\n0.997\n3.582\n0.175\nHeating time per day\n-0.237\n0.498\n0.015\n0.47\n0.145\n0.646\n0.038\n0.046*\n11.464\n0.998\n1.49\n0.409\nOutdoor activity days per week\n0.351\n0.03*\n0.067\n0.574\n-0.016\n0.911\n-0.076\n0.469\n0.109\n0.88\n-0.762\n0.485\nDuration of outdoor activities today\n0.051\n0.681\n-0.352\n0.017*\n0.214\n0.058\n0.187\n0.166\n-0.153\n0.761\n-2.247\n0.005**\nFrequency of visits\n0.019\n0.906\n0.252\n0.038*\n0.002\n0.988\n-0.16\n0.135\n-1.323\n0.306\n-1.525\n0.24\nMonthly income\n-0.13\n0.34\n0.204\n0.306\n-0.082\n0.517\n0.188\n0.281\n-0.266\n0.687\n4.129\n0.021*\nAcademic background\n-0.124\n0.383\n0.197\n0.361\n-0.234\n0.074\n-0.17\n0.379\n0.717\n0.252\n-1.505\n0.39\nHeating mode\n\n\n\n\n\n\n\n\n\n\n\n\n1.heating\n3.181\n0.24\n-1.989\n0.331\n-22.909\n0.000**\n3.548\n0.096\n-56.774\n0.999\n-60.811\n0.999\n2.air conditioner\n2.363\n0.388\n-1.202\n0.553\n-21.802\n0.000**\n2.877\n0.172\n-73.9\n0.999\n13.467\n1\n3.electric heating equipment\n2.765\n0.365\n-0.432\n0.839\n-20.532\n0.000**\n3.368\n0.108\n-54.163\n0.999\n0.591\n1\nPsychological factors\n\n\n\n\n\n\n\n\n\n\n\n\nOverall satisfaction\n0.447\n0.000**\n0.274\n0.062\n0.331\n0.000**\n0.805\n0.000**\n0.088\n0.86\n-0.79\n0.13\nPurpose of visit\n\n\n\n\n\n\n\n\n\n\n\n\nReason 1: Social (Social network, appointment, habit)\n-1.175\n0.636\n-0.495\n0.429\n-0.171\n0.943\n-0.09\n0.871\n14.048\n1\n-19.758\n0.996\nReason 2: Physical (doing exercise, health condition, activity)\n-0.5\n0.841\n-0.422\n0.443\n0.141\n0.953\n-0.851\n0.081\n-1.241\n1\n-3.429\n0.046*\nReason 3: Design (design of park, facilities, greenery)\n-0.039\n0.988\n1.219\n0.166\n1.306\n0.605\n0.763\n0.345\n-3.044\n1\n-19.785\n0.998\nReason 4: convenient (live nearby, passing by)\n-1.549\n0.534\n-0.047\n0.932\n-0.634\n0.79\n-0.556\n0.262\n17.216\n1\n-4.895\n0.049*\nGoodness of Fit\n1.000\n1.000\n1.000\n1.000\n1.000\n1.000\nMcFadden Pseudo r-square\n0.128\n0.232\n0.220\n0.117\n0.490\n0.605",
+    "tag": "tbl"
+  },
+  {
+    "block": 48,
+    "text": "* Significant at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 49,
+    "text": "**Significant at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 50,
+    "text": "Notes: r2> 0.099 = very strong influence, r2> 0.066 = strong influence, r2> 0.033 = medium influence and r2< 0.033 = low influence.",
+    "tag": "p"
+  },
+  {
+    "block": 52,
+    "text": "Table S6. Estimate results of Ordinal logistic regression model (summer).",
+    "tag": "p"
+  },
+  {
+    "block": 53,
+    "text": "\nModel 1: Thermal Sensation\nModel 2: Thermal Comfort\nModel 3: Thermal Acceptability\n\nUrban residents\nRural residents\nUrban residents\nrural residents\nUrban residents\nRural residents\n\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nEsti\nSig\nPhysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n0.453\n0.000**\n0.458\n0.000**\n-0.358\n0.000**\n-0.37\n0.000**\n0.302\n0.000**\n0.375\n0.000**\nRH\n0.084\n0.000**\n0.129\n0.000**\n-0.08\n0.000**\n-0.086\n0.000**\n0.066\n0.04*\n0.09\n0.001**\nVa\n0.181\n0.631\n-0.112\n0.636\n0.087\n0.808\n0.533\n0.017*\n-0.355\n0.531\n-0.627\n0.065\nG\n0.001\n0.032*\n0.005\n0.000**\n-0.001\n0.045*\n-0.004\n0.000**\n0.001\n0.015*\n0.003\n0.000**\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nHeight\n0\n0.894\n0.368\n0.177\n-0.002\n0.165\n-0.026\n0.017*\n0.001\n0.286\n0\n0.188\nWeight\n-0.009\n0.328\n0.046\n0.000**\n-0.009\n0.297\n-0.016\n0.107\n-0.012\n0.353\n0.025\n0.065\nAge\n0.005\n0.499\n-0.027\n0.006**\n-0.004\n0.567\n0.017\n0.064\n-0.011\n0.207\n-0.021\n0.1\nClothing insulation\n0.184\n0.894\n1.749\n0.104\n2.17\n0.099\n-0.957\n0.34\n-6.563\n0.002*\n1.304\n0.351\nActivity level\n-0.001\n0.543\n0.008\n0.009**\n-0.005\n0.02*\n0.005\n0.08\n0\n0.92\n-0.004\n0.338\nGender\n\n\n\n\n\n\n\n\n\n\n\n\n1.male\n0.053\n0.88\n-0.315\n0.329\n0.263\n0.033*\n-0.078\n0.793\n0.221\n0.64\n0.26\n0.526\n2.female\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n\n\n\n\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n0.027\n0.388\n0.018\n0.027*\n0.002\n0.951\n-0.005\n0.51\n0\n0.999\n0.017\n0.093\nDays of use of refrigeration equipment per week\n0.108\n0.022*\n0.232\n0.303\n0.029\n0.854\n-0.197\n0.356\n-0.033\n0.903\n0.05\n0.865\nDaily service hours of refrigeration equipment\n0.049\n0.574\n-0.102\n0.42\n-0.089\n0.266\n0.02\n0.869\n0.19\n0.143\n-0.16\n0.332\nOutdoor activity days per week\n0.15\n0.261\n0.011\n0.895\n-0.105\n0.404\n0.158\n0.049*\n-0.447\n0.016*\n-0.036\n0.731\nDuration of outdoor activities today\n0.035\n0.771\n0.452\n0.214\n0.039\n0.733\n0.616\n0.046*\n0.081\n0.632\n0.989\n0.06\nFrequency of visits\n0.121\n0.429\n-0.021\n0.853\n-0.115\n0.43\n0.152\n0.16\n-0.056\n0.789\n-0.09\n0.53\nMonthly income\n0.022\n0.865\n-0.061\n0.638\n0.068\n0.578\n0.198\n0.101\n-0.123\n0.495\n-0.31\n0.083\nAcademic background\n0.073\n0.576\n0.712\n0.000**\n-0.117\n0.343\n-0.507\n0.004**\n0.299\n0.105\n0.628\n0.01*\nRefrigeration mode\n\n\n\n\n\n\n\n\n\n\n\n\n1.Air conditioner\n0.512\n0.025*\n0.334\n0.039*\n-1.862\n0.058\n-0.541\n0.249\n\n1\n1.314\n0.039*\n2.Electirc fan\n0.983\n0.368\n0.169\n0.741\n2.262\n0.027*\n-0.238\n0.619\n19.951\n0.999\n-1.064\n0.015*\n3. Fan\n1.35\n0.317\n0a\n.\n-0.533\n0.661\n0a\n.\n19.94\n0.999\n\n\nPsychological factors\n\n\n\n\n\n\n\n\n\n\n\n\nOverall satisfaction\n-0.184\n0.102\n-0.041\n0.654\n0.17\n0.107\n0.193\n0.023*\n-0.033\n0.837\n-0.341\n0.001**\nPurpose of visit\n\n\n\n\n\n\n\n\n\n\n\n\nReason 1: Social (Social network, appointment, habit)\n0.071\n0.869\n0.465\n0.612\n-0.496\n0.227\n-0.464\n0.59\n0.53\n0.508\n18.671\n0.999\nReason 2: Physical (doing exercise, health condition, activity)\n-0.024\n0.953\n0.549\n0.556\n-0.737\n0.063\n-0.365\n0.677\n0.415\n0.592\n17.872\n0.999\nReason 3: Design (design of park, facilities, greenery)\n-0.527\n0.513\n0.371\n0.69\n-0.848\n0.272\n-0.504\n0.565\n1.527\n0.177\n18.556\n0.999\nReason 4: convenient (live nearby, passing by)\n0.434\n0.329\n0.833\n0.363\n-1.083\n0.011*\n-0.7\n0.016*\n1.137\n0.152\n18.848\n0.999\nGoodness of Fit\n1.000\n1.000\n1.000\n1.000\n1.000\n1.000\nMcFadden Pseudo r-square\n0.393\n0.534\n0.319\n0.469\n0.347\n0.374",
+    "tag": "tbl"
+  },
+  {
+    "block": 54,
+    "text": "* Significance at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 55,
+    "text": "** Significance at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 56,
+    "text": "Notes: r2> 0.099 = very strong influence, r2> 0.066 = strong influence, r2> 0.033 = medium influence and r2< 0.033 = low influence.",
+    "tag": "p"
+  },
+  {
+    "block": 58,
+    "text": "Table S7. Multivariate linear regression analysis for the surveyed TSV.",
+    "tag": "p"
+  },
+  {
+    "block": 59,
+    "text": "\n\n\nParameters\nR2\nStandardized coefficients\nParameter weight\nSig.\nCollinearity statistics (VIF)\nWinter\nUrban\nTSV (-3, 3)\n(Constant)\n0.334\n\n\n0.000\n\n\n\n\nTa\n\n0.406\n51.07%\n0\n1.301\n\n\n\nOverall satisfaction\n\n0.193\n24.28%\n0.021\n1.025\n\n\n\nVa\n\n-0.196\n24.65%\n0.034\n1.278\n\nRural\nTSV (-3, 3)\n(Constant)\n0.347\n\n\n0.03\n\n\n\n\nTa\n\n0.201\n19.44%\n0.019\n1.091\n\n\n\nHeating mode\n\n0.167\n16.15%\n0.044\n1.028\n\n\n\nVa\n\n-0.223\n21.57%\n0.01\n1.105\n\n\n\nG\n\n0.259\n25.05%\n0.004\n1.158\n\n\n\nHeating time per day\n\n-0.184\n17.79%\n0.036\n1.146\nSpring\nUrban\nTSV (-3, 3)\n(Constant)\n0.129\n\n\n0.031\n\n\n\n\nTa\n\n0.223\n23.55%\n0\n1.043\n\n\n\nOverall satisfaction\n\n0.192\n20.27%\n0\n1.065\n\n\n\nGender\n\n-0.149\n15.73%\n0.005\n1.049\n\n\n\nAge\n\n-0.144\n15.21%\n0.008\n1.111\n\n\n\nG\n\n0.126\n13.31%\n0.019\n1.086\n\n\n\nOutdoor activity days per week\n\n0.113\n11.93%\n0.032\n1.042\n\nRural\nTSV (-3, 3)\n(Constant)\n0.342\n\n\n0.007\n\n\n\n\nG\n\n0.363\n24.44%\n0\n1.243\n\n\n\nVa\n\n-0.238\n16.03%\n0\n1.215\n\n\n\nFrequency of visits\n\n0.105\n7.07%\n0.007\n1.075\n\n\n\nClothing insulation\n\n0.158\n10.64%\n0\n1.119\n\n\n\nTa\n\n0.183\n12.32%\n0\n1.216\n\n\n\nDuration of outdoor activities today\n\n-0.129\n8.69%\n0.002\n1.208\n\n\n\nAge\n\n-0.174\n11.72%\n0.001\n1.977\n\n\n\nLength of residence\n\n0.135\n9.09%\n0.014\n2.072\nSummer\nUrban\nTSV (-3, 3)\n(Constant)\n0.533\n\n\n0\n\n\n\n\nTa\n\n0.764\n56.93%\n0\n3.149\n\n\n\nG\n\n0.298\n22.21%\n0\n1.167\n\n\n\nDays of use of refrigeration equipment\n\n0.28\n20.86%\n0\n2.878\n\nRural\nTSV (-3, 3)\n(Constant)\n0.496\n\n\n0\n\n\n\n\nG\n\n0.602\n34.88%\n0\n1.028\n\n\n\nAcademic background\n\n0.141\n8.17%\n0\n1.073\n\n\n\nTa\n\n0.439\n25.43%\n0\n2.822\n\n\n\nRH\n\n0.342\n19.81%\n0\n2.805\n\n\n\nRefrigeration mode\n\n0.135\n7.82%\n0\n1.064\n\n\n\nActivity level\n\n0.067\n3.88%\n0.044\n1.032\nOverall\nUrban\nTSV (-3, 3)\n(Constant)\n0.567\n\n\n0\n\n\n\n\nTa\n\n0.805\n63.19%\n0\n5.248\n\n\n\nG\n\n0.116\n9.11%\n0\n1.173\n\n\n\nGender\n\n-0.081\n6.36%\n0.001\n1.098\n\n\n\nAcademic background\n\n-0.072\n5.65%\n0.004\n1.179\n\n\n\nVa\n\n-0.074\n5.81%\n0.002\n1.1\n\n\n\nClothing insulation\n\n0.126\n9.89%\n0.013\n4.803\n\nRural\nTSV (-3, 3)\n(Constant)\n0.578\n\n\n0\n\n\n\n\nTa\n\n0.591\n44.54%\n0\n1.081\n\n\n\nG\n\n0.327\n24.64%\n0\n1.058\n\n\n\nVa\n\n-0.206\n15.52%\n0\n1.099\n\n\n\nRH\n\n0.096\n7.23%\n0\n1.105\n\n\n\nAge\n\n-0.06\n4.52%\n0.006\n1.217\n\n\n\nAcademic background\n\n0.047\n3.54%\n0.034\n1.249",
+    "tag": "tbl"
+  }
+]

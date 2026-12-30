@@ -1,0 +1,59 @@
+Landscape and Ecological Engineering (2025) 21:29-46 43
+Table 10 Hourly input meteorological data for ENVI-met
+7:00 8:00 9:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00
+Summer — Ta(‘C) 28.48 29.21 31.69 34.23 36.53 37.55 38.29 38.28 38.31 36.93 35.72 34.65
+RH(%) 62.26 68.05 63.04 58.24 53.99 50.16 46.67 45.21 47.30 48.53 50.68 53.30
+Winter Ta(‘C) -4.07 -2.33 -1.07 0.19 1.31 2.35 3.46 4.40 4.58 3.57 2.14 0.96
+RH(%) 48.64 43.29 37.29 35.77 32.38 27.23 25.31 24.28 24.98 28.02 31.78 35.95
+Table 11 Questionnaire form
+Questionnaires of thermal perceptions
+Excuse me. To better understand your comfort level in the thermal environment of outdoor spaces and thus improve these areas to provide you
+with a better living environment, we are conducting this questionnaire survey. The questionnaire is anonymous and does not involve personal
+information. We hope you will take the time to fill it out carefully. Thank you!
+1. Date: _/_/_ 2. Time: _:_
+3. Tg: _°C 4. Survey location:
+5. The survey was completed under which of the following conditions:
+O Under the sun O Part of the body in the sun 0 Under the tree ) Under the shade of the building 0 Cloudy DO At night
+6. Gender: 0) male O female
+7. Height: _m
+8. Weight: __kg
+9. What is your age?
+O1<50 years old O51 ~60 years old 061 ~70 years old O71 ~ 80 years old O>81 years old
+10. Do you live nearby:
+OYes ONo OOther
+11. Which of the following common chronic diseases do you have:
+O Respiratory disease 0 Cardiovascular disease 0 Allergic disease O None
+12. Your place of residence
+13. Your Recent ClothesSituation (multiple choices, check the clothes closest to what you’re wearing):
+Tops OShort-sleeved OLong-sleeved OThin coat OThick coat NAutumn coat OSweater OVest Top color ODark OLight
+Bottoms Oshorts/skirts long trousers/long skirts Ojohns Ocotton pants
+Bottom Color ODark OLight
+Whether to wear socks DYes INo
+Shoe OSandals/shoes OSingle shoes OCotton shoes
+Accessories: OSunglasses OSun hat Warm hat OScarf OGloves OSunscreen clothing HOther.
+14. What activities are you doing?
+OSit OStand OWalk OExercise/Exercise Other.
+15. How long have you been here?
+O>5 min O5-15 min 015-30 min 030 min-1 hO>1h
+16. What activity did you do half an hour ago?
+OSit OStand OWalk OExercise/Exercise Other.
+17. Where were you half an hour ago?
+On the car OIndoor (with air conditioner) OIndoor (without air conditioner) DOther.
+18. How is your heat feeling right now? (TSV)
+OWVery hot3 OHot 2 OSlightly hot! ONeutral (lukewarm 0) OSlightly cold-1 O1Cold-2 OVery cold-3
+19. How would you rate the comfort of the thermal environment at the moment? (TCV)
+Overy comfortable2 Ocomfortable1 Ojust comfortableO Onot very comfortablel Overy uncomfortable2
+20. Is the thermal environment acceptable to you at the moment?
+OiCompletely accepted DJust accepted DJust not accepted DINot accepted at all
+21. How would you like the thermal environment to change at the moment?
+O Cooler 0 No change required O Warmer
+22. What aspects of the current thermal environment do you think need to be improved?
+Air temperature O increased O unchanged O decreased
+Relative humidity DIncrease ONo change DDecrease
+Wind speed DIncreased OINo change ODropped and decreased
+Solar radiation Dincrease Dinvariant decreased
+23. Which of the following was the most important factor in your choice here? (Multiple choice)
+OWVentilated OShady OQuiet ODry OOthers (such as watching fish, close to the residence, etc.)
+24. Your mental health status today:
+O normal O better than usual 0 worse than usual
+Q Springer

@@ -1,0 +1,66 @@
+[
+  {
+    "paper_key": "DLMGBCJP",
+    "psm": 6,
+    "tokens": 395,
+    "mean_confidence": 87.26,
+    "low_confidence_tokens": 43,
+    "text": "ocr/DLMGBCJP-form-psm6.txt"
+  },
+  {
+    "paper_key": "DLMGBCJP",
+    "psm": 11,
+    "tokens": 384,
+    "mean_confidence": 87.44,
+    "low_confidence_tokens": 43,
+    "text": "ocr/DLMGBCJP-form-psm11.txt"
+  },
+  {
+    "paper_key": "XD6VK9K3",
+    "psm": 6,
+    "tokens": 417,
+    "mean_confidence": 88.37,
+    "low_confidence_tokens": 31,
+    "text": "ocr/XD6VK9K3-form-psm6.txt"
+  },
+  {
+    "paper_key": "XD6VK9K3",
+    "psm": 11,
+    "tokens": 407,
+    "mean_confidence": 91.96,
+    "low_confidence_tokens": 17,
+    "text": "ocr/XD6VK9K3-form-psm11.txt"
+  },
+  {
+    "paper_key": "NTXF2JYZ",
+    "psm": 6,
+    "tokens": 218,
+    "mean_confidence": 87.6,
+    "low_confidence_tokens": 22,
+    "text": "ocr/NTXF2JYZ-form-psm6.txt"
+  },
+  {
+    "paper_key": "NTXF2JYZ",
+    "psm": 11,
+    "tokens": 218,
+    "mean_confidence": 93.99,
+    "low_confidence_tokens": 2,
+    "text": "ocr/NTXF2JYZ-form-psm11.txt"
+  },
+  {
+    "paper_key": "BFVKR4WF",
+    "psm": 6,
+    "tokens": 198,
+    "mean_confidence": 90.79,
+    "low_confidence_tokens": 9,
+    "text": "ocr/BFVKR4WF-form-psm6.txt"
+  },
+  {
+    "paper_key": "BFVKR4WF",
+    "psm": 11,
+    "tokens": 188,
+    "mean_confidence": 93.81,
+    "low_confidence_tokens": 3,
+    "text": "ocr/BFVKR4WF-form-psm11.txt"
+  }
+]

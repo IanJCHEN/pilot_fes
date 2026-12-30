@@ -1,0 +1,16 @@
+Observations
+
+(Put “√” in box based on observation of the subject)
+
+     Clothing
+
+   Upper    Sleeveless Shirt/    Short sleeves Shirt/    Long sleeves Shirt/               Blouse
+    body          Kurta             Kurta/T-shirt            Kurta/T-shirt
+   Lower         Shorts           Trousers/Jeans                Skirt                      Saree
+    body                         /Churidar/Salwar
+   Others       Cardigan              Jacket              Overcoat                   Shawl
+
+
+   Accessories
+
+   Sunglasses    Hat/Turban    Dupatta/ Stole/Scarf        Umbrella                None

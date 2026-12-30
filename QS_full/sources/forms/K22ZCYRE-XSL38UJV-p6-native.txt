@@ -1,0 +1,23 @@
+Sustainability 2023, 15, 7043                                                                                                      6 of 28
+
+
+
+                          a 9-point thermal scale to cater to actual climate conditions, in areas such as Guangzhou
+                             (13.3~28.4 ◦C), Changsha (8.6~30.2 ◦C), and Israel (8~30 ◦C) [83–85]. Harbin is an ex-
+                             ceptionally cold climate city and has an extremely cold winter, with the recorded lowest
+                          temperature being −37.7 ◦C [86]. Therefore, considering this particular outdoor thermal
+                          environment, the ASHRAE 7-point scale needs to be extended to a greater-precision scale
+                              (11-point scale) [62,86,87]. The 11-point scale of thermal sensation (LTS/OTS) that we used
+                       was as follows: −5: unbearably cold, −4: very cold, −3: cold, −2: cool, −1: slightly cool, 0:
+                               neutral, 1: slightly warm, 2: warm, 3: hot, 4: very hot, and 5: unbearably hot. The thermal
+                              acceptability vote was evaluated by using a 4-point scale (−2: completely unacceptable,
+                         −1: unacceptable, 1: acceptable, 2: completely acceptable), and thermal comfort was as-
+                            sessed by using a 7-point scale (−3: very uncomfortable, −2: uncomfortable, −1: slightly
+                           uncomfortable, 0: neutral, 1: slightly comfortable, 2: comfortable, 3: very comfortable), as
+                              in ordinary research.
+
+
+
+
+
+                              Figure 3. Questionnaire of the psychological state and thermal response.

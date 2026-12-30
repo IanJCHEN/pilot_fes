@@ -1,0 +1,58 @@
+                                                                       E. Ng, V. Cheng / Energy and Buildings 55 (2012) 51–65                                             53
+
+
+
+
+
+                                                            Fig. 2. The micro-meteorological station used for the survey.
+
+
+to compare different methods for estimating outdoor Tmrt, and    sampling as it is known that the population cannot be deﬁned in
+reported a relatively small difference in accuracy between the globe    survey of this kind. The limitations related to manpower, time and
+thermometer method and the more complicated method based on     cost also make probability sampling not practically feasible to carry
+integral radiation measurements and angular factor [31]. A stan-    out in this study. Nevertheless, even though probability sampling
+dard black globe thermometer was used in this study; it has been      is not attempted, the study follows the general practice of outdoor
+reported that the use of a black-coloured globe tends to overes-    thermal comfort study established in the research community and
+timate the inﬂuence of short-wave radiation [32]. Thorsson et al.    the results are interpreted with care.
+used a ﬂat grey globe thermometer in their study and their ﬁnd-      The subjective thermal comfort questionnaire used is adapted
+ings showed that lowering the albedo of the globe thermometer    from several past studies [8,33].  It has been tested through a
+slightly could improve accuracy [31]. Tmrt is calculated based on     series of pilot investigation prior to the actual large scale survey.
+the following formula [29]:                                    The questionnaire is divided into two parts. Part A addresses
+                                                     1/4                  the immediate past thermal experience of the subjects and their
+         (Tg + 273)4 + (1.10 × 108V 0.6)(Tg − Ta)                       subjective sensation of the microclimatic conditions at the time of
+Tmrt =                            − 273
+                         (εD0.4)                                    the survey. Most of the questions were adapted from preceding
+                                                                     studies although the options for some answers are slightly altered
+where Tmrt is mean radiant temperature (◦C), Tg is globe temper-     to suit the purpose of this study. The following detailed the
+ature (◦C), Ta is air temperature (◦C), V is air velocity (m/s), D is    questions included in Part A of the questionnaire and the reasons
+globe diameter (m) (=0.038 m in this study), ε is emissivity (=0.95     for including them in the survey are explained.
+for black-coloured globe).
+
+                                                                                                    1.   Question   Have you done this survey before?
+2.3. User questionnaire survey                                             Answer    Yes/No (if the answer is “Yes”, the survey will be terminated.)
+                                                                               Reason     This is to ensure the subject is not repeat sampled
+   The primary objective of the user questionnaire survey is to       2.   Question   Have you been staying in Hong Kong in the past 6 months?
+obtain the subjective outdoor thermal comfort sensation of local         Answer    Yes/No
+                                                                               Reason    To understand the subject’s mid-long term acclimatization
+people in the urban environment of Hong Kong. The survey sites       3.   Question    In the past 15 min prior to the survey, have you been to (or
+are selected to capture a wide range of environmental condi-                      stayed in) air-conditioned indoor spaces (cooled or heated
+tions in terms of regional climate, topographic characteristics and                      spaces including bus, taxi, minibus, etc.)?
+urban morphology. The factors considered include wind environ-         Answer    Yes/No
+                                                                               Reason    To understand the subject’s immediate past thermal
+ment, ground coverage, street pattern, building height and building
+                                                                                                 experience
+density. Within a survey site, areas with different microclimatic       4.   Question   What were you doing in the past 15 min prior to the survey?
+conditions (e.g. shaded, un-shaded, windy, wind-stagnant areas         Answer    Waiting for people or
+and so on) are identiﬁed and accounted for in the survey. Thus, the                       cars/resting/standing/sitting/working/grocery
+data obtained from the survey covers a wide range of microclimatic                     shopping/shopping/doing exercises/others
+                                                                               Reason    To understand the subject’s immediate past activity
+conditions which people may encounter in urban Hong Kong.             5.   Question  Why do you choose to sit/stand at this particular place? (can
+   The subjects of the survey are the outdoor general public in                    choose more than one item)
+Hong Kong at the age of 18 or above. Special attention is paid on         Answer     In shade/under tree-cover/under sunshine/breezy/fresh
+the gender and age composition so that gender and age biases are                      air/views/have an appointment/no particular reason/going
+                                                                                                        to school or work/close to home or ofﬁce or school or
+reduced. Probability sampling is not adopted in this survey because
+                                                                                                          station/others
+the results are not intended to be inferred to the whole population         Reason    The reason for the subject to be there at the place of the
+of Hong Kong. Moreover, there is no preceding thermal comfort                     survey may inﬂuence their thermal experience
+study conducted anywhere in the world that adopts probability

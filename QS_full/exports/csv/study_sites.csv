@@ -1,0 +1,102 @@
+﻿site_record_id,paper_id,site_order,description,record_granularity,source_attachment_key,evidence_pages_json,review_status
+DLMGBCJP-site1,DLMGBCJP,1,"15 sites in pedestrian streets (8), residential estates (4), parks/open spaces (3)",site_or_aggregate_description_pending_verification,X8VYND7S,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+XD6VK9K3-site1,XD6VK9K3,1,"Urban park spaces ES, WS, PG and EP",site_or_aggregate_description_pending_verification,SHK4VZQK,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+NTXF2JYZ-site1,NTXF2JYZ,1,University campus grand lawn,site_or_aggregate_description_pending_verification,54RLBZ86,"[2, 3, 5, 6]",assistant_methods_summary_pending_independent_review
+NTXF2JYZ-site2,NTXF2JYZ,2,Lakeside lawn,site_or_aggregate_description_pending_verification,54RLBZ86,"[2, 3, 5, 6]",assistant_methods_summary_pending_independent_review
+NTXF2JYZ-site3,NTXF2JYZ,3,Shaded place,site_or_aggregate_description_pending_verification,54RLBZ86,"[2, 3, 5, 6]",assistant_methods_summary_pending_independent_review
+BFVKR4WF-site1,BFVKR4WF,1,"SWUST campus lake, east and west banks; 18 lakeshore measurement points",site_or_aggregate_description_pending_verification,3B5H9QYF,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+WJIG5IUR-site1,WJIG5IUR,1,"Community park, six measured spaces S1, S2, L3, L4, M5 and I6",site_or_aggregate_description_pending_verification,6SQG6ZN4,"[2, 3]",assistant_methods_summary_pending_independent_review
+B2IM6DEP-site1,B2IM6DEP,1,Parque das Nações (Expo),site_or_aggregate_description_pending_verification,GRBPRGFB,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+B2IM6DEP-site2,B2IM6DEP,2,Belém,site_or_aggregate_description_pending_verification,GRBPRGFB,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+KS9Q7E4P-site1,KS9Q7E4P,1,Al Koutoubia Garden,site_or_aggregate_description_pending_verification,9R58YYNQ,"[2, 3]",assistant_methods_summary_pending_independent_review
+KS9Q7E4P-site2,KS9Q7E4P,2,Al Koutoubia Plaza,site_or_aggregate_description_pending_verification,9R58YYNQ,"[2, 3]",assistant_methods_summary_pending_independent_review
+KS9Q7E4P-site3,KS9Q7E4P,3,Chaparral Park,site_or_aggregate_description_pending_verification,9R58YYNQ,"[2, 3]",assistant_methods_summary_pending_independent_review
+KS9Q7E4P-site4,KS9Q7E4P,4,Tempe Beach Lake,site_or_aggregate_description_pending_verification,9R58YYNQ,"[2, 3]",assistant_methods_summary_pending_independent_review
+KS9Q7E4P-site5,KS9Q7E4P,5,Tempe Market place,site_or_aggregate_description_pending_verification,9R58YYNQ,"[2, 3]",assistant_methods_summary_pending_independent_review
+A62F8D7S-site1,A62F8D7S,1,Community outdoor activity center,site_or_aggregate_description_pending_verification,RMME4ITC,"[3, 4, 6]",assistant_methods_summary_pending_independent_review
+JZ6MMJE2-site1,JZ6MMJE2,1,Central square in Zhongshan Park,site_or_aggregate_description_pending_verification,8E8CBTQ6,"[2, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+IGG4EA8G-site1,IGG4EA8G,1,"Harbin Institute of Technology city-center campus, route from dormitory to educational-building square",site_or_aggregate_description_pending_verification,9EBYTTCI,"[3, 4, 6]",assistant_methods_summary_pending_independent_review
+L36BH58M-site1,L36BH58M,1,"Zero Carbon Building urban park, Kowloon Bay; four survey positions",site_or_aggregate_description_pending_verification,JJLN297J,"[3, 4]",assistant_methods_summary_pending_independent_review
+V4LYLRC6-site1,V4LYLRC6,1,"12 diverse urban settings including housing estates, Central streets, Hong Kong Park and Central Pier",site_or_aggregate_description_pending_verification,3KFVA3VN,"[2, 3, 7]",assistant_methods_summary_pending_independent_review
+KNMHEVS8-site1,KNMHEVS8,1,Maidao Road–Haiyou Road section of Laoshan District Coastal Walkway; sections A–I,site_or_aggregate_description_pending_verification,6EYHXRYW,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+QIJ4G3DE-site1,QIJ4G3DE,1,"Central Campus (CC), University of Cuenca riverbank",site_or_aggregate_description_pending_verification,DYCBK89C,"[3, 4]",assistant_methods_summary_pending_independent_review
+QIJ4G3DE-site2,QIJ4G3DE,2,"Paraiso Campus (CP), University of Cuenca riverbank",site_or_aggregate_description_pending_verification,DYCBK89C,"[3, 4]",assistant_methods_summary_pending_independent_review
+3YEBNH4R-site1,3YEBNH4R,1,Xi’an Park around City; nine setting types shown on form,site_or_aggregate_description_pending_verification,PRQBR7W7,"[4, 5]",assistant_methods_summary_pending_independent_review
+YA4ANBW5-site1,YA4ANBW5,1,Primary-school outdoor exercise campus,site_or_aggregate_description_pending_verification,EPUWNWRS,"[3, 5, 6]",assistant_methods_summary_pending_independent_review
+NUCF9HM4-site1,NUCF9HM4,1,"Primary-school campus, monitoring points P1 and P2",site_or_aggregate_description_pending_verification,YFBCZIX6,"[2, 5, 15]",assistant_methods_summary_pending_independent_review
+V5E54HRQ-site1,V5E54HRQ,1,Four representative open spaces within a 2.82-ha children’s park,site_or_aggregate_description_pending_verification,QHNTJNSD,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+CQI7SZB4-site1,CQI7SZB4,1,Central Plaza,site_or_aggregate_description_pending_verification,9QKYB6Y8,"[2, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+CQI7SZB4-site2,CQI7SZB4,2,Entrance Plaza,site_or_aggregate_description_pending_verification,9QKYB6Y8,"[2, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+CQI7SZB4-site3,CQI7SZB4,3,"Bird Watch Terrace, Ngau Tau Kok Housing Estates",site_or_aggregate_description_pending_verification,9QKYB6Y8,"[2, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+NFQMQDD9-site1,NFQMQDD9,1,University campus lakeside area (Location 1),site_or_aggregate_description_pending_verification,K4V9BNE5,"[1, 2, 4]",assistant_methods_summary_pending_independent_review
+NFQMQDD9-site2,NFQMQDD9,2,Shaded path (Location 2),site_or_aggregate_description_pending_verification,K4V9BNE5,"[1, 2, 4]",assistant_methods_summary_pending_independent_review
+NFQMQDD9-site3,NFQMQDD9,3,Sports field (Location 3),site_or_aggregate_description_pending_verification,K4V9BNE5,"[1, 2, 4]",assistant_methods_summary_pending_independent_review
+NFQMQDD9-site4,NFQMQDD9,4,Plaza (Location 4),site_or_aggregate_description_pending_verification,K4V9BNE5,"[1, 2, 4]",assistant_methods_summary_pending_independent_review
+XVYZA4G3-site1,XVYZA4G3,1,"21 sunlit/shaded locations in parks, streets, squares and near water bodies",site_or_aggregate_description_pending_verification,XF8VUZNW,"[1, 2, 3, 4]",assistant_methods_summary_pending_independent_review
+M3QDAIJD-site1,M3QDAIJD,1,LOBSTER climate chamber and adjacent outdoor route at Karlsruhe Institute of Technology,site_or_aggregate_description_pending_verification,NIYH22LY,"[2, 3, 5, 7]",assistant_methods_summary_pending_independent_review
+LXTM3BQY-site1,LXTM3BQY,1,"Fenghu Park, city-center public park",site_or_aggregate_description_pending_verification,FKKJ948X,"[1, 2, 3]",assistant_methods_summary_pending_independent_review
+DLE68VCC-site1,DLE68VCC,1,Housing-community park,site_or_aggregate_description_pending_verification,A4ZMRXKY,[2],assistant_methods_summary_pending_independent_review
+DLE68VCC-site2,DLE68VCC,2,Housing-community square,site_or_aggregate_description_pending_verification,A4ZMRXKY,[2],assistant_methods_summary_pending_independent_review
+GWB283AN-site1,GWB283AN,1,Tianjin test site,site_or_aggregate_description_pending_verification,LS8FJSCG,"[2, 3]",assistant_methods_summary_pending_independent_review
+GWB283AN-site2,GWB283AN,2,West Lafayette test site,site_or_aggregate_description_pending_verification,LS8FJSCG,"[2, 3]",assistant_methods_summary_pending_independent_review
+PJB2LSFL-site1,PJB2LSFL,1,Sun Yat-sen University Guangzhou campus (two sites),site_or_aggregate_description_pending_verification,H7IHTWM5,"[4, 5]",assistant_methods_summary_pending_independent_review
+PJB2LSFL-site2,PJB2LSFL,2,Panyu campus (two sites),site_or_aggregate_description_pending_verification,H7IHTWM5,"[4, 5]",assistant_methods_summary_pending_independent_review
+PJB2LSFL-site3,PJB2LSFL,3,Zhuhai campus (two sites),site_or_aggregate_description_pending_verification,H7IHTWM5,"[4, 5]",assistant_methods_summary_pending_independent_review
+7L43E6XI-site1,7L43E6XI,1,Six university-campus sites in Guangzhou/Panyu/Zhuhai,site_or_aggregate_description_pending_verification,D2AZRYNB,"[2, 3, 4, 8]",assistant_methods_summary_pending_independent_review
+7L43E6XI-site2,7L43E6XI,2,Four Royal Botanic Garden Melbourne sites,site_or_aggregate_description_pending_verification,D2AZRYNB,"[2, 3, 4, 8]",assistant_methods_summary_pending_independent_review
+GV8ZSGQL-site1,GV8ZSGQL,1,Royal Botanic Garden Melbourne: four survey locations including Fern Gully,site_or_aggregate_description_pending_verification,QGDZAQ4N,"[1, 3]",assistant_methods_summary_pending_independent_review
+UCA28PGZ-site1,UCA28PGZ,1,Open plaza (OS),site_or_aggregate_description_pending_verification,B3BSLGPL,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+UCA28PGZ-site2,UCA28PGZ,2,Commercial space (CS),site_or_aggregate_description_pending_verification,B3BSLGPL,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+UCA28PGZ-site3,UCA28PGZ,3,Leisure plaza (LS),site_or_aggregate_description_pending_verification,B3BSLGPL,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+UCA28PGZ-site4,UCA28PGZ,4,Pavilion corridor space (PS),site_or_aggregate_description_pending_verification,B3BSLGPL,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+ARWBQYRG-site1,ARWBQYRG,1,Climate-chamber VR exposure to ten waterfront landscape scenes,site_or_aggregate_description_pending_verification,TJFUMSDT,"[3, 5, 6, 7, 8]",assistant_methods_summary_pending_independent_review
+X2HIMTTW-site1,X2HIMTTW,1,Dalongwangxiang historical district; three alley types with two instrument positions each,site_or_aggregate_description_pending_verification,2I594K97,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+PDXNPVZY-site1,PDXNPVZY,1,Coastal mountainside greenway: slope site No.1,site_or_aggregate_description_pending_verification,3XIX5M3T,"[2, 3]",assistant_methods_summary_pending_independent_review
+PDXNPVZY-site2,PDXNPVZY,2,Flat greenway site No.2,site_or_aggregate_description_pending_verification,3XIX5M3T,"[2, 3]",assistant_methods_summary_pending_independent_review
+NE3BD523-site1,NE3BD523,1,Indoor preconditioning room and outdoor cement surface,site_or_aggregate_description_pending_verification,DH8VTA8F,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+IKB6U5XZ-site1,IKB6U5XZ,1,"Fujiang River bank sites, canopied group A and open group B, A1–A8/B1–B8",site_or_aggregate_description_pending_verification,NT7SNTR6,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+LVTFCN9Z-site1,LVTFCN9Z,1,Two climate-controlled chambers representing an indoor workplace and a semi-outdoor VR setting,site_or_aggregate_description_pending_verification,UPBV6JAX,"[2, 4, 5]",assistant_methods_summary_pending_independent_review
+UK8GPTH2-site1,UK8GPTH2,1,25 urban measurement sites,site_or_aggregate_description_pending_verification,RL5G9EPA,"[5, 6]",assistant_methods_summary_pending_independent_review
+XAFTYKTR-site1,XAFTYKTR,1,Hanuman Mandir Square (HMS),site_or_aggregate_description_pending_verification,W9Q5FPBZ,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+XAFTYKTR-site2,XAFTYKTR,2,Gurudwara Bangla Sahib (GBS); eight sample locations across the squares,site_or_aggregate_description_pending_verification,W9Q5FPBZ,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+T9W5V9HG-site1,T9W5V9HG,1,Main square,site_or_aggregate_description_pending_verification,2PVSDQXS,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+T9W5V9HG-site2,T9W5V9HG,2,Urban park,site_or_aggregate_description_pending_verification,2PVSDQXS,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+T9W5V9HG-site3,T9W5V9HG,3,Danube River quay,site_or_aggregate_description_pending_verification,2PVSDQXS,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+YDVVCGZX-site1,YDVVCGZX,1,"Diverse urban sites with shaded/unshaded, windy/stagnant sublocations",site_or_aggregate_description_pending_verification,S3D7S5CZ,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+SHNGCXEE-site1,SHNGCXEE,1,Two case-study sites in each of seven European cities,site_or_aggregate_description_pending_verification,BRI2TJPQ,"[1, 2, 3, 4]",assistant_methods_summary_pending_independent_review
+ZHC3RAQL-site1,ZHC3RAQL,1,Open public leisure area in Belém by the Tagus River,site_or_aggregate_description_pending_verification,8NCJNADQ,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+Q8KKBM33-site1,Q8KKBM33,1,Si El Haoues place (C1),site_or_aggregate_description_pending_verification,S7TYJC4X,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+Q8KKBM33-site2,Q8KKBM33,2,La Brèche Esplanade (C2),site_or_aggregate_description_pending_verification,S7TYJC4X,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+Q8KKBM33-site3,Q8KKBM33,3,Hadj Ahmed Bey place (C3),site_or_aggregate_description_pending_verification,S7TYJC4X,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+N6KIE29K-site1,N6KIE29K,1,Shahu Park playgrounds A1–A4,site_or_aggregate_description_pending_verification,QCSELPSD,"[3, 4]",assistant_methods_summary_pending_independent_review
+N6KIE29K-site2,N6KIE29K,2,Wangjiadun Park playground B,site_or_aggregate_description_pending_verification,QCSELPSD,"[3, 4]",assistant_methods_summary_pending_independent_review
+N6KIE29K-site3,N6KIE29K,3,Zhangzhidong Sports Park playgrounds,site_or_aggregate_description_pending_verification,QCSELPSD,"[3, 4]",assistant_methods_summary_pending_independent_review
+FLT3RHNW-site1,FLT3RHNW,1,Sapienza University main campus and Engineering campus cloister,site_or_aggregate_description_pending_verification,JU95WWA9,"[4, 5]",assistant_methods_summary_pending_independent_review
+UIWKUGWW-site1,UIWKUGWW,1,Three university-campus open spaces,site_or_aggregate_description_pending_verification,BXZFAW34,"[1, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+FWIPXB9T-site1,FWIPXB9T,1,Three university-campus open spaces,site_or_aggregate_description_pending_verification,TWPK5BNU,"[1, 3, 4, 5]",assistant_methods_summary_pending_independent_review
+FHQ3AUJ7-site1,FHQ3AUJ7,1,"Outdoor and semi-outdoor sites including railway platforms, sports field sidelines and recreational parks",site_or_aggregate_description_pending_verification,8XUE6ZL6,"[6, 7]",assistant_methods_summary_pending_independent_review
+MES3FGQF-site1,MES3FGQF,1,"Four open scenic spaces EP, TP, OP and FP",site_or_aggregate_description_pending_verification,8AR4UYDL,[3],assistant_methods_summary_pending_independent_review
+QKMDGZCD-site1,QKMDGZCD,1,London route Seven Dials–Covent Garden,site_or_aggregate_description_pending_verification,GG3NB5MM,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+QKMDGZCD-site2,QKMDGZCD,2,Rome route of connected urban squares; six focal points per route,site_or_aggregate_description_pending_verification,GG3NB5MM,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+QTSARLNB-site1,QTSARLNB,1,Lei Hing Estate (LHE),site_or_aggregate_description_pending_verification,X5R3VKLJ,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+QTSARLNB-site2,QTSARLNB,2,Jordan Valley Park (JVP); five public outdoor spaces across areas,site_or_aggregate_description_pending_verification,X5R3VKLJ,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+32D8Q5SH-site1,32D8Q5SH,1,"Unshaded university campus square, 35 m × 91 m",site_or_aggregate_description_pending_verification,6N25LHX2,[4],assistant_methods_summary_pending_independent_review
+N7YM6PD7-site1,N7YM6PD7,1,Five green-space locations at Zernike Campus,site_or_aggregate_description_pending_verification,URJ9GEAX,"[1, 2, 3, 5]",assistant_methods_summary_pending_independent_review
+M7BHCHPC-site1,M7BHCHPC,1,Three typical waterfront spaces in Nanxun Ancient Town,site_or_aggregate_description_pending_verification,B2TPHZA3,"[2, 3, 4]",assistant_methods_summary_pending_independent_review
+XLQJEM3W-site1,XLQJEM3W,1,"South China University of Technology campus, six points including distributor square, pilotis and lawns",site_or_aggregate_description_pending_verification,X7YNBLXR,"[3, 4]",assistant_methods_summary_pending_independent_review
+K22ZCYRE-site1,K22ZCYRE,1,Stalin Waterfront Park sunshine and tree-shaded strolling pathways,site_or_aggregate_description_pending_verification,XSL38UJV,"[4, 6, 7]",assistant_methods_summary_pending_independent_review
+2FYB6QCC-site1,2FYB6QCC,1,Stalin Park sunny pathway,site_or_aggregate_description_pending_verification,25M5IWMZ,"[4, 6, 7]",assistant_methods_summary_pending_independent_review
+2FYB6QCC-site2,2FYB6QCC,2,Stalin Park tree-shaded pathway,site_or_aggregate_description_pending_verification,25M5IWMZ,"[4, 6, 7]",assistant_methods_summary_pending_independent_review
+R25P482S-site1,R25P482S,1,Four Hangzhou Canal waterfront green spaces; Sanbao Waterfront Green Space used for validation,site_or_aggregate_description_pending_verification,8RHMZXDY,"[1, 4, 6]",assistant_methods_summary_pending_independent_review
+5U2TNVMD-site1,5U2TNVMD,1,Tsinghua University campus walking route with nine stopping points,site_or_aggregate_description_pending_verification,QQLT2YMG,"[3, 4]",assistant_methods_summary_pending_independent_review
+XAHVYPMQ-site1,XAHVYPMQ,1,Six typical community monitoring points per questionnaire; multiple residential communities,site_or_aggregate_description_pending_verification,C9BIWIVK,"[3, 4, 6]",assistant_methods_summary_pending_independent_review
+X9W76WKA-site1,X9W76WKA,1,Sports field at Nanjing University of Information Science & Technology,site_or_aggregate_description_pending_verification,NV2TUHE3,"[1, 3]",assistant_methods_summary_pending_independent_review
+KGNEW4RS-site1,KGNEW4RS,1,"Hengda residential district: RB, LP, EP and WP",site_or_aggregate_description_pending_verification,MEQKKEEX,"[5, 6]",assistant_methods_summary_pending_independent_review
+KGNEW4RS-site2,KGNEW4RS,2,"Wangshang village: RB, LP, EP and WP",site_or_aggregate_description_pending_verification,MEQKKEEX,"[5, 6]",assistant_methods_summary_pending_independent_review
+GTDJZRWB-site1,GTDJZRWB,1,Yaogeli Village,site_or_aggregate_description_pending_verification,YJ68LGBW,"[1, 3, 12]",assistant_methods_summary_pending_independent_review
+GTDJZRWB-site2,GTDJZRWB,2,Zhu Village,site_or_aggregate_description_pending_verification,YJ68LGBW,"[1, 3, 12]",assistant_methods_summary_pending_independent_review
+GTDJZRWB-site3,GTDJZRWB,3,Huangtutang Ancient Village,site_or_aggregate_description_pending_verification,YJ68LGBW,"[1, 3, 12]",assistant_methods_summary_pending_independent_review
+KCN2BXUJ-site1,KCN2BXUJ,1,"Western-bank green area of Longzi River Park, 19.3 ha",site_or_aggregate_description_pending_verification,WRKC5SP7,"[3, 4]",assistant_methods_summary_pending_independent_review
+L4CRHQIN-site1,L4CRHQIN,1,"14 built-environment study areas, LCZ classifications, 36 measurement points",site_or_aggregate_description_pending_verification,VDVDP9BK,"[1, 4, 7]",assistant_methods_summary_pending_independent_review
+GRYPZX57-site1,GRYPZX57,1,"Fujiang River subsites either side of DFH, groups A and B with eight points each",site_or_aggregate_description_pending_verification,G2LCWNVG,"[3, 4, 5]",assistant_methods_summary_pending_independent_review
+8IIMRKJE-site1,8IIMRKJE,1,People’s Park tree-shaded and open spaces,site_or_aggregate_description_pending_verification,RRWBY92U,"[2, 3, 4]",assistant_methods_summary_pending_independent_review

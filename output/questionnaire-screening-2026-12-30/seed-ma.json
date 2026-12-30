@@ -1,0 +1,105 @@
+{
+  "item": {
+    "key": "XD6VK9K3",
+    "version": 4467,
+    "itemType": "journalArticle",
+    "title": "How to design comfortable open spaces for the elderly? Implications of their thermal perceptions in an urban park",
+    "date": "05/2021",
+    "language": "en",
+    "shortTitle": "How to design comfortable open spaces for the elderly?",
+    "libraryCatalog": "DOI.org (Crossref)",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721000516",
+    "accessDate": "2026-03-04T07:10:24Z",
+    "volume": "768",
+    "pages": "144985",
+    "publicationTitle": "Science of The Total Environment",
+    "DOI": "10.1016/j.scitotenv.2021.144985",
+    "journalAbbreviation": "Science of The Total Environment",
+    "ISSN": "00489697",
+    "creators": [
+      {
+        "firstName": "Xiaoyan",
+        "lastName": "Ma",
+        "creatorType": "author"
+      },
+      {
+        "firstName": "Yu",
+        "lastName": "Tian",
+        "creatorType": "author"
+      },
+      {
+        "firstName": "Meng",
+        "lastName": "Du",
+        "creatorType": "author"
+      },
+      {
+        "firstName": "Bo",
+        "lastName": "Hong",
+        "creatorType": "author"
+      },
+      {
+        "firstName": "Borong",
+        "lastName": "Lin",
+        "creatorType": "author"
+      }
+    ],
+    "tags": [
+      {
+        "tag": "elderly"
+      },
+      {
+        "tag": "microclimate"
+      },
+      {
+        "tag": "outdoor thermal comfort"
+      },
+      {
+        "tag": "thermal perception"
+      },
+      {
+        "tag": "urban parks"
+      }
+    ],
+    "collections": [
+      "X2JYG772",
+      "M8ELP63R",
+      "RLLYAIKE",
+      "FAF4HAXE",
+      "WXVG39JH",
+      "GF32IRNV",
+      "J7UZNMF7",
+      "WDQMA2QE",
+      "CAHSIRNK"
+    ],
+    "relations": {
+      "dc:relation": [
+        "http://zotero.org/users/15895286/items/YGTAJK9Z"
+      ]
+    },
+    "dateAdded": "2026-03-04T07:10:24Z",
+    "dateModified": "2026-04-23T09:09:34Z",
+    "numChildren": 1,
+    "creatorSummary": "Ma et al.",
+    "parsedDate": "2021-05"
+  },
+  "children": [
+    {
+      "key": "SHK4VZQK",
+      "version": 4485,
+      "itemType": "attachment",
+      "title": "PDF",
+      "url": "https://pdf.sciencedirectassets.com/271800/1-s2.0-S0048969721X00034/1-s2.0-S0048969721000516/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOb%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIAErw1QRJcIrYUMlyDHMYI7xubE5g9OEtO8jhKxKOehVAiEA0aaulsog%2BBUwl0aLr7TEgOohD9fcFzCP%2BrInE1VcLAIqvAUIr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDEMt2GjLlEiidkFvdSqQBdgrpQ8K6mgRWUoEteEwgnf%2BnN2oZ06VFDttgfnmqtGf0PaoOjhZ6gfSh5K0xXLJYbl1YSi9plBs5TGZOJuTKOSvSF9tiQbrWZ2dn%2BI%2Fv7cRlkaAsnPzMJEVSmI4bfoyBna0C%2FMoBOzpjn%2B8MdsAOluvYhUzr%2F3fzzJ4lap5VTHQD%2Btmjk8diEdLSukSk7%2BGOQwe%2FT%2BUorD23oFmP5R9JCR%2Bxsb2p8pjmkweJgsU7SXGuYMSQNdiQSaEILWbef1HQXQjBLYY7h7Js%2Fx4NHbtc5VXPWotM0DQC%2FV7Wbkat6nT2jKuYg31juVe1L5svd3AWZdNw2AAsc1daQvA9o4AqKUZ0tN3cE2IN8nBOOzR6yNxIjBPIybcYliu3wWKFsVL5ogs1V8d0cKefz8v3Bh3lFJumqjZPrZLX7pUS4X0XXvsY99OK7CL92Hn30UJiPpuVxZqpsCJHByWip6v3Y6jqIFQGfBli5HVkjSgrztIeTyNkaIdPzVppI71K0OeRFGAXe9f3fdysRlldgekCorkxeibBfxHCreasv%2FEhX8vpmdjtaeT5yC7mdcqEj1dFniGbltOKKnzD8nWho7sVgWJFVe7bzJt10zzjW%2F4pRiXkMDFXCBA48bcNc0Tcl22HfHSClihUJpph6c5Ib1IgwqRbzKsay%2B%2FZjIa06dxU7Ymcn985j72jHrWF0f2RwMph%2FJKsklmThXmQPd9ZjCDE2I%2BVTV0yiDIDZdzFvbtZJOGHzYKOX3IrdpN%2Bvu72AQVGYIWBswyf8x4SVUunpCAE1pvLWu01FWuCW6jRAPFtpFCGDU3DSB5NBlBIoLVgg2O1JU03jepQNPwaSHrxUWWWMeNXhvWwDuD%2BNBvcSZm7sJdctCUMJ2In80GOrEBEirF2ogvjYZozVS47pIM5SoNaBDikLHC18QAPt%2BVQ3bMAv5jhq1i1Y3qskdqISJGX%2BYLPQxEXOdfXzNEID7hO9bKxA4aKyCp1uSUPOlM2lOiZdLCpVhwq2ilEdynRrBhOtwzrwUqaKw2CjMdqTvR600Z30yfCWdo0A8YfJsFHQYGKqz5h0MNCcwdXpt92njyZjDIZa%2BcLAtvAbFTyZQRjdqlwrrsq5LKjMJaX8bZRCBL&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260304T071013Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYQCNXTK3M%2F20260304%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=32316b4e9de9565b36ef3531bca4c3610518ceff2c852952dff6dec2aa06cecf&hash=d15cfade296f5abfabeb1f15318d81d5cdba3747c431f009515c1b90ded9b1f8&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0048969721000516&tid=spdf-eaa3e980-9df6-49d4-bcd4-d0d2262cb874&sid=2182340b604d8749bf0b3d03f4362545d107gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=0e0a5e05590653045456&rr=9d6f0f551b3684f3&cc=hk",
+      "accessDate": "2026-03-04T07:10:23Z",
+      "parentItem": "XD6VK9K3",
+      "linkMode": "imported_url",
+      "contentType": "application/pdf",
+      "charset": "",
+      "filename": "Ma et al. - 2021 - How to design comfortable open spaces for the elderly Implications of their thermal perceptions in.pdf",
+      "lastRead": 1798624441,
+      "dateAdded": "2026-03-04T07:10:23Z",
+      "dateModified": "2026-03-04T07:10:25Z",
+      "mtime": 1772608225030,
+      "md5": "b08831d946f2a2317a4f42b62030ee94"
+    }
+  ]
+}

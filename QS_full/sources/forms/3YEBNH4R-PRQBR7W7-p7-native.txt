@@ -1,0 +1,27 @@
+R. Guo et al.                                                                                                                                    Building and Environment 254 (2024) 111301
+
+                                                                                  (cool). Recognizing that data imbalance could lead to overfitting, we
+                                                                    chose to remove data points corresponding to the ’-3′, ’-2′, and ’-1′ cat­
+                                                                               egories. This conversion reduced the original 7-class  classification
+                                                                problem to a 4-class classification problem, a strategy supported by Yang
+                                                                                 et al. [56,79]. Similarly, in shading spaces, ’-3′ and ’-2′ options are
+                                                                    minimal,  so  the 7  classification problem can be  reduced  to 5
+                                                                                    classification.
+                                                                   Thermal acceptability was graded on a 5-point scale. Although there
+                      Fig. 4. Instruments for measuring.                    were fewer people who chose ‘2’ (very acceptable) in the no-shade
+                                                                  environment and ’-2’ (very unacceptable) in the shade environment,
+2.3.2. Class reduction                                                    the category imbalance was not significant. As a result, no category
+   Thermal feedback information from participants, including thermal     reduction was applied to the thermal acceptability data. In terms of
+sensation votes, thermal acceptability votes, and thermal comfort votes,     thermal comfort, the 7-point data in the shade environment were rela­
+was used as labels for training the models in this study. During the     tively balanced, and category reduction was unnecessary. However, in
+experimental phase, we gathered 7-point thermal sensation votes.     the absence of shade, only a small number of participants chose ‘2’
+Because the no-shade environment is generally hot during the summer,     (comfortable) and ‘3’ (very comfortable). To address the limited data
+there were fewer selections for ’-3’ (very cold), ’-2’ (cold), and ’-1’
+
+
+
+
+
+                                                                  Fig. 5. Simplified questionnaire.
+
+                                                                        7

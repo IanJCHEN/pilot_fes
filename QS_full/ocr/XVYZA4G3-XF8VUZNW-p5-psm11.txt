@@ -1,0 +1,187 @@
+Int J Biometeorol (2019) 63:129-141
+
+133
+
+Tit 18 the most important variable in assessing the thermal
+
+Field surveys
+
+comfort situation and calculating the PET. It sums the human
+
+body exposure to all short- and long-wave radiation fluxes
+
+In order to gain insight into the perception of the thermal envi-
+
+(direct, diffuse, reflected and emitted) in a given environment
+
+ronment of the urban spaces, we conducted interviews and
+
+(Johansson et al. 2014). Since the method used to assess Tinrt 1S
+
+surveyed people in the near environment of the weather sta-
+
+very sensitive to variations in wind speed, we used 10-min
+
+tions, ensuring that the interviewees were in the same thermal
+
+running averages of the meteorological variables as input for
+
+environment as the measurement devices. We questioned peo-
+
+calculating Tint.
+
+ple walking or sitting in this area. A structured interview form
+
+The PET was calculated using Rayman software (Matzarakis
+
+was prepared for the interviews (Table 2). People were asked to
+
+et al. 2007). Air temperature, relative humidity, wind speed and
+
+give some personal information related to the individual factors
+
+Tm Were used as input and the default settings of Rayman were
+
+that determine thermal sensation (part 2 of the form) and their
+
+used: gender—imale, age—35 years of age, weight —75 kg,
+
+opinion on the thermal environment (part 3 of the form). Note
+
+length—1.75 m, standing, moderate clothing (clo=0.9) and
+
+that some slight differences exist between the surveys used in
+
+doing light work (80.0 W).
+
+2015 and 2016. We based the questions of the surveys on
+
+Table 2
+
+Overview of the questions in the survey
+
+1
+
+General information
+
+Time (hh:mm)
+
+Location
+
+In sun or shade
+
+Sun/shade
+
+Personal information
+
+Age
+
+< 10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70, 70+
+
+Gender
+
+M/f
+
+How do you feel today?*
+
+Very bad/bad/fait/good/very good
+
+Clothing
+
+i. Upper body
+
+Sleeveless/short sleeves/long sleeves/shirtless
+
+ii. Lower body
+
+Short trousers or skirt/long trousers or skirt
+
+iii. Vest or jacket
+
+Vest/sweater/jacket/raincoat
+
+lili. Accessories
+
+Sunglasses/cap/hat/umbrella
+
+Activity level for the past 15 min
+
+Lying/sitting/standing/walking/running/biking
+
+Cultural background
+
+i. Do you live in Amsterdam?
+
+Yes/no
+
+ii. What is your home country?
+
+iii. For how long are you in the Netherlands?
+
+hours/
+
+days/
+
+years
+
+Thermal history
+
+i. For how long are you at this specific location?
+
+ii. Where were you before?
+
+iii. Were you outdoors 5 min ago?
+
+Yes/no
+
+iii. Are you on your way to another destination or is this location your (temporary)
+
+On the way/destination
+
+destination?”
+
+Thermal experience
+
+How are you feeling now?
+
+Cold/cool/slightly cool/neutral/slightly warm/warm/hot
+
+Do you find this environment thermally:
+
+Comfortable/slightly uncomfortable/uncomfortable/very
+
+uncomfortable
+
+How would you prefer it to be now:
+
+Cooler/no change/warmer
+
+On thermal level, this environment is for me:
+
+Acceptable/unacceptable
+
+How many degrees do you think it is?*
+
+°C
+
+How do you experience the sun at this moment?”
+
+I prefer more/OK/too much sun
+
+Too little wind/OK/too much wind
+
+g
+
+How do you experience the wind at this moment? °
+
+h
+
+How do you experience the humidity at this moment? °
+
+Too damp/OK/too dry
+
+* Questions included in the surveys of 2016 only
+
+> Questions included in the surveys of 2015 only
+
+Q Springer

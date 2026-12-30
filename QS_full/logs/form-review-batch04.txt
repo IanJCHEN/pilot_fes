@@ -1,0 +1,961 @@
+
+### X2HIMTTW Assessing thermal comfort for the elderly in historical districts and proposing adaptive urban design strategies: A case study in Zhenjiang, China
+EVIDENCE X2HIMTTW-2I594K97-p15
+Landscape and Ecological Engineering (2025) 21:29-46 43
+Table 10 Hourly input meteorological data for ENVI-met
+7:00 8:00 9:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00
+Summer — Ta(‘C) 28.48 29.21 31.69 34.23 36.53 37.55 38.29 38.28 38.31 36.93 35.72 34.65
+RH(%) 62.26 68.05 63.04 58.24 53.99 50.16 46.67 45.21 47.30 48.53 50.68 53.30
+Winter Ta(‘C) -4.07 -2.33 -1.07 0.19 1.31 2.35 3.46 4.40 4.58 3.57 2.14 0.96
+RH(%) 48.64 43.29 37.29 35.77 32.38 27.23 25.31 24.28 24.98 28.02 31.78 35.95
+Table 11 Questionnaire form
+Questionnaires of thermal perceptions
+Excuse me. To better understand your comfort level in the thermal environment of outdoor spaces and thus improve these areas to provide you
+with a better living environment, we are conducting this questionnaire survey. The questionnaire is anonymous and does not involve personal
+information. We hope you will take the time to fill it out carefully. Thank you!
+1. Date: _/_/_ 2. Time: _:_
+3. Tg: _°C 4. Survey location:
+5. The survey was completed under which of the following conditions:
+O Under the sun O Part of the body in the sun 0 Under the tree ) Under the shade of the building 0 Cloudy DO At night
+6. Gender: 0) male O female
+7. Height: _m
+8. Weight: __kg
+9. What is your age?
+O1<50 years old O51 ~60 years old 061 ~70 years old O71 ~ 80 years old O>81 years old
+10. Do you live nearby:
+OYes ONo OOther
+11. Which of the following common chronic diseases do you have:
+O Respiratory disease 0 Cardiovascular disease 0 Allergic disease O None
+12. Your place of residence
+13. Your Recent ClothesSituation (multiple choices, check the clothes closest to what you’re wearing):
+Tops OShort-sleeved OLong-sleeved OThin coat OThick coat NAutumn coat OSweater OVest Top color ODark OLight
+Bottoms Oshorts/skirts long trousers/long skirts Ojohns Ocotton pants
+Bottom Color ODark OLight
+Whether to wear socks DYes INo
+Shoe OSandals/shoes OSingle shoes OCotton shoes
+Accessories: OSunglasses OSun hat Warm hat OScarf OGloves OSunscreen clothing HOther.
+14. What activities are you doing?
+OSit OStand OWalk OExercise/Exercise Other.
+15. How long have you been here?
+O>5 min O5-15 min 015-30 min 030 min-1 hO>1h
+16. What activity did you do half an hour ago?
+OSit OStand OWalk OExercise/Exercise Other.
+17. Where were you half an hour ago?
+On the car OIndoor (with air conditioner) OIndoor (without air conditioner) DOther.
+18. How is your heat feeling right now? (TSV)
+OWVery hot3 OHot 2 OSlightly hot! ONeutral (lukewarm 0) OSlightly cold-1 O1Cold-2 OVery cold-3
+19. How would you rate the comfort of the thermal environment at the moment? (TCV)
+Overy comfortable2 Ocomfortable1 Ojust comfortableO Onot very comfortablel Overy uncomfortable2
+20. Is the thermal environment acceptable to you at the moment?
+OiCompletely accepted DJust accepted DJust not accepted DINot accepted at all
+21. How would you like the thermal environment to change at the moment?
+O Cooler 0 No change required O Warmer
+22. What aspects of the current thermal environment do you think need to be improved?
+Air temperature O increased O unchanged O decreased
+Relative humidity DIncrease ONo change DDecrease
+Wind speed DIncreased OINo change ODropped and decreased
+Solar radiation Dincrease Dinvariant decreased
+23. Which of the following was the most important factor in your choice here? (Multiple choice)
+OWVentilated OShady OQuiet ODry OOthers (such as watching fish, close to the residence, etc.)
+24. Your mental health status today:
+O normal O better than usual 0 worse than usual
+Q Springer
+
+
+### PDXNPVZY Landscape pattern optimization strategy of coastal mountainside greenway from a microclimatic comfort view in hot and humid areas
+EVIDENCE PDXNPVZY-3XIX5M3T-p17
+L. Liu et al. Urban Climate 46 (2022) 101297
+of wind speed of coastal mountainside greenway in affecting the pedestrian thermal comfort. The tree planting of coastal mountainside
+greenway should be properly arranged by balancing the comprehensive effects of direct sunshade and cross-section sea breeze blowing
+for either slope or flat greenway terrain. Therefore, planting one-side trees with broader greenway size is suggested for slope greenway
+while sparse double-side trees with broader greenway size suits well for flat greenway. During actual coastal mountainside greenway
+design, making reasonable landscape pattern optimization strategy should integrate multiple influences of greenway terrain feature,
+solar radiation shading, cross-section sea breeze blowing, pathway ventilation corridor and also the pedestrian exercise condition.
+5. Conclusion
+
+As a newly emerging greenway form attracting lots of public attention, the coastal mountainside greenway, facing the sea and
+backing to the mountain, has diverse unique landscape patterns. This study aims at discussing the climate-conscious landscape pattern
+optimization strategy of coastal mountainside greenway by quantifying the pedestrian thermal comfort. Field survey on two test sites
+with typical landscape patterns of coastal mountainside greenway is conducted. And a combined ENVI-met simulation method is used
+to discuss the influences of varied tree planting density and greenway size on the pedestrian thermal comfort. Several main conclusions
+of this study are summarized as below.
+
+After comparison analysis of the on-site microclimatic monitoring for two test sites, solid evidence is confirmed that different
+landscape patterns greatly influenced the local microclimate of coastal mountainside greenway. The test site No. 1 locating at slope
+greenway with semi-open trees on single side has stronger solar radiation and more sea breeze. Then the test site No.2 locating at flat
+greenway with densely enclosed tree planting on both sides provide more sun shading but has blocked the cross-section sea breeze.
+According to the pedestrian subjective responses, the wind speed can accelerate the sweat evaporation of pedestrians in exercise on
+costal mountainside greenway, and plays the most important role in affecting the OTC evaluation. Therefore, the large amount of cross-
+section sea breeze at test site No. 1 contributes to the lower PET values with an mean value of 30.44 °C, which is about 0.54 °C lower
+than that at test site No.2. And the PET frequency ratio lying in “appropriate” interval of 28.5 °C to 30.8 °C at test site No. 1 has reached
+up to 45.3% during the test, far higher than that in test site No.2 of 37.7%.
+
+ENVI-met based simulation results under three groups of landscape pattern cases are conducted by considering two optimization
+aspects of tree planting density and greenway size. Results show that compared with the original Case 0-1, planting more trees on both
+sides of slope greenway like Case 1-1 has decreased the average T, by more than 1 °C but accompanied by an obvious reduction of WS
+from 1.52 m/s to 1.18 m/s. And widening the greenway size like Case 2-1 has resulted in higher average T, but also improved the WS
+accompanies by a reduction of RH. Then the overall average PET generally increased by 2 °C in Case 1-1 and fell by about 0.8 °C in
+Case 1-2. Therefore, planting one-side trees with broader greenway size is suggested for slope greenway. On the contrary, decreasing
+the tree density and also increasing the greenway size of the original Case 0-2 on flat greenway both made the average T, higher but
+considerably enhanced the WS. And the final average PET values both declined to respective amplitudes of 1.5 °C ~ 2 °C. Therefore,
+sparse double-side trees with broader greenway size suits well for flat greenway.
+
+Different from the common greenways, the microclimatic comfort on coastal mountainside greenway is characterized by its
+greenway terrain feature, solar radiation shading, cross-section sea breeze blowing, pathway ventilation corridor and also the
+pedestrian exercise condition. Properly balancing these factors deserve deep inspections for either slope or flat coastal mountainside
+greenway.
+
+This study provides solid evidence in highlighting the effects of landscape patterns on microclimate and pedestrian thermal comfort
+of coastal mountainside greenway. Suitable optimization strategies are suggested to guide environmental-friendly coastal moun-
+tainside greenway design. In the near future, more kinds of greenway terrains would be focused on and further field surveys covering
+more time in different seasons would be conducted.
+
+Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to
+
+influence the work reported in this paper.
+Data availability
+
+No data was used for the research described in the article.
+Acknowledgment
+
+This work was kindly supported by National Natural Science Foundation of China (Grant No. 52208099), Guangzhou Municipal
+Science and Technology Project (No.202201010274) and Natural Science Foundation of Guangdong Province, China (Grant No.
+2020A1515011092).
+
+Appendix A Questionnaire contents of the filed survey
+17
+
+EVIDENCE PDXNPVZY-3XIX5M3T-p18
+L. Liu et al. Urban Climate 46 (2022) 101297
+Interviewer: Test site No: Questionnaire No.: Recorded Time:
+Outdoor thermal comfort Questionnaire Survey
+Hello, sir/miss/madam, we are conducting a field questionnaire survey about thermal comfort, which would help
+
+improve the outdoor thermal environments. Thanks for your cooperation.
+
+Options of 1~5: physiological property and background
+LESzSrlSSr SSS PSS RSS RS SLSATS SHR SARA PS LEA SS ll SSTAS SALSA SPSS AFT 2 TSR S ASS SASSASSTSS a SSS
+1 1, Gender:_F /M Height: cm. Weight: kg.
+| Age: Under20L] 20-300 30-400] 40-so0) sooo  overoo U
+' 2, Clothing
+Tops i Bottoms i
+Long sleeves Short sleeves Waistcoat i Others i Pants i Shorts Leggings : Others i
+Shoes i Additional information for clothing i H
+Slippers i Sneakers Sandals : Others i :
+| 3, Exercise types
+Standing leisurely [_] Running O Cycling] walking [] — OthersL] H
+| 4, How long have you been here in Shenzhen:
+5. How long have you stayed here in the coastal mountainside greenway: H
+
+OPTIONS OFA Te32r SHDN OCT OVATION aa carr ygosunntend cron vnuuareeNnUNeUENNMOUEEREENHNNELNNEE
+rAl - How do you describe your current thermal sensation? H
+-3 -2 -1 0 +1 +2 +3 '
+H cold cool slightly cool neutral slightly warm = warm hot
+A2. How do you feel about your current humidity sensation? H
+2 -1 0 +1 +2
+_—_F FFF FRERECREETEECCFCFrCCCFNFpmFEEHECNW”™”’"—“@*——>»
+very dry dry neutral moist very moist H
+A3. How do you feel about the current wind speed?
+-2 1 0 +1 +2
+— \
+very weak weak neutral strong very strong
+A4. How do you feel about the global solar radiation?
+2 -1 0 +1 +2 !
+cecFpperMHe_H35l ci _ zc ---e_,
+very weak weak neutral strong very strong
+A5. How do you feel about your current overall thermal comfort?
+4 0 +1
+uncomfortable acceptable comfortable
+: B1. Which factor do you think affect your thermal comfort most?
+Solar radiation ia Wind speed ia Air temperature O Relative humidity ia
+
+18
+
+
+### NE3BD523 From physiological stress to sustainable design: Defining solar radiation tolerance thresholds for outdoor thermal comfort
+EVIDENCE NE3BD523-DH8VTA8F-p5
+S. Liu et al. Energy & Buildings 367 (2026) 117722
+Table 2
+Questions in indoor and outdoor subjective questionnaires.
+1. Thermal Sensation Votes
+(—3) cold, (—2) cool, (—1) slightly cool, (0) neutral, (1) slightly warm, (2) warm, (3) hot
+2. Thermal Comfort Votes
+(—3) very uncomfortable, (—2) uncomfortable, (—1) slightly uncomfortable, (0) neutral, (1) comfortable, (2) very comfortable
+3. Thermal Acceptance
+(0) no, (1) yes
+4. Local Thermal Sensation Votes
+For head, face, neck, chest, back, waist, belly, arm, hand, buttock, thigh, leg and foot, separately vote for the thermal sensation in 3-point scale
+(—1) cold, (0) neutral, (1) hot
+5. Comments on parameters (only in outdoor questionnaire)
+Wind: (—1) too weak, (0) proper, (1) too strong
+Sunlight: (—1) too weak, (0) proper, (1) too strong
+Temperature: (—1) too low, (0) proper, (1) too high
+Humidity: (—1) too low, (0) proper, (1) too high
+6. Preference (only in outdoor questionnaire)
+(1) Unbearable to stay outside.
+(2) Prefer to stay indoors.
+(3) No preference.
+(4) Prefer to stay outside.
+derived through Equation (5). The projected area factor of each body ultrasonic anemometer, and Ty; calculated at 1-minute intervals.
+part for diffuse solar radiation Fy; is determined by the ground albedo p. Throughout the experiment, the metabolic rate (MET) was maintained
+In this experiment, the ground albedo was 0.2, which is the typical value at a constant 1 MET. The clothing insulation values were determined
+of cement flooring. based on the attire worn by the participants. Prior to commencing the
+. outdoor thermal experience, participants had the option to adjust their
+Tq = In — Insing (4) clothing to suit the conditions by switching to short-sleeve shirts (if they
+. found the environment too warm) or by adding a jacket (if they felt it
+Qsa = > asFaiAvila. i=1,2,...22 (5) was too cold). The corresponding clothing values for these three dressing
+‘ options were set at 0.61clo for long-sleeve shirts, 0.57clo for short-sleeve
+For long-wave radiation, the heat exchange is quantified by Equation shirts, and 0.96clo for long-sleeve shirts with a jacket. External work was
+(6). Long wave radiation is the heat exchange of radiation that occurs set to zero, and the atmospheric pressure was fixed at 101.35 kPa for the
+between the human body surface and the outer surfaces such as building calculation. With all parameters in place, SET* was calculated using the
+walls and other objects in the infrared wavelength range. It can be provided code, and the resulting SET* values served as a comprehensive
+calculated using the measured parameter L. thermal comfort index for the subjects within the complex thermal
+environment.
+Q1 = 0.501 (Lip + Lawn) (6) To compute the SET* index, the convective heat transfer coefficient
+Once the heat gains from both shortwave and longwave radiation have h, is established using Equation (8), as follows:
+been computed, Tin-; can be derived using the formula provided in h 8.3Va°°0.2 < Va < 4.0
+Equation (7). a {310 < Va < 0.2 (8)
+s1Q,+Q which is derived from the ASHRAE Handbook 2017 [45] and is
+Tre = ao! 273.15 (7) applicable for individuals in a seated position exposed to moving air.
+in which o refers to the Stefan-Boltzmann constant (5.67 x 10~-8W/ 2.2.3. Calculation of sensible heat transfer rate
+m7K%), In this calculation process, only intensity of direct solar radiation Utilizing recorded local skin temperature T,,;, the sensible heat
+and intensity of solar radiation on the top half horizontal plane were transfer rate for each body segment can be determined. For those body
+used. During the calculation process, we utilized the intensity of direct sections covered with clothing, the clothing surface temperature T,,; can
+solar radiation as well as the intensity of solar radiation on the upper be calculated considering the overall clothing insulation value, the local
+half of the horizontal plane. By carefully controlling the subjects' posture heat gain from shortwave radiation and the ambient air temperature. In
+and their orientation relative to the sun, we were able to accurately this study, the sensible heat transfer rates were computed for 11 indi-
+compute Tir using this method. The heat gain from shortwave radiation vidual body parts, as well as for the entire body. These body parts
+can be determined individually for each body part, while the prevalent include the head, neck, chest, back, abdomen, upper arm, lower arm,
+methods evaluate the total heat exchange between human body and hands, thigh, leg, and foot. The shortwave radiation (SWR) heat gain
+environment through radiation by converting solar radiation intensity was calculated using the methodology described in section 2.2.1, while
+into a mean radiant temperature index [35]. Consequently, this the long-wave radiation (LWR) heat loss was computed using Equation
+approach enables a more detailed analysis of the impact of solar radia- (9):
+tion on human thermal comfort. Qu =A (Ta — Tas) fr (9)
+2.2.2. Calculation of comprehensive thermal index and heat transf or where Q); refers to the local LWR heat loss (W/m2), h, is the radiative
+In the data analysis, the SET*(Standard Effective Temperature) index h . a: 2 - .
+: : : _. eat transfer coefficient which is set at 4.7 W/m°K. f.; is the clothing
+was computed at 1-minute intervals using the specified parameters. The : . een .
+
+. . . . . . area factor and is determined by the overall clothing insulation value.
+calculation of SET* adheres to the algorithm provided in Appendix D of For bod ts naked and directly to ai - Ito land th
+ASHRAE-55 2020 version. For the computation of SET*, the following ; Y Paris naked anc exposed arecny fo air, f ali IS equa onan e
+meteorological parameters were utilized as inputs: air temperature, clothing surface temperature Tai can be substituted with the local skin
+
+: - er : . temperature T,, ;. The convective heat loss is calculated using Equation
+relative humidity as measured by the mini-climate station, 1-minute
+average wind speed derived from 10 Hz raw data collected by an (10):
+5
+
+
+### IKB6U5XZ Investigating the impact of a large river and its surrounding contextual conditions on pedestrians’ summer thermal perceptions in a Cfa-climate city
+EVIDENCE IKB6U5XZ-NT7SNTR6-p6
+www.nature.com/scientificreports/
+
+What is your current thermal perception (TSV)?
+
+-3Very Cold; -2 Cool; -1 Slightly cool; 0 Neutral; 1 Slightly warm; 2 Warm; 3 Hot; 4 Vary hot
+
+3 - 2 1 0) 1 2 3
+
+1. How is your current humidity perception (HSV)?
+
+-3 Very dry; -2 dry; -1 Slightly dry; 0 Not Dry or wet;1 Slightly wet; 2 wet; 3 Very wet
+-3 -2 -1 0 1 2 3
+
+2. What is your current wind perception (WSV)?
+
+(e) 1 2 3
+
+0 No wind; | The Breeze; 2 The wind; 3 Strong wind
+
+3. What is your current overall comfort perception (OCV)?
+
+-3 Very Uncomfortable; -2 Uncomfortable; -1 Slightly Uncomfortable; 0 Neutral
+
+1 Slightly Comfortable; 2 Comfortable; 3 Very Comfortable
+
+4. What are you wearing currently?
+
+0.3 clo, Short trousers and short (T-)shirt/skirt; 0.5 clo, Long trousers and short (T-)shirt;
+
+0.8 clo, Long trousers and thin coat; 1.0 clo, Long trousers and thick coat;
+
+5. Please tell your gender.
+
+M/F
+
+6. Please tell your body conditions and age
+
+Weight : Height: age:
+
+7. What was your activity condition 10 minutes ago?
+
+1.0 Steady sitting; 1.4 Steady standing; 2.2 Slightly walking;
+
+3.0 Fast walking; 8.0 Running / Strong sports
+
+8. | What is your current location?
+
+Al A2 A3 A4 AS A6 A7 A8 ; B1 B2 B3 B4 BS B6 B7 B8
+
+9. What is the current time?
+
+dd mm vy
+Table 4. Questionnaire survey.
+1669 questionnaire sheets were obtained from the 16 points, and 1617 of them were valid supporting the analyses,
+with a validation rate of 96.9% (a few incomplete sheets were excluded, Table 5). All participants completed the
+questionnaire voluntarily and anonymously. There was no illegal harm to the participating subjects. It was also
+confirmed that informed consent has been obtained from all subjects and/or their legal guardians. The whole
+questionnaire was ethically approved by Southwest University of Science and Technology. Meanwhile, all meth-
+ods via in this study were performed in accordance with relevant guidelines and regulations of this journal. The
+
+
+### LVTFCN9Z A socio-cultural perspective to semi-outdoor thermal experience and restorative benefits – Comparison between Chinese and Australian cultural groups
+EVIDENCE LVTFCN9Z-UPBV6JAX-p6
+K. Lyu et al. Building and Environment 243 (2023) 110622
+Sensory Pleasantness Short Version Perceived Restorativeness Scale
+Recalling when you were in the virtual environment, for the entire duration of your visit to the virtual Please recall the virtual environment you just experienced. Try to imagine the following scenario. You
+environment, please rate how you felt on the following scates. have been working reatly hard for a project. After a prolonged working time, you feel exhausted and need
+Q 1. How pleasant did you feel about the overall environment? to have a break. Now try to imagine If you are experiencing the place with the same weather and sound
+. “ condition in the real world. Now please rate the following statements on how good the place is for having
+Very unpleasant Very pleasant a rest and recover.
+3 2 A 9 1 2 3 Q7. Please rate how much does this statement apply to how you would feel about this place.
+Q 2. How pleasant did you feel about the thermal environment (temperature, sunshine, wind, humidity)? Not at all Completely
+Resioraiwoness: 1 2 3 4 5 6 7
+Very unpleasant Very pleasant Component
+3 -2 -1 0 1 2 3 Fascination This place is fascinating; it is large
+af ———— enough for me to discover and be ——
+curious about things.
+Q3. How pleasant did you feel about the visual environment? Being-away ty a ane ee aAAY Fa be
+Very unpleasant =) Very pleasant ble torrofax ane ink aboutiwhst f
+Coherence This is a place where the activities and ~~, zm.
+_—— the items are ordered and organised.
+" 1 " Scope This is a place which is very large, with
+Q 4. How pleasant did you feel about the acoustic (sound) environment? no restrictions to movements: it is a ee eel
+world of its own.
+Very unpleasant Very pleasant SSSI nla arua oe be i
+B 2 4 ay 1 2 3 Compatibility In this place, it is easy to orient and
+move around so that | could do what I —_——_—f
+Pe ee like.
+Environmental Preference Perceived Environmental Influence on Mood
+Q5. How much do you like the environment you just experienced? Q 8. How would you describe the effect the environment has on you in terms of the following emotions?
+Not at all ‘Completely 1 2 3 4 5 6 7 8 9
+1 2 3 4 5 6 7 TT
+——_—|————— Depressed Elated
+Presence Unsure Confident
+Q6. To which extend do you feel present in the virtual environment, as if you were really there? 00d
+Not at all Completely Grouchy naires
+1 2 3 4 5 6 7 Fe
+Ef ——— Anxious Relaxed
+Fatigued Energetic
+Fig. 5. Subjective experience of the semi-outdoor environment questionnaire [3].
+behavioural perspective. multiple regression analyses were conducted between the behavioural
+parameters and thermal pleasure response to examine potential their
+iysi potential relationships. Wilcoxon signed-rank tests were performed to
+2.6. Data analysis compare the perceived restorative potential and perceived environ-
+h . th lol b h mental influence on mood between two culturally distinctive groups and
+hae ' € cone Wiles of thermal p wh Tesponse votown the the between each environmental scenario. Independent t-tests were per-
+cultura oe tine ah coxon signed-rank had a dir ormed. The formed to compare the restorative effect of cognitive performance be-
+amounts ° hicht eac elected ae he * y € an : ata ih “vital tween the two groups. The statistical analysis was performed with R
+tons to sung t were calcu ated from the behavioural data in Virtua studio. The significance level was set to 0.05 (p < 0.05) for all statistical
+Reality. Wilcoxon signed-rank tests were performed to compare the tests
+difference in thermal pleasure between the two groups. Moreover,
+RK
+a a |
+ns
+Sr
+e KK ns
+> g o eo e e
+> ® °
+a
+e
+oO N
+o
+B
+© ° - Country of Origin
+® -
+a = 8 = Australia
+eo ¢
+E So ES China
+© (3)
+2 Zz
+-
+=
+1
+°
+N
+,
+e
+>B
+69° °
+ra
+Se . .
+S Sunlight Only Sunlight + Shade
+Country of Origin
+Fig. 6. Comparison of Thermal Pleasure between Two Cultural Groups (Australian and Chinese) and between Scenarios (Sunlight Only and Sunlight + shade).
+***p < 0.001 ****p < 0.0001 ns non-significant
+6
+
+
+### UK8GPTH2 A Field Investigation on Adaptive Thermal Comfort in an Urban Environment Considering Individuals’ Psychological and Physiological Behaviors in a Cold-Winter of Wuhan
+EVIDENCE UK8GPTH2-RL5G9EPA-p9
+Sustainability 2021, 13, 678 9 of 29
+Table 3. The questionnaire used in this study.
+Biological Gender LI Male LJ Female
+Age C1 <18 LJ 18-24 L] 25-30 C1 31-40 L] 41-50 L1 51-60 LI >60
+Section 1 Basic Info. I
+Weight (kg) C1 <50 C1 50-60 C1 60-70 C1 70-80 C1 80-90 L] 90-99 L] 599
+Height (cm) LJ <155 Lliss-160 [LJ160-170 (J 170-180 LJ 180-190 LJ 190
+ee eee CI ag CJ Am CI aw C1 BWh C1 BWk C1 Bsh
+‘ | > C1 Bsk LI csa LI csb C1 Cse C1 cwa C1 cwb
+. Climate regions where rere 7
+Section 2 participants lived before mei P RP EREESE C1 cwe CI cfa LC cfb CI Ce C1 Dsa C1 Dsb
+Koppen Climate Classification (KCC) = Dsc = Dsd LI Dwa LI Dw UO Dwe UO pwd
+C1 Dfa C1 péb LI Dfe C1 Dea Cl er CL] EF
+Adaptation LI Yes LINo
+How Long/ Year lea C1-2 C}2-3 LIs3
+. es Dissimilarities | Very Similar C1 similar C] Neutral C1 Different LC] Very Different
+. New Climate Conditions —
+Section 3 ;
+for non-Chinese 1 Yes LINo
+Physical and Psychological Changes If “Yes” what is the effect. C] Behavior problem
+LJ Health problems LJ Health and behavior problem
+L] Seated relaxed (58) CO Standing, light activity (93)
+| i LC] i | i
+Section 4 Individual Activity and Recent Activity and Metabolic Rate Walking (110) Exercise (360) Running (500)
+Clothing (W/m2) Upper Part: (1) T-shirt (0.15) LC) Long-sleeved Shirt (0.19)
+C1 Short-sleeved Shirt (0.25) C1 Thermal Underwear (0.1)
+
+EVIDENCE UK8GPTH2-RL5G9EPA-p10
+Sustainability 2021, 13, 678 10 of 29
+Table 3. Cont.
+LJ] Knitwear (0.28) L] Hoodie (0.3) LJ Jacket (0.35)
+L] Woolen Jacket (0.45) C1] Wadded Jacket (0.5) CL] Down Jacket (0.55)
+O
+Lower Part: C1 shorts (0.08) 6 )— Underwear
+Section 4 Individual Activity Clothing Insulation Level (Clo) om © $$
+and Clothing Human Body LJ Thin Skirt (0.15) LI Dress (0.2) LJ Thick Skirt (0.25)
+LJ Thin Trouser (0.24) L] Thick Trouser (0.28)
+LJ Thick
+Feet: CJ Thi LJ
+ee Thin Socks (0.02) Socks (0.05) Boots (0.08)
+L] Leather Shoes (0.06) LI Slippers (0.02) 1 Sandal (0.02)
+LJ —3 (Very Cold) L] —2 ( Cold) L] —1(Cool)
+Thermal Sensations Vote (TSV) LJ —0.5( Slightly Cool) C1 0 (Neutral) LJ 0.5 (Slightly Warm)
+CI1 (Warm) L}2 (Hot) C13 (Very Hot)
+Section 5 Thermal Analysis g C1-1
+—2 (Very . C10 (Com- .
+Thermal fort Vote (TCV - CO) CO
+ermal Comfort Vote (TCV) Uncomfortable) (Slightly Un fortable) 1 (Slightly Comfortable) 2 (Very Comfortable)
+comfortable)
+Thermal Acceptability Vote (TAV) LJ] Quite Unacceptable (1) C1 Just Unacceptable (2)
+CI Quite Acceptable (3) CI Just Acceptable (4)
+LJ Wearing Gloves CL) Utilizing Umbrella LC] Wearing a Hat
+Section 6 Alterations Adaptive Behaviors (AB) LJ Staying Under the Sun LJ Going to the shaded place
+CL) Taking off clothes C) Putting on Extra Clothes LJ No Changes
+
+
+### XAFTYKTR Semantics of outdoor thermal comfort in religious squares of composite climate: New Delhi, India
+EVIDENCE XAFTYKTR-MWJ2GADP-p1
+Thermal Comfort Survey Ta= Tg= Rh = V=
+Date Time Sun Exposure []Sun  [_] Shade (Tree) [_] Shade (Structure)
+Gender: M/F Position of interviewee L] Sitting L] Standing
+Age Group [_]<21lyrs [_] 21-30 yrs [_]31-40 yrs[]41-50 yrs [_]51-60 yrs [_]> 60 yrs
+Weight............sccsssescseseeseeceeces Height..........sccscsssssssssseseecescsenees
+Q1) At this moment you feel
+Very Cold Cold Cool Neutral Warm Hot Very Hot
+1 a
+-3.0 -2.0 -1.0 0 +1.0 +2_0 +3_0
+Q2) What do you think of the following at the moment..................?
+Wind Speed [] Stale [_]Little Wind [_] Ok L] Windy [_]Too much wind
+Humidity [] Toodry []_ Dry [_] Ok [] Sultry L] Too sultry
+Sun []Tooweak [] Weak [_] Ok [] Strong [| Too strong
+Q3) Do you think the thermal environment is
+L] Acceptable [_] Unacceptable
+Q4) Would you like the current environment to be...?
+Q5) You would like the
+Wind Speedtobe [| Lesser [-] No change [-] Higher
+Humidity to be L] Lesser [-] No change [_] Higher
+Sun to be [_] Weaker [-] No change [_] Stronger
+Q6) How long have you been staying in Delhi?
+[] 1-3years
+Q7) Purpose of your visit today is..............:0000
+Cc Passage to Ol Social or cultural activity [Sightseeing Ol Rest O Work cyvisit shrine
+another place (Meeting Friends, Shopping,
+cultural event etc.)
+Q8) How much time have you already spent in this space today.................006
+Q9) How often you visit this place
+[] Daily [_]Few days / week [_] Few days / month []Rarely | [] First Visit
+
+EVIDENCE XAFTYKTR-MWJ2GADP-p2
+Q10) Where were you in the last 15 mins prior to the survey?
+[_] Outdoor in Sun [_] Outdoor in shade [] Indoors in A/C __|[_]Indoors without A/C
+Q11) How did you arrive here?
+Cid ® @
+oM@+hoh o Oh
+v4 yA vr oO
+4 {a} 4 ° ° un a
+Q12) How did you spend the last 15 mins prior to the survey?
+[Cisitting | CL) standing [[1 walking = |[1 Running | T)  Mixed
+Q14) What are your preferred visiting hours to this space.......?
+Q15) What dictates your choice of visiting this space.......?
+[_] Presence of Green [_]Easy Access [_] Associated activity
+Q16) Luminous environment of this Space iS............scsscsscsscesceesescesceesseseesesarse?
+[_] Very Bright [_] Bright [_] Neither bright [_]Very dull
+nor dull
+Q17) Do any of the surfaces appear particularly glaring to you
+L_]None L] Ground /paving L] Surrounding [_]Water Surface _] Site Furniture
+Buildings
+Q18) Color of materials used in the space appear
+a
+Q19) How would you rate the visual appeal of the space
+Very Unpleasant Very Pleasant
+#4 st
+-2.0 -1.0 0 +1_0 +2_0
+
+EVIDENCE XAFTYKTR-MWJ2GADP-p3
+Q20) How would you rate the maintenance of the space
+Too Untidy Very clean
+-2.0 -1.0 0 +1.0 +2.0
+Are you satisfied with the amount of green provided inthe space [_] Yes [|] No
+Q21) What do you think of the proportions of the space
+Too Narrow Too Wide
+-2.0 -1.0 0 +1.0 +2.0
+Q22) Rank in order of preference which the following factors influence your thermal perception ............ (Top
+five)
+[| Presence of shade [| Presence of green [| Presence of water [| Presence of seats [| Good View
+[| Presence of beverage, snacks [| Presence of pleasant sounds
+Q23) Rank in order how the following might improve the thermal environment of this space............... (Top
+five)
+Addition of Addition of Addition of Addition of
+Water body lawns Flowering Shrubs
+/fountains plants
+Shading by Shading by Color of Surface
+trees canopy surface finish
+Addition of Reduction Seating Drinking
+hard of hard water
+surfaces surfaces
+Q24) If you feel it is too hot in this place, what measures would you prefer to take in response?
+[_] Open [_]Move to airy [_] Move to [.] Reduce []Drink  [_] Change [_] Nothing/Go
+Umbrella/ places. shaded area( clothing hot/cold timeof visiting away.
+wear hat, Tree/Canopy) beverage Space
+dupatta.
+Q25)What among the following indicates your current emotional state?
+se ee ee ee *
+Happy || nha
+fstimulated | | Relaxed
+pexcited ff cat
+pRelaxed ff ix
+[Pleased | | | Annoyed
+
+EVIDENCE XAFTYKTR-MWJ2GADP-p4
+Observations
+(Put “v” in box based on observation of the subject)
+Clothing
+Upper Sleeveless Shirt/ Short sleeves Shirt/ Long sleeves Shirt/ Blouse
+body Kurta Kurta/T-shirt Kurta/T-shirt
+Lower Shorts Trousers/Jeans Skirt Saree
+body /Churidar/Salwar
+Fothers | Cardigan | _Jacket_—«(|~—~—=Overcoat—=—S| SSS
+Accessories
+Sunglasses Hat/Turban Dupatta/ Stole/Scarf Umbrella None
+
+
+### T9W5V9HG Mask wearing behavior in hot urban spaces of Novi Sad during the COVID-19 pandemic
+WORD B1 Mask wearing behavior in hot urban spaces of Novi Sad during the COVID-19 pandemic
+B2 Dragan Milošević1*, Ariane Middel2, Stevan Savić1, Jelena Dunjić1, Kevin Lau3, Rastislav Stojsavljević1
+B3 (1) Climatology and Hydrology Research Centre, Faculty of Sciences, University of Novi Sad, Trg  Dositeja Obradovića 3, 21000 Novi Sad, Serbia (*dragan.milosevic@dgt.uns.ac.rs, stevan.savic@dgt.uns.ac.rs)
+B4 (2) School of Arts, Media and Engineering, School of Computing, Informatics, and Decision Systems Engineering, Arizona State University, 950 S. Forest Mall, Stauffer B258, Tempe, AZ 85281, USA (ariane.middel@asu.edu)
+B5 (3) Department of Geography, Tourism and Hotel Management, Faculty of Sciences, University of Novi Sad, Trg  Dositeja Obradovića 3, 21000 Novi Sad, Serbia (jelenad@dgt.uns.ac.rs, rastislav.stojsavljevic@dgt.uns.ac.rs)
+B6 (4) Institute of Future Cities, The Chinese University of Hong Kong, Hong Kong (kevinlau@cuhk.edu.hk)
+B19 Supplementary material
+B20 Appendix 1. Product specifications for Kestrel 5400 Heat Stress Tracker used for human-biometeorological measurements.
+B21 Sensor
+Accuracy (+/-)
+Resolution
+Range
+Air temperature
+0.5 °C
+0.1 °C
+-29.0 to 70.0 °C
+Relative humidity
+±2%RH
+0.1 %RH
+10 to 90% 25 °C non-condensing
+Wind speed
+Larger of 3% of reading, least significant digit or 20 ft/min
+0.1 m/s
+0.6 to 40.0 m/s
+Globe temperature
+1.4 °C
+0.1 °C
+-29.0 to 60.0 °C
+B22  
+B31 Appendix 2. PET index threshold values for thermal sensation and the physiological stress level of humans (after Matzarakis and Mayer, 1996).
+B32 PET (°C)
+Thermal sensation
+Physiological stress level
+<4.1
+Very cold
+Extreme cold stress
+4.1 – 8.0
+Cold
+Strong cold stress
+8.1 – 13.0
+Cool
+Moderate cold stress
+13.1 – 18.0
+Slightly cool
+Slight cold stress
+18.1 – 23.0
+Comfortable
+No thermal stress
+23.1 – 29.0
+Slightly warm
+Slight heat stress
+29.1 – 35.0
+Warm
+Moderate heat stress
+35.1 – 41.0
+Hot
+Strong heat stress
+>41.0
+Very hot
+Extreme heat stress
+B43 Appendix 3. Public policies to implement and enforce COVID-19 community mitigation measures and dates of issue/reissue — Serbia, March 06 – August 31, 2020
+B44 Mitigation measure
+Date of release
+First confirmed case of COVID-19 
+06.03.2020
+State of emergency
+15.03.2020 – 06.05.2020
+Public transportation reduced
+15.03.2020 – 04.05.2020
+Movement restrictions
+Movement restrictions from 20.00h – 05.00h
+17.03.2020 – 06.05.2020
+Movement restrictions for elderly people (65+) all day
+17.03.2020
+Movement restrictions from 17.00 – 05.00h
+22.03.2020
+All day movement restrictions from 30.04.2020, 18.00h until 02.05.2020, 05.00h
+30.04.2020-02.05.2020
+All day movement restrictions from Friday, 09.04.2020, 17.00h until 13.04.2020, 05.00h
+09.04.2020 – 13.04.2020
+Business/service closures
+Kindergartens/schools/universities closed (remote learning)
+15.03.2020
+Restaurants, cafes, and shopping malls closed
+21.03.2020
+Fitness centers, cosmetic salons, and gambling clubs closed
+01.04.2020 – 27.05.2020
+Business/service/gathering limits (requirements)
+Small businesses, car services, dry cleanings, retail shops, groceries, cultural institutions, etc. re-opened (enhanced sanitation, physical distance minimum 1.5 m, employee and customers mask-wearing)
+21.04.2020
+Restaurants & cafes re-opened (closing at 23.00h)
+06.05.2020
+Public gatherings (<50 people, enhanced sanitation, physical distance minimum 1.5 m, employee and customers mask-wearing)
+07.05.2020
+Higher education institutions re-opened (employee and students mask- wearing, frequent ventilation, temperature measurement)
+15.05.2020
+Student dorms re-opened (employee and students mask-wearing, frequent ventilation, temperature measurement)
+18.05.2020
+Public gatherings (<500 people) indoors and with no limits outdoors
+05.06.2020
+Mandatory mask-wearing using public transportation
+23.06.2020
+Public gatherings (<10 people) indoors and outdoors (required: physical distance 1.5 m; mandatory mask-wearing)
+Mandatory mask-wearing in all indoors facilities
+Recommended mask-wearing outdoors when it is impossible to provide physical distance (minimum 1.5 m)
+17.07.2020
+Cultural events (<500 people; 1.5 m physical distance, mandatory masks)
+24.08.2020
+Public gatherings (<10 people) indoors and outdoors (required: physical distance 1.5 m; mandatory mask-wearing)
+28.08.2020
+B45 Source: https://www.srbija.gov.rs/sekcija/453027/covid-19.php
+B48 Appendix 4. Online biometeorological survey in the city of Novi Sad during summer 2020
+B49 Biometeorological questionnaire in Novi Sad during the Corona virus pandemic (2020)
+B50 The aim of this research is to assess and analyze the extent to which wearing face masks while outdoors affects your thermal comfort and subjective feeling of temperature during warm and sunny days. With this research, we want to see if there are differences in comfort and subjective feeling of temperature if masks are worn in the morning (when it is fresher), in the afternoon (when it is warmest) or in the evening. 
+B51 The questionnaire is anonymous and takes only a few minutes to complete. 
+B52 We thank you in advance for your time and cooperation.
+B53 * Required
+B55 I part
+B58 Sex: *
+B60 Mark only one oval.
+B62  M
+B63   F  
+B64  I don't want to answer the question
+B67 Age: *
+B69 Mark only one oval.
+B71  18-24
+B72  25-34
+B73  35-44
+B74  45-54
+B75  55-64
+B76  65+
+B80 Have you lived in Novi Sad for the past six months? *
+B82 Mark only one oval.
+B84  Yes
+B85   No  
+B88 In which part of the city (neighborhood) do you live? *
+B92 Have you had or are you suffering from a chronic disease? *
+B94 Mark only one oval.
+B96  Yes
+B97   No  
+B98       I don't want to answer the question
+B100 If the answer to the previous question is YES, is it:
+B102 Mark only one oval.
+B104  Diseases of the cardiovascular system
+B105  Other chronic diseases
+B109 II part
+B112 If you wear a mask outside, what is the main reason for it?*
+B114 Mark only one oval.
+B116  For my own safety
+B117  For the safety of others
+B118  For my own safety and the safety of others
+B119  I am afraid of the virus
+B120  Other:
+B125 If you wore a face mask outdoors in Novi Sad in the morning (between 6 and 9 CEST) during hot and sunny summer days, how was you feeling now in terms of thermal perception? If you have never worn a mask outside, skip this question.
+B126 The Thermal Sensation Vote is based on the 7-point scale from +3 to -3 according to the ASHRAE thermal sensation scale.
+B127 M
+EVIDENCE T9W5V9HG-image55
+Morning Midday Evening
+(06:00-09:00 CEST) (12:00-15:00 CEST) (18:00-21:00 CEST)
+109 RH 55 RH as RH
+95 80
+90 50 75
+as 70
+0 pel bia IN 65
+ad 35
+45
+—Oo—_—_—_—_—_—_—_—_™”™”™"_"_"!"!"_"______ ® SPR E RUT ER ES URS a RR ROTORS 3) AAT SE A OU PTO RRS RRR EMO S
+2a 27 ee:
+18 18
+aH 16 16
+re 12 H 12
+42 4 VV AE 1 1
+8 02 \ 02 A
+Nealon Prcal\ * seasalessecearencatthetee | acpytt SV AAA RAS
+RERESESE CHEE ESOS SRE EERTES sgsggssererseesssagsggeeeges gasagaggeevevessagsaggeeresy
+SELSSSSSSLLSSSZ22SSSSzEEEE Ee 2 eae ee Pgs BBE ae 3 SSSSRRKSSSARRSSSARRNSSSARR
+46 52 42
+aoe wo 9 ey | oo
+ag ) 48 KV ote “
+5 46 eartifern =
+4 (/ BH bs 32. + ae
+ae Zz 30 18
+28 16
+$8 _____ Seeescouuuyvvecssecouguyeg sggeeegeeeeeegsesagguuryey
+ssssesgeeesessssssggesese9 SNSGSISSASESETSSSSIISRSESEE SOFC GT SESS SSS SSEE ST EOESES
+—— Square —— Park —— Quay
+sooo Linear (Square): Linear(Park) —---------- Linear (Quay)
+
+
+### YDVVCGZX Urban human thermal comfort in hot and humid Hong Kong
+EVIDENCE YDVVCGZX-S3D7S5CZ-p3
+E. Ng, V. Cheng / Energy and Buildings 55 (2012) 51-65 53
+\P :
+i ok Sun Shade ————-> Globe Temp
+i : ' Air Temp, ad ‘ sensor
+: si | Wind Speed & eg. Pyranometer
+= / RH sensors seers solar radiation
+Ye] . sensor
+aia —_= = \ Testo data a
+— Fi logger recording : ;
+—« air temp, globe : o fo Licordata
+fi : : <o ) logger recording
+7 f temp, wind & tbe A a,
+; ; RH data sone solar radiation
+es ; SeoE data
+_— ri, Ds
+i a Sey HOBO data
+* Sun Shade with —__¢ [i = logger recording
+HOBO Air Temp —- Su HOBO air temp
+& RH sensors — 2) & RH data
+inside C4
+Fig. 2. The micro-meteorological station used for the survey.
+to compare different methods for estimating outdoor Tmt, and sampling as it is known that the population cannot be defined in
+reported arelatively small difference in accuracy between the globe survey of this kind. The limitations related to manpower, time and
+thermometer method and the more complicated method based on cost also make probability sampling not practically feasible to carry
+integral radiation measurements and angular factor [31]. A stan- out in this study. Nevertheless, even though probability sampling
+dard black globe thermometer was used in this study; it has been is not attempted, the study follows the general practice of outdoor
+reported that the use of a black-coloured globe tends to overes- —_ thermal comfort study established in the research community and
+timate the influence of short-wave radiation [32]. Thorsson et al. the results are interpreted with care.
+used a flat grey globe thermometer in their study and their find- The subjective thermal comfort questionnaire used is adapted
+ings showed that lowering the albedo of the globe thermometer from several past studies [8,33]. It has been tested through a
+slightly could improve accuracy [31]. Tmrt is calculated based on series of pilot investigation prior to the actual large scale survey.
+the following formula [29]: The questionnaire is divided into two parts. Part A addresses
+1/4 the immediate past thermal experience of the subjects and their
+(Tz + 273)* + (1.10 x 108V°°)(Ty — Ta) subjective sensation of the microclimatic conditions at the time of
+Trt = eee — 273 J
+(eD9-4) the survey. Most of the questions were adapted from preceding
+studies although the options for some answers are slightly altered
+where Tmrt is mean radiant temperature (°C), Tg is globe temper- _— tg suit the purpose of this study. The following detailed the
+ature (°C), Ta is air temperature (°C), V is air velocity (m/s), D is questions included in Part A of the questionnaire and the reasons
+globe diameter (m) (=0.038 m in this study), ¢ is emissivity (=0.95 for including them in the survey are explained.
+for black-coloured globe).
+. . 1. Question Have you done this survey before?
+2.3. User questionnaire survey Answer Yes/No (if the answer is “Yes”, the survey will be terminated.)
+Reason This is to ensure the subject is not repeat sampled
+The primary objective of the user questionnaire survey is to 2. Question Have you been staying in Hong Kong in the past 6 months?
+obtain the subjective outdoor thermal comfort sensation of local Answer Yes/No oy. ae
+: : . Reason To understand the subject’s mid-long term acclimatization
+people in the urban environment of Hong Kong. The survey sites 3. Question Inthe past 15 min prior to the survey, have you been to (or
+are selected to capture a wide range of environmental condi- stayed in) air-conditioned indoor spaces (cooled or heated
+tions in terms of regional climate, topographic characteristics and spaces including bus, taxi, minibus, etc.)?
+urban morphology. The factors considered include wind environ- Answer Yes/No ae ;
+wa: ; Wahi Reason To understand the subject’s immediate past thermal
+ment, ground coverage, street pattern, building height and building experience
+density. Within a survey site, areas with different microclimatic 4. Question What were you doing in the past 15 min prior to the survey?
+conditions (e.g. shaded, un-shaded, windy, wind-stagnant areas Answer Waiting for people or
+and so on) are identified and accounted for in the survey. Thus, the cars/resting/standing/sitting/working/grocery
+data obtained from the survey covers a wide range of microclimatic shopping/shopping/doing exercises/others
+wee : : Reason To understand the subject’s immediate past activity
+conditions which people may encounter in urban Hong Kong. 5. Question Why do you choose to sit/stand at this particular place? (can
+The subjects of the survey are the outdoor general public in choose more than one item)
+Hong Kong at the age of 18 or above. Special attention is paid on Answer In shade/under tree-cover/under sunshine/breezy/fresh
+the gender and age composition so that gender and age biases are air/views/have an appointment/no particular reason/going
+Pre tad ; ; to school or work/close to home or office or school or
+reduced. Probability sampling is not adopted in this survey because station/others
+the results are not intended to be inferred to the whole population Reason _ The reason for the subject to be there at the place of the
+of Hong Kong. Moreover, there is no preceding thermal comfort survey may influence their thermal experience
+study conducted anywhere in the world that adopts probability
+
+EVIDENCE YDVVCGZX-S3D7S5CZ-p4
+54 E. Ng, V. Cheng / Energy and Buildings 55 (2012) 51-65
+6. Question How do you feel in terms of thermal perception? rev = a y th i ea
+Answer _ Very hot/hot/slightly warm/neutral/slightly cool/cold/very Si oe, ull me) Pie) E ae oneal
+cold (7-point scale from +3 to —3 in accordance with the  * eo en 4).| ae ed
+ASHRAE thermal sensation scale) . A wor a ce
+Reason To understand the subject’s thermal sensation = - a a eee i be bea :
+7. Question Is the subject’s head/body exposed to direct sunlight? ms beg é iy ff
+(observation by interviewer) Sp ; —_ ao 1) le Re
+Answer Yes/No ae Q | = —"
+Reason To understand if the subject is exposed to direct sun at the ‘ry W & ’ AN
+time of the survey MEL: ANY ‘
+8. Question How do you feel about the exposure to the sun? Qe Bs \\
+Answer Sun makes me uncomfortable/just right/not enough, I'd like oe a
+to get more sun (3-point scale from +1 to —1) —_ 1 '
+Reason To understand the subject’s perception of the solar condition 5) a
+9. Question How do you feel about the wind? 3)
+Answer Stagnant/still/slightly still/just right/slightly ¥
+windy/windy/very windy (7-point scale from +3 to —3) ;
+Reason To understand the subject’s perception of the wind condition .
+10. Question How do you feel about the air, in terms of humidity?
+Answer Humid/just right/dry (3-point scale from +1 to —1)
+Reason To understand the subject’s perception of the air humidity Fig. 4. Student interviewers conducting the pilot survey on a street.
+11. Question Howis your skin, in terms of wetness?
+Answer Drops of sweat/moist/just right/dry/very dry (5-point scale
+from +2 to —2) ; ; . The activity of the subject is recorded by the interviewer using
+Reason To understand the subject’s skin condition tt : ; : ; ; teat ;
+. : an activity checklist provided in the questionnaire. Activity level is
+12. Question Overall, what would you say about this place? . . .
+Answer _ Very comfortable/comfortable/uncomfortable/very expressed in unit met. 1 met equals to the energy generated inside
+uncomfortable (4-point scale: 2/1/—1/—2) the body due to metabolic activity of 58.2 W/m?; this is equivalent
+Reason To understand the subject’s perception of the overall comfort to the energy produced per unit surface area of an average per-
+. . —— . son seated at rest. The activity checklist used was extracted from
+Part B of the questionnaire contains information observed by the ASHRAE Standard 55-2004 and ISO Standard 7730 [34,35]. It con-
+interviewer during the survey. It includes: (i) time of the survey, tains three options: sitting (1 met), standing (1.2 met) and walking
+(ii) location of the survey, (iii) the sky conditions at the time of (2 met).
+the survey, (iv) the subject’s clothing and activities (e.g. sitting or The gender of the subject is observed by the interviewer and
+standing) at the time of the survey, and (v) the subject’s gender the age group of the subject (youth, middle-aged or elderly) is
+and age. The time of the survey Is recorded by the interviewer with estimated by the interviewer. The design of the questionnaire has
+his or her watch synchronized with the Hong Kong Observatory’s been approved by Professor Baruch Givoni, a renowned expert in
+standard ume. The location of the survey is indicated on the map thermal comfort issues [6,14]. The questionnaire was eventually
+provided in the questionnaire. ; ; ; translated into Cantonese. In the actual survey, the interviewers
+The clothing of the subject is recorded by the interviewer using are instructed to read out the questions word from word from the
+the garment checklist provided in the questionnaire. The checklist questionnaire. This ensures that the questioning technique used by
+was extracted from ASHRAE Standard 55-2004 and ISO Standard all interviewers remain consistent.
+7730 [33,34]. Fig. 3 shows the garment checklist included in the The survey was coordinated by a researcher. University students
+questionnaire and the clothing insulation value of each item. Cloth- were recruited to conduct the survey (Fig. 4). Most of them had
+ing insulation is defined as the resistance to sensible heat transfer some basic knowledge of questionnaire survey. Prior to the actual
+provided by a clothing ensemble; it is expressed in the unit clo. survey, these student interviewers were briefed on the purpose
+The ensemble clothing insulation value is the sum of individual of the study. They were taught how to handle the mobile meteo-
+garment clothing value. Underwear is assumed to be standard val- rological station and the techniques in conducting questionnaire
+ues and different for males (0.03 clo) and females (0.04 clo); this is survey. The students were divided into teams of two. Each team
+added to the total clothing value obtained from the survey. was given a mobile meteorological station. They were instructed to
+allow 10-15 min response time for the measurement equipments
+when moving to a new survey sport. They were instructed to carry
+Head: [_] Hat out the micro-meteorological measurement while conducting the
+= questionnaire survey. As the questionnaire is divided into two parts
+Upper Body : [_] Vest (No sleeves) clo=0.06 (Part A and Part B), each team member was responsible for one part
+[[] T-shirt (Short sleeves) clo=0.09 of the questionnaire. This split of tasks allows simultaneous filling
+. of Part A and Part B of the questionnaire and thus shortens the time
+[_] Shirt (Long sleeves) clo=0.25 .
+; of the survey process. Each survey takes around 2 min to complete.
+a Eiiiacket 7 Goat isi) claeh.s According to past studies, it is reasonable to assume a consistent
+[) Wind breaker clo=0.25 microclimatic condition within 3m radius of the mobile meteo-
+[_] Dress (No sleeves) [_] Dress (With sleeves) rological station [12]. In other words, passers-by within 3m of
+HlosO22 clos0:29 the mobile meteorological station are appropriate candidates for
+‘ Lower Body : [_] Pants (Thin)0.15 [_] Pants (Thick) 0.24 completing the questionnaire survey. The survey was conducted
+[] Short pants clo=0.1 in three different periods of the day. In summer, the first session
+C} [] skirt clo=0.1 started in the early morning 7-9 am, followed by the afternoon
+session 12-2 pm and the evening session 5-7 pm.
+p & p
+Feet : [_] Socks clo=0.02 A pilot survey was carried out from 18th to 30th August 2006.
+[| Shoes clo=0.04 A total 937 interviews were completed. The purposes of the pilot
+[_] Thongs clo=0
+
+### SHNGCXEE Thermal comfort in outdoor urban spaces: Analysis across different European countries
+EVIDENCE SHNGCXEE-BRI2TJPQ-p3
+M. Nikolopoulou, S. Lykoudis / Building and Environment 41 (2006) 1455-1470 1457
+A grey globe thermometer was considered more handle the bulk of the data and ensure the validity of the
+appropriate for comfort studies outdoors, as opposed results. Overall, nearly 10,000 interviews were carried
+to the customary black coloured globe thermometer. A out at the seven different cities across Europe, which
+black thermometer without correction for people’s solar forms a significant database with a wealth of informa-
+thermal reflectivity assumes that all people in the sun are tion. More specifically, the number of people inter-
+black wearing black clothing, therefore overestimating viewed at the different cities and seasons is presented in
+MRT in these conditions. To ensure consistency among Table 2.
+the different teams that would be carrying out the field
+surveys, a globe of matt grey colour of 0.5 reflectance 3.1. Microclimatic data
+was employed.
+For the acoustic and luminous environment, sound A summary of the average climatic information for
+pressure levels and illuminance levels were recorded. the different interview periods, at the different cities
+across Europe, is presented in Table 3. Air temperature
+2.1.2. Human monitoring—questionnaire (°C), relative humidity (%), wind speed (ms™') and
+People were studied in their natural environment, to globe temperature (CC) as an indication of solar
+evaluate their perception of the thermal, luminous and radiation are presented for the different monitoring
+acoustic environment. Issues affecting the use of space sites, the closest meteorological station and the long-
+(patterns of use, groups of people using the space, term climatic average for the respective seasons.
+preferences within the area, etc.) were also investigated Overall, the microclimatic data recorded at the
+in a questionnaire compiled for the study. This paper interview periods are in accordance with the data
+concentrates on evaluation of the thermal environment recorded at the meteorological station for all cities and
+and comfort conditions. seasons, with small differences attributed to the effect of
+The interviewees were reporting their evaluation of the urban fabric. Similarly, the large differences in wind
+different microclimatic parameters either on a 5- or 3- speeds are due to the fact that at the different sites wind
+point scale, as well as their assessment of their overall speed was measured at about | m high, whereas at the
+comfort state (Table 1). meteorological station the respective height is 10m,
+unobstructed by buildings and vegetation.
+However, comparing the recorded data with the
+3. Data analysis average climatic data there are significant differences,
+as far as the air temperature is concerned. Based on
+Extensive statistical treatment of the data was carried climatic analysis performed by the Climatic Research
+out and a statistical analysis scheme was developed to Unit of the University of East Anglia [9], this could be
+explained by the fact that the years 2001 and 2002, when
+our surveys were carried out, have been within the 10
+Table 1 ; ; ; hottest years for Europe since 1856. This is the case for
+Extract from the questionnaire related to the thermal environment sas : : :
+all cities and particularly apparent for spring and winter,
+At the moment, do you find it: where e.g. in Firbourg the winter departure is 7 °C, while
+very cold in Milan and Cambridge, in spring, the difference
+cool between the meteorological data and average climatic
+neither cool nor warm data for the period is nearly 11°C and 14°C, respec-
+very hot tively. Autumn values are in the same cases cooler than
+What do you think of the sun at this moment? (only asked if sunny)
+You would prefer more
+OK
+too much sun Table 2
+What do you think of the wind at this moment? Number of interviews carried out at the different cities, at different
+stale seasons, in the context of RUROS
+ow wind Summer Autumn Winter Spring Year
+windy wind Athens 418 360 418 307 1503
+What do you think of the humidity at this moment? Ahessaloniki 600 08 385 50 BSS
+Milan 308 393 207 265 1173
+damp Fribourg 452 427 540 501 1920
+ce Cambridge 341 185 85 337 948
+Are you feeling comfortable? ty Sheffield 301 216 200 291 1008
+yes Kassel 301 209 74 240 824
+no Total per season 2721 2299 1859 2310 9189
+

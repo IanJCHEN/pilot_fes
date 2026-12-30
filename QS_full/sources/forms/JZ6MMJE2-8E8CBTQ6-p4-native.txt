@@ -1,0 +1,26 @@
+                                                                               L. Chen et al. / Building and Environment 94 (2015) 644e653                                             647
+
+
+
+
+
+                                                                  Fig. 3. Thermal comfort questionnaire used in this study.
+
+
+lunch, resulting in very low attendance count.                      14:00 for each survey day. And Fig. 6 shows the Tmrt map at 10:00,
+                                                                    12:00, and 14:00 for each survey day. It could be seen that the local
+3.2. Meteorological conditions                                       micro-meteorological condition in the square was greatly affected
+                                                          by the buildings over 200 m tall to the west of the square. For all
+   Table 4 gives the  statistical summary of the  local micro-    survey days, after 14:00 most of the square was in shadow casted by
+meteorological conditions at the study site during survey period    the buildings, resulting very low Tmrt in winter (below 15  C). In
+measured by two micro-meteorological stations. It can be seen that     contrast, in the morning there was plenty of sunshine in the square,
+the two days of NOV-04 and NOV-14 represent the climatic feature    and local Tmrt could be over 40 C in autumn in sunlit area.
+of typical autumn weather in Shanghai, with mean Ta around 20  C,
+and RH less than 50%. On the other hand, the coldest day occurred      3.4. Thermal sensation vote
+on JAN-08, with mean Ta around 11.8. All 5 days were calm days,
+with mean wind speed around 1e2 m/s.                                        Fig. 7 shows the percentage distributions of thermal sensation
+                                                                    votes (TSV) in the study site for autumn and winter. Both distri-
+3.3. Micro-meteorological simulation                                 butions follow a “distorted” normal distribution pattern, with the
+                                                                                       left side of the bell (cold side) signiﬁcantly higher than the right
+   The computer software of SOLWEIG was calibrated with mea-     side (hot side). Notably, for the autumn season when the weather
+surement data. Fig. 5 shows the shadow map at 10:00, 12:00, and    was cool, the highest percentage of TSV was “neutral”, being 69.9%,

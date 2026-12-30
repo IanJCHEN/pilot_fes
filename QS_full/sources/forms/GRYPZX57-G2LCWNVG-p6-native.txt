@@ -1,0 +1,66 @@
+Zhang et al.                                                                          415
+
+
+
+Table 3. Questionnaire survey.
+
+1. What is your current thermal perception (TSV)?
+−3 Very cold; −2 Cool; −1 Slightly cool; 0 Neutral; 1 Slightly warm; 2 Warm; 3 Hot; 4 Very hot
+
+
+
+1. What is your current4 thermal comfort level (TCV)?
+0 Comfortable; 1 Just acceptable; 2 Slightly uncomfortable; 3 Uncomfortable; 4 Very uncomfortable
+
+
+
+
+2. What are you wearing currently?
+0.3 clo, Short trousers and short (T-)shirt/skirt; 0.5 clo, Long trousers and short (T-)shirt;0.8 clo, Long
+trousers and thin coat; 1.0 clo, Long trousers and thick coat
+3. Please tell your gender.
+M/F
+4. Please tell your body conditions and age
+Weight: Height: age:
+5. What was your activity condition 10 min ago?
+1.0 Steady sitting; 1.4 Steady standing; 2.2 Slightly walking; 3.0 Fast walking; 8.0 Running/Strong
+sports
+6. You want the temperature at this time:
+Lower; No change; Higher
+7. What You’re looking for:
+More shade; No change; More sunshine
+8. What changes would you like to see along the river to improve your thermal sensation?
+More tree canopies; More artiﬁcial canopies; More water surfaces; No change
+9. How do you wish to move towards the water surface?
+−2 Farther; −1 Far; 0 No change; 1 Near; 2 Closer
+
+
+
+
+10. Satisfaction with surface thermal regulation?
+−3 Very dissatisﬁed; −2 Not satisﬁed; −1 Slightly dissatisﬁed; 0 Neutral; 1 Slightly; 2 Satisﬁed; 3
+Very satisﬁed
+
+
+
+
+11. What is your current location?
+A1 A2 A3 A4 A5 A6 A7 A8; B1 B2 B3 B4 B5 B6 B7 B8
+12. What is current time?
+       :         ;    dd   mm     yyyy
+
+TSV: thermal sensation vote; TCV: thermal comfort vote.
+
+
+indicators of bioclimatic conditions within urban environ-   Signs in the equation refer to MRT, Tg, Ta, V a (v); whereas
+ments, was adopted as the index for this study.37 The mean  D and 𝜖are the diameter of the globe (D = 0.15 m) and the
+radiant temperature (MRT), which indicates heat gain from   absorption rate of that (0.95). PET could be calculated with
+radiation, has a key role in the calculation of PET. MRT can   the support of MRT in RayMay model.38
+be calculated using equation (1)36:
+                                         Physical factors affecting thermal
+                                      comforts
+      [                                     ]1∕4
+                          (1.10 × 108v0.6)(Tg −Ta)          Physical factors play a signiﬁcant role in shaping thermal
+ MRT =  (Tg + 273)4 +                                   𝜀D0.4                  environments, thereby inﬂuencing subjective perceptions.10
+                                                           Pinto et al. found that land cover was a key driver behind
+       −273                                         (1)                                                      urban heat effects.39 Consequently, individuals may exhibit

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-30T12:25:55.042114+00:00",
+  "papers": 66,
+  "question_fields": 1458,
+  "response_options": 5398,
+  "csv_all_values_match": true,
+  "excel_all_values_match": true,
+  "excel_source_strings_preserved": true,
+  "nested_json_fields_options_match": true,
+  "study_evidence_pages_in_range": true,
+  "report_local_links_checked": 99,
+  "collection_membership_match": true,
+  "execution_files_archived": 17,
+  "independent_source_accuracy": "unmeasured"
+}

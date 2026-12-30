@@ -1,0 +1,189 @@
+112
+
+Dz Lai et al. / Building and Environment 77 (2014) 110-118
+
+The mean radiant temperature, Tmt, is defined as the uniform
+
+point scale for thermal sensation votes. Overall comfort was rated
+
+surrounding temperature in an imaginary enclosure in which the
+
+on a three-point scale: uncomfortable, acceptable, and comfortable
+
+radiant heat transfer from a human body to the enclosure surfaces
+
+corresponding to —1, 0, 1 respectively. The four preferred climate
+
+is equal to the heat transfer to the surfaces of an actual enclosure
+
+parameters, air temperature, global solar radiation, wind speed,
+
+with non-uniform temperatures [27]. Calculation of Tmt was per-
+
+and relative humidity, were rated on a three-point scale. A total of
+
+formed according to the ISO 7726 standard, namely:
+
+1565 effective questionnaires (525, 601, and 439 for the cold,
+
+shoulder, and hot seasons, respectively) were collected in this
+
+4
+
+1
+
+=
+
+—_
+
+1.10 x 108vo6
+
+study.
+
+Tmnrt
+
+(Ty + 273)* +
+
+eD0.4
+
+(Tg — Ta)
+
+— 273
+
+(1)
+
+2.3. Thermal comfort indices
+
+where D is globe diameter (= 0.07 m in this study) and ¢ is emis-
+
+sivity (= 0.95 for a black globe).
+
+This investigation compared several different thermal comfort
+
+indices: Predicted Mean Vote (PMV), physiological equivalent
+
+Fig. 2 shows the questionnaire used to collect subjective data in
+
+temperature (PET), and Universal Thermal Climate Index (UTCI).
+
+this investigation. The first part of the questionnaire recorded the
+
+personal information, activity level, and clothing level of the sub-
+
+jects. The second section collected data related to their thermal
+
+2.3.1. Predicted Mean Vote (PMV)
+
+comfort and their preference votes (PV) in regard to the weather
+
+PMV is a thermal index developed by Fanger [28] on the basis of
+
+parameters. Thermal sensation was rated on the ASHRAE seven-
+
+test data for 1565 subjects in an indoor setting. PMV predicts the
+
+Outdoor Thermal Comfort Questionnaire
+
+Date: —/ / __
+
+Time:
+
+Location:
+
+Gender: @)Male/(2)Female
+
+Age:
+
+Current occupation or occupation before retirement:
+
+Your current activity:
+
+@ Exercising (Light) @)Exercising (Medium) @)Exercising (Heavy) (4)Chatting (Standing)
+
+G) Chatting (Seated) @)Strolling 7)Resting 8) Attending to Children
+
+What are you wearing right now?
+
+@T-Shirt (Short Sleeves), @T-Shirt (Long Sleeves), @)Shorts OR Short Skirt,
+
+@Long Pants OR Long Skirt, G)Vest, (©)Sport Skirt, ® Jacket
+
+If you are wearing other clothing, please specify:
+
+Please describe your current thermal sensation:
+
+Cold
+
+Cool
+
+Slightly Cool
+
+Neutral
+
+Slightly Warm | Warm
+
+Hot
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+What are your preferences in regard to the following meteorological parameters?
+
+Temperature
+
+Higher
+
+Unchanged
+
+Lower
+
+Weaker
+
+Wind Speed
+
+Stronger
+
+Unchanged
+
+Humidity
+
+Damper
+
+Unchanged
+
+Drier
+
+Solar Radiation
+
+Stronger
+
+Unchanged
+
+Weaker
+
+Please describe your overall comfort level:
+
+Uncomfortable
+
+Acceptable
+
+Comfortable
+
+-1
+
+0
+
+1
+
+Fig. 2. Thermal comfort questionnaire used in this study.

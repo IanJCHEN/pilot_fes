@@ -1,0 +1,219 @@
+S. Liu et al.
+
+Energy & Buildings 367 (2026) 117722
+
+Table 2
+
+Questions in indoor and outdoor subjective questionnaires.
+
+1. Thermal Sensation Votes
+
+(—3) cold, (—2) cool, (—1) slightly cool, (0) neutral, (1) slightly warm, (2) warm, (3) hot
+
+2. Thermal Comfort Votes
+
+(—3) very uncomfortable, (—2) uncomfortable, (—1) slightly uncomfortable, (0) neutral, (1) comfortable, (2) very comfortable
+
+3. Thermal Acceptance
+
+(0) no, (1) yes
+
+4. Local Thermal Sensation Votes
+
+For head, face, neck, chest, back, waist, belly, arm, hand, buttock, thigh, leg and foot, separately vote for the thermal sensation in 3-point scale
+
+(—1) cold, (0) neutral, (1) hot
+
+5. Comments on parameters (only in outdoor questionnaire)
+
+Wind: (—1) too weak, (0) proper, (1) too strong
+
+Sunlight: (—1) too weak, (0) proper, (1) too strong
+
+Temperature: (—1) too low, (0) proper, (1) too high
+
+Humidity: (—1) too low, (0) proper, (1) too high
+
+6. Preference (only in outdoor questionnaire)
+
+(1) Unbearable to stay outside.
+
+(2) Prefer to stay indoors.
+
+(3) No preference.
+
+(4) Prefer to stay outside.
+
+derived through Equation (5). The projected area factor of each body
+
+ultrasonic anemometer, and Ty; calculated at 1-minute intervals.
+
+part for diffuse solar radiation Fy; is determined by the ground albedo p.
+
+Throughout the experiment, the metabolic rate (MET) was maintained
+
+In this experiment, the ground albedo was 0.2, which is the typical value
+
+at a constant 1 MET. The clothing insulation values were determined
+
+of cement flooring.
+
+based on the attire worn by the participants. Prior to commencing the
+
+outdoor thermal experience, participants had the option to adjust their
+
+Ig = Th —I,sinp
+
+(4)
+
+clothing to suit the conditions by switching to short-sleeve shirts (if they
+
+found the environment too warm) or by adding a jacket (if they felt it
+
+G)
+
+Qsa = DoaFaiAnda.t = 1, 2, 122
+
+was too cold). The corresponding clothing values for these three dressing
+
+options were set at 0.61clo for long-sleeve shirts, 0.57clo for short-sleeve
+
+For long-wave radiation, the heat exchange is quantified by Equation
+
+shirts, and 0.96clo for long-sleeve shirts with a jacket. External work was
+
+(6). Long wave radiation is the heat exchange of radiation that occurs
+
+set to zero, and the atmospheric pressure was fixed at 101.35 kPa for the
+
+between the human body surface and the outer surfaces such as building
+
+calculation. With all parameters in place, SET* was calculated using the
+
+walls and other objects in the infrared wavelength range. It can be
+
+provided code, and the resulting SET* values served as a comprehensive
+
+calculated using the measured parameter L.
+
+thermal comfort index for the subjects within the complex thermal
+
+environment.
+
+Q = 0.5q (Lup + Laown)
+
+(6)
+
+To compute the SET* index, the convective heat transfer coefficient
+
+Once the heat gains from both shortwave and longwave radiation have
+
+h, is established using Equation (8), as follows:
+
+been computed, Tin-; can be derived using the formula provided in
+
+8.3Va°°0.2 < Va < 4.0
+
+(8)
+
+Equation (7).
+
+3.10 < Va < 0.2
+
+which is derived from the ASHRAE Handbook 2017 [45] and is
+
+Tne
+
+(7)
+
+applicable for individuals in a seated position exposed to moving air.
+
+|.8arsas
+
+in which o refers to the Stefan-Boltzmann constant (5.67 x 10-°W/
+
+2.2.3. Calculation of sensible heat transfer rate
+
+Utilizing recorded local skin temperature T,,;, the sensible heat
+
+m7K%), In this calculation process, only intensity of direct solar radiation
+
+and intensity of solar radiation on the top half horizontal plane were
+
+transfer rate for each body segment can be determined. For those body
+
+used. During the calculation process, we utilized the intensity of direct
+
+sections covered with clothing, the clothing surface temperature T,,; can
+
+solar radiation as well as the intensity of solar radiation on the upper
+
+be calculated considering the overall clothing insulation value, the local
+
+half of the horizontal plane. By carefully controlling the subjects' posture
+
+heat gain from shortwave radiation and the ambient air temperature. In
+
+and their orientation relative to the sun, we were able to accurately
+
+this study, the sensible heat transfer rates were computed for 11 indi-
+
+compute Ty: using this method. The heat gain from shortwave radiation
+
+vidual body parts, as well as for the entire body. These body parts
+
+can be determined individually for each body part, while the prevalent
+
+include the head, neck, chest, back, abdomen, upper arm, lower arm,
+
+methods evaluate the total heat exchange between human body and
+
+hands, thigh, leg, and foot. The shortwave radiation (SWR) heat gain
+
+environment through radiation by converting solar radiation intensity
+
+was calculated using the methodology described in section 2.2.1, while
+
+into a mean radiant temperature index [35]. Consequently, this
+
+the long-wave radiation (LWR) heat loss was computed using Equation
+
+approach enables a more detailed analysis of the impact of solar radia-
+
+(9):
+
+tion on human thermal comfort.
+
+Qui = h, (Ta ~~ Teri) fei
+
+(9)
+
+2.2.2. Calculation of comprehensive thermal index and heat transfer
+
+where Q,; refers to the local LWR heat loss (W/m72), h, is the radiative
+
+In the data analysis, the SET*(Standard Effective Temperature) index
+
+heat transfer coefficient which is set at 4.7 W/mK. fei is the clothing
+
+was computed at 1-minute intervals using the specified parameters. The
+
+area factor and is determined by the overall clothing insulation value.
+
+calculation of SET* adheres to the algorithm provided in Appendix D of
+
+For body parts naked and exposed directly to air, f,.; is equal to 1 and the
+
+ASHRAE-55 2020 version. For the computation of SET*, the following
+
+clothing surface temperature T,,; can be substituted with the local skin
+
+meteorological parameters were utilized as inputs: air temperature,
+
+relative humidity as measured by the mini-climate station, 1-minute
+
+temperature T,, ;. The convective heat loss is calculated using Equation
+
+(10):
+
+average wind speed derived from 10 Hz raw data collected by an

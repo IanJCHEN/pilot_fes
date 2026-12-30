@@ -1,0 +1,68 @@
+T. Galindo, M.A. Hermida Building and Environment 138 (2018) 235-249
+3.1a Do you reside in Cuenca since your birth? 4.1 The respondent was...
+Yes[_ | No[__] [_]Man [_]woman
+3.1b If not, since when do you reside in the city of Cuenca? 4.2 The respondent was...
+years months days [_]Alone [_]with more people
+.. {if you were not born in Cuenca) What is your place of birth?
+4.3 The respondent was...
+3.2 What is your age?
+[_Junder shade L_Junder sunlight
+*® Between 13 - 17 years old...
+*® Between 18 - 39 years old... 4.4 The respondent's position was...
+® Between 40 - 65 years old...
+*® More than 65 years old... [_]standing [_]Reclining [_]Seated
+3.3 How tall are you? 4.5 Skin tone...
+OO [__|very light [_]Light [_]Medium [_ ]Dark
+3.4 How much do you weigh?
+4.6 Mark the necessary options to describe the respondent’s clothing pattern... (options
+according to typical local arrangements and understandings)
+3.5 What is your level of education?
+T-shirts Shirt or blouse
+* School [_]short sleeve[__]Long sleeve [__]short sleeve [_]Long sleeve
+* High School
+¢ Graduate Sweater
+¢ Master degree [_Jlightweight [_]normal [_JHeavy L_]vest
+* Ph.D,
+* No studies Jackets
+[_ lightweight [_Jnormal L_Jcoat
+3.6a What is your current daily activity?
+Pants
+® Study L_Jof cloth [_Jleans L_Jshorts [_]sports
+© Work
+® Study & Work Skirts
+© Retired L_ lightweight [_ Heavyweight
+© Housewife
+© Unemployed Shoes
+© Other (please specify)... [_ ]thin sole [_]thick sole [__]Boots
+3.6b On a scale of 1 to 5 where 1 is "dissatistied" and 5 is "satisfied" How do you feel GEOREFERENCED LOCATION, (DIGITAL)
+now with your main daily activity?
+tJ 230 a Sf
+Thank you for your kind collaboration.
+Fig. 5. Questionnaire, part 3 and 4.
+according to the climate, being necessary to validate its simulations according to the statistical procedure described by Ref. [17]; using the
+with measurements and questionnaires in situ [11]. TSV in the ordinal logistic regression as the dependent variable, in
+conjunction with the co-variable (PET) to evaluate the SEM factors. IBM
+2.6. Data analysis SPSS Statistics Version 23 and Microsoft Excel 2013 were used for
+calculations and graphics.
+PET values were calculated using RayMan1.2 [51]. In the PET
+index, the clothing (clo) and the activity (W) are standardized for in- 3. Results
+doors in sedentary mode (0.9c, 80 W), since the variation of clothing
+and activity does not lead to significant differences in PET values [49]. 3.1. Effects of the corporeal SEM factors on the TSV
+That was verified in RayMan1.2 with the present study; even the height,
+weight, age and sex only slightly impacted the PET value (between The W value was obtained from Ref. [6] for each physical activity
+0.1 °C), and when introducing the Sky view factor (Fig. 1), the PET was according to question 2.1a (last 30-60min) (Fig. 4), and the clo values
+not altered either. For this reason, studies without thermal ques- were assigned based on the standards of Ref. [6] and [41] according to
+tionnaires assume the program's default (PET standard for clo and W) question 4.6 (Fig. 5). For the ordinal logistic regression analysis, both
+[50], otherwise sample size averages have been used [17,52]. There- clo and Met (Fig. 6 A-B) were categorized into intervals with a similar
+fore, from the 2321 surveys, the average values obtained were clo (0.8), number of elements to ensure the representativeness of all the standard
+height (1.63 m), and weight (61.5 kg), and the mode was taken for age assigned values within the analysis. The first ordinal estimate of the
+(early adult, N = 1996, 86%), W (sitting 60 W, N = 1083, 47%) and sex corporeal SEM factors indicates a statistical influence on the TSV of the
+(female, N = 1249, 54%). Aditionally, in the “Data file” the measured level of clo and Met (CLO A-C). The overall ordinal regression model
+data also included: date, time, Ta (°C), RH (%), Va (m/s), global ra- improved by 2,3% in the prediction ability on the TSV, when the sta-
+diation (W/m?) for Scale1, and Tmrt (°C) calculated by equation (1) for tistically significant corporeal-SEM factors on the TSV were included
+Scale2. Finally, the “Geographic data” for Cuenca-Ecuador was in- (Table 2). Therefore, for this case study the corporeal SEM environment
+cluded. has a low influence, according to Nagelkerke's Pseudo-R* (Pseudo-
+PET values were grouped by 1°C intervals (PETbin) [53], and the R? > 0.099 = very strong influence, Pseudo-R* > 0.066 = strong in-
+TSV was averaged obtaining the mean TSV (MTSV) for each PETbin. fluence, Pseudo-R* > 0.033 = medium influence, Pseudo-R? < 0.033
+Then, the effect of the SEM factors in thermal perception was explored = low influence).
+240

@@ -1,0 +1,285 @@
+S. Xu et al.
+
+Building and Environment 287 (2026) 113782
+
+Point 1-D
+
+50
+
+Point 2-D
+
+12
+
+45
+
+14
+
+35
+
+12
+
+10
+
+30
+
+35
+
+10
+
+O33
+
+8 8
+
+G30
+
+£25
+
+7 20
+
+5 20
+
+:
+
+5 15
+
+15
+
+10
+
+10
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+Point 1-E
+
+Point 2-E
+
+55
+
+24
+
+50
+
+26
+
+35
+
+22
+
+24
+
+45
+
+22
+
+30
+
+20
+
+18
+
+20
+
+25
+
+35
+
+18
+
+16
+
+16
+
+oO 20
+
+14
+
+O30
+
+= 15
+
+= 25
+
+ee
+
+12
+
+28
+
+& 10
+
+10 4
+
+20
+
+10 <
+
+15
+
+10
+
++5
+
+-10
+
+-15
+
+pws ll
+
+-5
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+Point 1-F
+
+Point 2-F
+
+18
+
+45
+
+20
+
+16
+
+18
+
+35
+
+14
+
+a5
+
+16
+
+30
+
+12
+
+30
+
+14
+
+o3
+
+12
+
+10
+
+25
+
+20
+
+10
+
+20
+
+15
+
+15
+
+8 <
+
+10
+
+10
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+9:00
+
+10:00
+
+11:00
+
+15:00
+
+16:00
+
+17:00
+
+ji
+
+Summer attendance —i— Summer UTCI
+
+——
+
+The temperature range of
+
+UTCI for thermal comfort
+
+Ss Winter attendance §=—e— = Winter UTCI
+
+Fig. Al. (continued).
+
+Appendix B
+
+Questionnaire on thermal comfort and residents’ activities
+
+Date:__Year__Month__Day Time:__:_ _ Spot: 01 02 013 014 05 016
+
+First: Basic information
+
+Age
+
+Gender: [JMale [Female Height: cm Weight___kg
+
+1. How long have you been here?
+
+Less than 5 min [J5~10 min [More than 5 min
+
+20

@@ -1,0 +1,285 @@
+K. Lyu et al.
+
+Building and Environment 243 (2023) 110622
+
+Sensory Pleasantness
+
+Short Version Perceived Restorativeness Scale
+
+Recalling when you were in the virtual environment, for the entire duration of your visit to the virtual
+
+Please recall the virtual environment you just experienced. Try to imagine the following scenario. You
+
+environment, please rate how you felt on the following scales.
+
+have been working reatly hard for a project. After a prolonged working time, you feel exhausted and need
+
+Q 1. How pleasant did you feel about the overall environment?
+
+to have a break. Now try to imagine If you are experiencing the place with the same weather and sound
+
+condition in the real world. Now please rate the following statements on how good the place is for having
+
+a rest and recover.
+
+Vel ry amaleasant
+
+0
+
+4
+
+Vey pleasant
+
+Q7. Please rate how much does this statement apply to how you would feel about this place.
+
+a
+
+Q 2. How pleasant did you feel about the thermal environment (temperature, sunshine, wind, humidity)?
+
+Not at all
+
+Completely
+
+Restorativeness
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+?
+
+Very unpleasant
+
+Very pleasant
+
+‘Component
+
+4
+
+0
+
+Fascination
+
+This place is fascinating; it is large
+
+enough for me to discover and be
+
+t
+
+$
+
+curious about things.
+
+Q 3. How pleasant did you feel about the visual environment?
+
+Being-away
+
+This is a place which is away from
+
+everyday demands and where | would be
+
+able to relax and think about what
+
+a
+
+Ve “4 unpleasant
+
+f
+
+to)
+
+1
+
+vey Bleseant
+
+interests me.
+
+Coherence
+
+This is a place where the activities and
+
+§
+
+the items are ordered and organised.
+
+}
+
+Scope
+
+Q 4. How pleasant did you feel about the acoustic (sound) environment?
+
+This is a place which is very large, with
+
+vitisa
+
+world of its own.
+
+t
+
+Vel ry umpleasant
+
+4
+
+Ney pisasont
+
+Compatibility
+
+move around so that | could do what |
+
+In this place, it is easy to orient and
+
+like.
+
+—_——_—f
+
+Environmental Preference
+
+on Mood
+
+Q5. How much do you like the environment you just experienced?
+
+Q 8. How would you describe the effect the environment has on you in terms of the following emotions?
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Nat 3 all
+
+4
+
+GPrnizely
+
+Depressed
+
+Elated
+
+Presence
+
+Confident
+
+Unsure
+
+Q6. To which extend do you feel present in the virtual environment, as if you were really there?
+
+Good
+
+Grouchy
+
+natured
+
+Not at all
+
+4
+
+Pornigialy
+
+Relaxed
+
+Anxious
+
+§
+
+Energetic
+
+Fatigued
+
+Fig. 5. Subjective experience of the semi-outdoor environment questionnaire [3].
+
+behavioural perspective.
+
+multiple regression analyses were conducted between the behavioural
+
+parameters and thermal pleasure response to examine potential their
+
+potential relationships. Wilcoxon signed-rank tests were performed to
+
+2.6. Data analysis
+
+compare the perceived restorative potential and perceived environ-
+
+mental influence on mood between two culturally distinctive groups and
+
+For the comparison of thermal pleasure response between the two
+
+between each environmental scenario. Independent t-tests were per-
+
+cultural groups, Wilcoxon signed-rank tests were performed. The
+
+formed to compare the restorative effect of cognitive performance be-
+
+amounts of time each participant spent in shade and different orienta-
+
+tween the two groups. The statistical analysis was performed with R
+
+tions to sunlight were calculated from the behavioural data in Virtual
+
+studio. The significance level was set to 0.05 (p < 0.05) for all statistical
+
+Reality. Wilcoxon signed-rank tests were performed to compare the
+
+tests.
+
+difference in thermal pleasure between the two groups. Moreover,
+
+KKK
+
+ns
+
+1
+
+*KK
+
+ns
+
+e@
+
+® GM
+
+Country of Origin
+
+= Australia
+
+30
+
+ES China
+
+bap)
+
+e
+
+e
+
+ra
+
+Sunlight Only
+
+Sunlight + Shade
+
+Country of Origin
+
+Fig. 6. Comparison of Thermal Pleasure between Two Cultural Groups (Australian and Chinese) and between Scenarios (Sunlight Only and Sunlight + shade).
+
+***p < 0.001 ****p < 0.0001 ns non-significant

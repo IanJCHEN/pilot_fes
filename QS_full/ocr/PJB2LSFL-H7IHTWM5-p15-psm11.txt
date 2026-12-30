@@ -1,0 +1,331 @@
+Cho Kwong Charlie Lam, S. Cui, J. Liu et al.
+
+Energy & Buildings 231 (2021) 110541
+
+the shortwave and longwave radiation flux densities respectively,
+
+depending on the sensor direction (i = 1-6).
+
+Based on the linear regression analysis between the two mea-
+
+surement methods. The T,n,¢ calculated from the black globe ther-
+
+as
+
+mometers is corrected using Eq. (6).
+
+\ eae:
+
+Whe
+
+Hes
+
+as
+
+Timrtcor = Tmrtraw X 0.89 + 2.57
+
+(6)
+
+} \
+
+where Tyrtraw iS the Tyr Calculated from the 150 mm black globe
+
+(ie. Eq. (1)), Tmrtcor is the Tmt corrected from the regression
+
+—s
+
+=
+
+equation.
+
+EP ra,
+
+Ss]
+
+——
+
+Pap
+
+LI
+
+ay em
+
+——
+
+id a,
+
+taal
+
+Saag
+
+Pe.
+
+LP By
+
+ee
+
+Appendix B. Outdoor thermal comfort survey
+
+See
+
+Py
+
+Cee
+
+Date:
+
+!
+
+!
+
+Time:
+
+Survey
+
+location:
+
+A
+
+re
+
+eS el
+
+3
+
+»
+
+i®
+
+Weather condition:C, sunny O) partly cloudy O3 cloudy
+
+LV
+
+aati
+
+Ep
+
+Gender: 1; Male Op Female Age 0; 17-24 / O12 25-44 / O13 45-
+
+64 | O4 65+
+
+(a)
+
+Origin (Province and city)
+
+How long have you been to Guangzhou/Zhuhai?
+
+O, < 3 months O, 3-12 months O3 1-3yrs OO, 3-10yrs
+
+4
+
+Os > 10yrs
+
+704
+
+Q1: How do you feel about the temperature right now? (please
+
+654
+
+circle only one)
+
+604
+
+Cold Cool
+
+Slightly
+
+Neutral
+
+Slightly
+
+Warm Hot
+
+~~ 54
+
+3
+
+—2
+
+cool
+
+0
+
+warm
+
+2
+
+3
+
+a 04
+
+ee
+
+ot
+
+-1
+
+1
+
+» 467
+
+ee
+
+4-4
+
+ee
+
+3-4
+
+a
+
+Q2: How would you like to feel right now? (please circle only one)
+
+307
+
+8942. 57
+
+y= x. * 0;
+
+= 0.
+
+65
+
+5 4
+
+Cold Cool
+
+Slightly
+
+Neutral
+
+Slightly
+
+Warm Hot
+
+3
+
+—2
+
+cool
+
+0
+
+warm
+
+2
+
+3
+
+20 4
+
+T
+
+6 0 5 0 5 &
+
+65
+
+np 5 w
+
+-1
+
+1
+
+Tmrt_big_ISO(°C)
+
+(b)
+
+Q3: How do you feel about the humidity now? (Tick only one
+
+option)
+
+Fig. A1. a) Calibration test between the 10-minute average T,»,; calculated by the
+
+O12 Very dry O., Dry Op Neutral 0, Humid O Very humid
+
+black globe thermometer method and integral radiation measurement method (6-
+
+direction radiation flux densities); b) regression analysis of the Tin calculated by
+
+Q4: How do you feel about the wind now? (Tick only one
+
+these two methods. The Tmrt_big_ISO refers to Ty;, calculated by the black globe
+
+option)
+
+thermometer method, whereas The Tmrt_tsp refers to Ti», calculated by the integral
+
+radiation measurement methods.
+
+O12 No wind 0, Little wind Op Neutral 0, Windy D2 Too much
+
+wind
+
+Q5: For the current spot you are at now, would you like it to
+
+used Eq. (5) to calculate Ty, through 6-direction radiation flux
+
+be...?
+
+Oo, More humid Oo No change .; Less humid
+
+densities measured by the three net radiometers [151,152]. After
+
+that, we conducted a linear regression to correct the Tj,; values
+
+Q6: For the current spot you are at now, would you like it to
+
+be...?
+
+calculated by the black globe method (Fig. A1b).
+
+O, More windy Oo No change 0; Less windy
+
+Q7: Right now, how do you feel overall?
+
+(Ax x Kj + aq x Li)
+
+— 273.15
+
+Tint = ze Wi *
+
+a; X O
+
+(3)
+
+O, Very comfortable O2 Comfortable 03 Uncomfortable 04
+
+Very comfortable
+
+where @ is the Stefan-Boltzmann constant (5.67 x 10~® W/ (m? K?)).
+
+Q8: In the past 15 min, have you been mainly... .? (Tick only one
+
+W; is a weighting factor depending on the direction of measure-
+
+option)
+
+ments (i = 1 to 6, i.e. up, down, east, west, south, north). The W;
+
+O; Lying down () Sitting 03 Standing 0, Walking Os Running
+
+of a globe is 0.167 for the two vertical and four horizontal directions
+
+Og Other (specify):
+
+[152]. The a, and a; are the absorption coefficients of the clothed
+
+Q9: In the past 15 min, have you been mainly... .? (Tick only one
+
+body for the shortwave and longwave radiation, respectively
+
+option)
+
+[151]. Based on Héppe [151] and Kantor and Unger [152], a, and
+
+CO, Outdoor, exposed Oz Outdoor, shaded O33 Indoor (no air con)
+
+a, are assumed to be 0.7 and 0.97, respectively. The K; and L; are
+
+O14 Indoor (air-con)
+
+15

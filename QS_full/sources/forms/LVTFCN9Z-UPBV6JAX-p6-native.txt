@@ -1,0 +1,28 @@
+K. Lyu et al.                                                                                                                                    Building and Environment 243 (2023) 110622
+
+
+
+
+
+                                         Fig. 5. Subjective experience of the semi-outdoor environment questionnaire [3].
+
+behavioural perspective.                                                 multiple regression analyses were conducted between the behavioural
+                                                                     parameters and thermal pleasure response to examine potential their
+                                                                             potential relationships. Wilcoxon signed-rank tests were performed to
+2.6. Data analysis                                                              compare the perceived restorative potential and perceived environ­
+                                                                  mental influence on mood between two culturally distinctive groups and
+   For the comparison of thermal pleasure response between the two                                                                between each environmental scenario. Independent t-tests were per­
+cultural groups, Wilcoxon signed-rank  tests were performed. The                                                                formed to compare the restorative effect of cognitive performance be­
+amounts of time each participant spent in shade and different orienta­                                                               tween the two groups. The statistical analysis was performed with R
+tions to sunlight were calculated from the behavioural data in Virtual                                                                               studio. The significance level was set to 0.05 (p < 0.05) for all statistical
+Reality. Wilcoxon signed-rank tests were performed to compare the                                                                                          tests.
+difference in thermal pleasure between the two groups. Moreover,
+
+
+
+
+
+Fig. 6. Comparison of Thermal Pleasure between Two Cultural Groups (Australian and Chinese) and between Scenarios (Sunlight Only and Sunlight + shade).
+***p < 0.001 ****p < 0.0001 ns non-significant
+
+                                                                        6

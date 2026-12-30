@@ -1,0 +1,59 @@
+Atmosphere 2022, 13, 1165 7 of 19
+Combining previous studies and the “eight-point measurement” recommended by EN
+ISO 9886:2004 standard ergonomics, physiological measures of thermal strain were evalu-
+ated [52]. Therefore, ten parts (as shown in Figure 5), including forehead, neck, back, breast,
+upper arm, lower arm, hand, thigh, lower leg, and foot, were selected as the loci of local skin
+temperature of the human body. The skin temperatures of these loci were automatically
+monitored and recorded by iButton, and the measurement and recording period was 1 min.
+Figure 5 shows the instrument and layout of human partial skin temperature and body
+core temperature measurement.
+
+Please fill in the blanks. ' Please mark it at the corresponding node.
+Personal Information Sheet Overall thermal sensation vote:
+{ -3 -2 -1 0 +1 +2 +3
+Serial number:______ ior ee
+very cool cool slightly cool neutral slightly hot hot very hot
+ARCI ees Thermal comfort vote:
+Gender: 3 -2 “1 9 +1 +2 +3 |
+Height: very uncomfortable ehgtviy neutral slightly comfortable very’
+Weight: i uncomfortable uncomfortable comfortable coniforteble
+SM: ' Physical fitness index vote:
+! -3 -2 -1 0 +1 +2 +3
+Body's core temperature: st ae ! i
+very active active slightly active neutral slightly tired tired very tired
+Date: Thermal pleasure index vote:
+Se i 3 2 “i 0 +1 2 +3
+Time: H \ \ ! I I
+------ [
+i very unpleasant _ slightly neutral slightly pleasant vert
+unpleasant unpleasant pleasant pleasant
+Please mark it at the corresponding node.
+Local thermal sensation vote:
+very hot i]
+hot | - -
+slightly hot _| _ . 4 5
+neutral B 5 5 ial x
+slightly cool _ | I . J I 5 L
+cool @ 4 - = = = 5 = 5 - 5
+forehead neck breast back upper arm thigh lower arm _ lower leg hand foot
+Figure 4. Questionnaire used for each participant in the experiment.
+
+The main season for visiting Stalin Park is summer, with the largest visitor flow in
+June, July, and August [53]. During the peak tourism period, the pattern of visitors in the
+park is as follows:
+
+e From 9:00 a.m. to 11:00 a.m.: the number of visitors begins to rise significantly.
+
+e =From 11:00 a.m. to 1:00 p.m.: the number of visitors remains stable or increases slightly.
+
+e From 1:00 p.m. to 5:00 p.m.: the number of visitors increases significantly for the
+second time.
+
+Moreover, more than 50% of visitors stay for 1~3 h [42].
+
+To ensure the universality of the sample data, the experiment was conducted over
+two periods when the number of visitors was relatively concentrated: 10:00-12:00 and
+12:30-14:30. Based on the transient research results of thermal comfort, Jim C.Y. proposed
+an improved method for an outdoor thermal comfort evaluation of “1-h acceptable thermal
+temperature range” [54]. Therefore, the experimental process of this study lasted for 2h
+each time and the outdoor experiment lasted for 1 h.

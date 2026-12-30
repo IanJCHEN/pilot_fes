@@ -1,0 +1,75 @@
+54                                                                    E. Ng, V. Cheng / Energy and Buildings 55 (2012) 51–65
+
+
+6.    Question  How do you feel in terms of thermal perception?
+     Answer    Very hot/hot/slightly warm/neutral/slightly cool/cold/very
+                 cold (7-point scale from +3 to −3 in accordance with the
+             ASHRAE thermal sensation scale)
+     Reason    To understand the subject’s thermal sensation
+7.    Question    Is the subject’s head/body exposed to direct sunlight?
+                 (observation by interviewer)
+     Answer    Yes/No
+     Reason    To understand if the subject is exposed to direct sun at the
+               time of the survey
+8.    Question  How do you feel about the exposure to the sun?
+     Answer   Sun makes me uncomfortable/just right/not enough, I’d like
+                 to get more sun (3-point scale from +1 to −1)
+     Reason    To understand the subject’s perception of the solar condition
+9.    Question  How do you feel about the wind?
+     Answer     Stagnant/still/slightly still/just right/slightly
+               windy/windy/very windy (7-point scale from +3 to −3)
+     Reason    To understand the subject’s perception of the wind condition
+10.   Question  How do you feel about the air, in terms of humidity?
+     Answer    Humid/just right/dry (3-point scale from +1 to −1)
+     Reason    To understand the subject’s perception of the air humidity                     Fig. 4. Student interviewers conducting the pilot survey on a street.
+11.   Question  How is your skin, in terms of wetness?
+     Answer    Drops of sweat/moist/just right/dry/very dry (5-point scale
+               from +2 to −2)                                       The activity of the subject is recorded by the interviewer using
+     Reason    To understand the subject’s skin condition
+                                                          an activity checklist provided in the questionnaire. Activity level is
+12.   Question   Overall, what would you say about this place?
+     Answer    Very comfortable/comfortable/uncomfortable/very              expressed in unit met. 1 met equals to the energy generated inside
+                uncomfortable (4-point scale: 2/1/−1/−2)                     the body due to metabolic activity of 58.2 W/m2; this is equivalent
+     Reason    To understand the subject’s perception of the overall comfort        to the energy produced per unit surface area of an average per-
+                                                            son seated at rest. The activity checklist used was extracted from
+   Part B of the questionnaire contains information observed by the   ASHRAE Standard 55-2004 and ISO Standard 7730 [34,35]. It con-
+interviewer during the survey. It includes: (i) time of the survey,     tains three options: sitting (1 met), standing (1.2 met) and walking
+(ii) location of the survey, (iii) the sky conditions at the time of     (2 met).
+the survey, (iv) the subject’s clothing and activities (e.g. sitting or      The gender of the subject is observed by the interviewer and
+standing) at the time of the survey, and (v) the subject’s gender    the age group of the subject (youth, middle-aged or elderly) is
+and age. The time of the survey is recorded by the interviewer with    estimated by the interviewer. The design of the questionnaire has
+his or her watch synchronized with the Hong Kong Observatory’s    been approved by Professor Baruch Givoni, a renowned expert in
+standard time. The location of the survey is indicated on the map    thermal comfort issues [6,14]. The questionnaire was eventually
+provided in the questionnaire.                                        translated into Cantonese. In the actual survey, the interviewers
+   The clothing of the subject is recorded by the interviewer using    are instructed to read out the questions word from word from the
+the garment checklist provided in the questionnaire. The checklist     questionnaire. This ensures that the questioning technique used by
+was extracted from ASHRAE Standard 55-2004 and ISO Standard      all interviewers remain consistent.
+7730 [33,34]. Fig. 3 shows the garment checklist included in the      The survey was coordinated by a researcher. University students
+questionnaire and the clothing insulation value of each item. Cloth-    were recruited to conduct the survey (Fig. 4). Most of them had
+ing insulation is deﬁned as the resistance to sensible heat transfer    some basic knowledge of questionnaire survey. Prior to the actual
+provided by a clothing ensemble; it is expressed in the unit clo.     survey, these student interviewers were briefed on the purpose
+The ensemble clothing insulation value is the sum of individual     of the study. They were taught how to handle the mobile meteo-
+garment clothing value. Underwear is assumed to be standard val-     rological station and the techniques in conducting questionnaire
+ues and different for males (0.03 clo) and females (0.04 clo); this is     survey. The students were divided into teams of two. Each team
+added to the total clothing value obtained from the survey.         was given a mobile meteorological station. They were instructed to
+                                                                allow 10–15 min response time for the measurement equipments
+                                                  when moving to a new survey sport. They were instructed to carry
+                                                               out the micro-meteorological measurement while conducting the
+                                                                  questionnaire survey. As the questionnaire is divided into two parts
+                                                                         (Part A and Part B), each team member was responsible for one part
+                                                                        of the questionnaire. This split of tasks allows simultaneous ﬁlling
+                                                                        of Part A and Part B of the questionnaire and thus shortens the time
+                                                                        of the survey process. Each survey takes around 2 min to complete.
+                                                                  According to past studies, it is reasonable to assume a consistent
+                                                                  microclimatic condition within 3 m radius of the mobile meteo-
+                                                                         rological station [12]. In other words, passers-by within 3 m of
+                                                                 the mobile meteorological station are appropriate candidates for
+                                                              completing the questionnaire survey. The survey was conducted
+                                                                        in three different periods of the day. In summer, the ﬁrst session
+                                                                      started in the early morning 7–9 am, followed by the afternoon
+                                                                    session 12–2 pm and the evening session 5–7 pm.
+                                                   A pilot survey was carried out from 18th to 30th August 2006.
+                                                 A total 937 interviews were completed. The purposes of the pilot
+                                                               survey include: (i) testing the measuring equipment in ﬁeld opera-
+                                                                          tion; (ii) testing the questionnaire; (iii) familiarizing the researcher
+                               Fig. 3. Garment checklist.                        with the coordination of the survey; and (iv) providing the student

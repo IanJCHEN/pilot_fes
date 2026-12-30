@@ -1,0 +1,25 @@
+Table 3
+Questionnaire survey.
+How do you currently feel thermally?
+-3 Cold ; -2 Cool ; -1 Slightly cool ; 0 Neutral ; 1 Slightly warm ; 2 Warm ; 3 Hot
+-3 -2 -1 0 1 2 3
+1. What is your current thermal feeling?
+0 Comfortable; 1 Just acceptable; 2 Slightly uncomfortable; 3 Uncomfortable
+0 1 2 3
+2. What are you wearing currently?
+0.3 clo, Short trousers and short (T-)shirt/skirt; 0.5 clo, Long trousers and short (T-)shirt;
+0.8 clo, Long trousers and thin coat; 1.0 clo, Long trousers and thick coat;
+3. Please tell your gender.
+M/F
+4. Please tell your body conditions and age
+Weight : Height: age:
+5. What was your activity condition 10 m ago?
+1.0 Steady sitting; 1.4 Steady standing; 2.2 Slightly walking;
+3.0 Fast walking; 8.0 Running / Strong sports
+6. What change would you like to have in the campus to improve your thermal feeling?
+More tree canopies; More artificial canopies;
+More non-canopying plants; More water surfaces;
+7. What is your current location?
+Al BI C1; A2 B2 C2; A3 B3 C3; A4 B4 C4; AS BS C5; A6 B6 C6;
+8. What is current time?
+dd mm _e*N

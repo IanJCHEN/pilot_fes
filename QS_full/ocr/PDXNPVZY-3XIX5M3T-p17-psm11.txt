@@ -1,0 +1,103 @@
+L. Liu et al.
+
+Urban Climate 46 (2022) 101297
+
+of wind speed of coastal mountainside greenway in affecting the pedestrian thermal comfort. The tree planting of coastal mountainside
+
+greenway should be properly arranged by balancing the comprehensive effects of direct sunshade and cross-section sea breeze blowing
+
+for either slope or flat greenway terrain. Therefore, planting one-side trees with broader greenway size is suggested for slope greenway
+
+while sparse double-side trees with broader greenway size suits well for flat greenway. During actual coastal mountainside greenway
+
+design, making reasonable landscape pattern optimization strategy should integrate multiple influences of greenway terrain feature,
+
+solar radiation shading, cross-section sea breeze blowing, pathway ventilation corridor and also the pedestrian exercise condition.
+
+5. Conclusion
+
+As a newly emerging greenway form attracting lots of public attention, the coastal mountainside greenway, facing the sea and
+
+backing to the mountain, has diverse unique landscape patterns. This study aims at discussing the climate-conscious landscape pattern
+
+optimization strategy of coastal mountainside greenway by quantifying the pedestrian thermal comfort. Field survey on two test sites
+
+with typical landscape patterns of coastal mountainside greenway is conducted. And a combined ENVI-met simulation method is used
+
+to discuss the influences of varied tree planting density and greenway size on the pedestrian thermal comfort. Several main conclusions
+
+of this study are summarized as below.
+
+After comparison analysis of the on-site microclimatic monitoring for two test sites, solid evidence is confirmed that different
+
+landscape patterns greatly influenced the local microclimate of coastal mountainside greenway. The test site No. 1 locating at slope
+
+greenway with semi-open trees on single side has stronger solar radiation and more sea breeze. Then the test site No.2 locating at flat
+
+greenway with densely enclosed tree planting on both sides provide more sun shading but has blocked the cross-section sea breeze.
+
+According to the pedestrian subjective responses, the wind speed can accelerate the sweat evaporation of pedestrians in exercise on
+
+costal mountainside greenway, and plays the most important role in affecting the OTC evaluation. Therefore, the large amount of cross-
+
+section sea breeze at test site No. 1 contributes to the lower PET values with an mean value of 30.44 °C, which is about 0.54 °C lower
+
+than that at test site No.2. And the PET frequency ratio lying in “appropriate” interval of 28.5 °C to 30.8 °C at test site No. 1 has reached
+
+up to 45.3% during the test, far higher than that in test site No.2 of 37.7%.
+
+ENVI-met based simulation results under three groups of landscape pattern cases are conducted by considering two optimization
+
+aspects of tree planting density and greenway size. Results show that compared with the original Case 0-1, planting more trees on both
+
+sides of slope greenway like Case 1-1 has decreased the average T, by more than 1 °C but accompanied by an obvious reduction of WS
+
+from 1.52 m/s to 1.18 m/s. And widening the greenway size like Case 2-1 has resulted in higher average T, but also improved the WS
+
+accompanies by a reduction of RH. Then the overall average PET generally increased by 2 °C in Case 1-1 and fell by about 0.8 °C in
+
+Case 1-2. Therefore, planting one-side trees with broader greenway size is suggested for slope greenway. On the contrary, decreasing
+
+the tree density and also increasing the greenway size of the original Case 0-2 on flat greenway both made the average T, higher but
+
+considerably enhanced the WS. And the final average PET values both declined to respective amplitudes of 1.5 °C ~ 2 °C. Therefore,
+
+sparse double-side trees with broader greenway size suits well for flat greenway.
+
+Different from the common greenways, the microclimatic comfort on coastal mountainside greenway is characterized by its
+
+greenway terrain feature, solar radiation shading, cross-section sea breeze blowing, pathway ventilation corridor and also the
+
+pedestrian exercise condition. Properly balancing these factors deserve deep inspections for either slope or flat coastal mountainside
+
+greenway.
+
+This study provides solid evidence in highlighting the effects of landscape patterns on microclimate and pedestrian thermal comfort
+
+of coastal mountainside greenway. Suitable optimization strategies are suggested to guide environmental-friendly coastal moun-
+
+tainside greenway design. In the near future, more kinds of greenway terrains would be focused on and further field surveys covering
+
+more time in different seasons would be conducted.
+
+Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to
+
+influence the work reported in this paper.
+
+Data availability
+
+No data was used for the research described in the article.
+
+Acknowledgment
+
+This work was kindly supported by National Natural Science Foundation of China (Grant No. 52208099), Guangzhou Municipal
+
+Science and Technology Project (No.202201010274) and Natural Science Foundation of Guangdong Province, China (Grant No.
+
+2020A1515011092).
+
+Appendix A Questionnaire contents of the filed survey
+
+17

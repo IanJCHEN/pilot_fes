@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-30T12:17:06.885159+00:00",
+  "collection": "7_1_1_QS_ai",
+  "collection_key": "HD8X8FPZ",
+  "connected": true,
+  "expected_count": 66,
+  "actual_count": 66,
+  "missing": [],
+  "additional": [],
+  "exact_membership_match": true,
+  "operations": "read-only MCP status, collection retrieval and paginated item search"
+}

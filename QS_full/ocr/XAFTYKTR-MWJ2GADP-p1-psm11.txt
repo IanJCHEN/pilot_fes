@@ -1,0 +1,221 @@
+Thermal Comfort Survey
+
+Ta=
+
+Tg=
+
+Rh =
+
+V-=
+
+Date
+
+Time
+
+Sun Exposure
+
+[_] Sun
+
+[_] Shade (Tree)
+
+[_] Shade (Structure)
+
+Gender:
+
+M/F
+
+Position of interviewee
+
+L] Sitting
+
+L] Standing
+
+Age Group
+
+[_]<21lyrs [_] 21-30 yrs [_]31-40 yrs[]41-50 yrs [_]51-60 yrs [_]> 60 yrs
+
+Weight
+
+eee nee ccccccccccsceccecccccnccccccce
+
+Height
+
+Pec cecccccescccccccccceccccccccescsccsces
+
+Q1) At this moment you feel
+
+Ver
+
+Cold Cold
+
+Cool
+
+Neutral
+
+Warm
+
+Hot
+
+Very Hot
+
+-3.0
+
+-2.0
+
+-1.0
+
+0
+
++1.0
+
++2_0
+
++30
+
+Q2) What do you think of the following at the moment.................. ?
+
+Wind Speed
+
+[] Stale
+
+[_] Little Wind
+
+[J Ok
+
+[|] Windy
+
+[_]Too much wind
+
+Humidity
+
+[_] Too dry
+
+O
+
+Dry
+
+L_] Ok
+
+[] Sultry
+
+O
+
+Too sultry
+
+Sun
+
+[_] Too weak
+
+[-] Weak
+
+L] Ok
+
+[_] Strong
+
+O
+
+Too strong
+
+Q3) Do you think the thermal environment is
+
+L)
+
+Acceptable
+
+[_] Unacceptable
+
+Q4) Would you like the current environment to be...?
+
+No Change
+
+Warmer
+
+Oi Cooler
+
+| O
+
+Q5) You would like the
+
+Wind Speed to be
+
+[| Lesser
+
+[_] No change
+
+Higher
+
+L] Lesser
+
+Humidity to be
+
+[-] No change
+
+Higher
+
+Sun to be
+
+[-] Weaker
+
+[-] No change
+
+Stronger
+
+Q6) How long have you been staying in Delhi?
+
+| LJ Visitor
+
+| L]<3 months
+
+iL] <1year
+
+|
+
+1-3 years
+
+|] >3 years
+
+Q7) Purpose of your visit today is
+
+eeccecccccccsccccccece
+
+CO Passage to
+
+Social or cultural activity
+
+[Sightseeing
+
+O Rest
+
+O Work
+
+cyvisit shrine
+
+another place
+
+(Meeting Friends, Shopping,
+
+cultural event etc.)
+
+Q8) How much time have you already spent in this space today
+
+eee ccccccccescceccce
+
+[_] <15 mins
+
+[_] 15-30 mins
+
+[] 30-60 mins
+
+[_] >60 mins
+
+Q9) How often you visit this place
+
+|
+
+[1 Daily
+
+| [Few days / week
+
+|] Few days / month
+
+| JRarely | [1 First Visit

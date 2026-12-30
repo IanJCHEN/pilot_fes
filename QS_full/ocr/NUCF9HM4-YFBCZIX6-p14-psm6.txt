@@ -1,0 +1,43 @@
+T. Guo et al. Building and Environment 248 (2024) 111055
+necessary to plant evergreen and deciduous trees together. court is 1.66 °C. The average UTCI of the plaza in front of the
+building was reduced by 2.17 °C and the average UTCI of the
+4.4. Limitations and future research athletic field was reduced by 0.35 °C.
+Our study has several limitations. First, we ignored excessive sea- Ethics approval
+sonal and winter heat sensations of children in Guangzhou, leaving a gap
+in our understanding of children’s heat sensations throughout the year Not applicable.
+and simultaneously providing a direction for follow-up work. Second,
+we did not analyze the effect of age on children’s outdoor thermal Consent to participate
+comfort because of the small sample size of children in lower grades (6-9
+years) in the questionnaire. Third, landscape elements of children’s Not applicable.
+activity spaces in primary schools are abundant and we did not analyze
+the risk of overheating activity facility surface materials. In fact, some Consent to publish
+materials used for fall prevention in areas for children, such as rubber,
+can have high surface temperatures during summer. Finally, reflective Not applicable.
+materials amplify the radiation reflected from the floor, leading to
+thermal discomfort. Future research should focus on examining the ef- Funding
+fects of the temperature and reflectivity of various surface materials on
+children’s outdoor thermal comfort. This paper is supported by the Science and Technology Program of
+5. Conclusions Guangzhou University (grant no. PT252022006).
+In this study, the thermal perception of children on primary school CRediT authorship contribution statement
+campuses in Guangzhou, China, was investigated using microclimate . ., . oo, ao,
+observations and questionnaires and the outdoor thermal comfort of Tongye Guo: Writing ~ original draft, Visualization, Validation,
+. . : . Methodology, Investigation, Data curation, Conceptualization. Zhaoxia
+male and female children was compared. Planting design strategies for . . aan an ; ;
+outdoor children activity spaces were analyzed. The following conclu- Lin: Visualization, Investigation. Yang Zhao: Writing ~ Teview & edit-
+sions can be drawn: ing, Supervision, Software, Project administration, Conceptualization,
+Zhaosong Fang: Writing — review & editing, Supervision, Software,
+(1) The summer TSVs of children in humid-hot areas are concen- Funding acquisition, Conceptualization. Yini Fan: Visualization,
+trated in “very hot” (37.4 %), “hot” (34.8 %), and “warm” (20.1 lavestigation, Xiang Zhang: Visualization, lavestigation, Jiahao Yang:
+%) and MRT and Ta are the main meteorological factors affecting Visualization, Investigation. Yuankui Li: Visualization, Investigation.
+children’s TSV.
+(2) The summer outdoor NUTCIR ranges from 20.0 to 30.0 °C and Declaration of competing interest
+17.6-27.9 °C for male and female child respondents, respectively,
+and the acceptable summer outdoor UTCI is 29.7 and 27.1 °C for The authors declare that they have no known competing financial
+male and female child respondents, respectively. interests or personal relationships that could have appeared to influence
+(3) With respect to landscaping, children prefer high and large trees the work reported in this paper.
+(3.10) and evergreen trees (2.63) planted in a plant community
+(2.27) or singly (1.89). Data availability
+(4) We propose a design strategy for tree planting on primary school
+campuses in humid tropics. The average UTCI of the basketball The authors do not have permission to share data.
+Appendix Al. Outdoor thermal comfort questionnaire
+14

@@ -1,0 +1,1074 @@
+{
+  "status": "passed",
+  "check_count": 234,
+  "checks": [
+    {
+      "name": "SQLite integrity",
+      "passed": true
+    },
+    {
+      "name": "SQLite foreign keys",
+      "passed": true
+    },
+    {
+      "name": "Exactly five unique paper entries",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for papers",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for questions",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for response_options",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for question_groups",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for evidence",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for quality_issues",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for categories",
+      "passed": true
+    },
+    {
+      "name": "CSV row count for question_categories",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for papers",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for questions",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for response_options",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for question_groups",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for evidence",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for quality_issues",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for categories",
+      "passed": true
+    },
+    {
+      "name": "Excel row count for question_categories",
+      "passed": true
+    },
+    {
+      "name": "Nested JSON one object per paper",
+      "passed": true
+    },
+    {
+      "name": "Nested JSON question count",
+      "passed": true
+    },
+    {
+      "name": "Question count equals curated input",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-header.survey_no",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-header.survey_no",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-header.interviewer",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-header.interviewer",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-header.location",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-header.location",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-header.date",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-header.date",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-header.time",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-header.time",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-A",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-A",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-B",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-B",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-1",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-1",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-2",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-2",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-3",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-3",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-4",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-4",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-4.other",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-4.other",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-5",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-5",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-6",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-6",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-7",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-7",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-8",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-8",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-9",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-9",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-10",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-10",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-11",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-11",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-12",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-12",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-13_14.height",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-13_14.height",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type DLMGBCJP-13_14.weight",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes DLMGBCJP-13_14.weight",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.location",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.location",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.time",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.time",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.residence",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.residence",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.hometown",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.hometown",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.sex",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.sex",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.age",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.age",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.height",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.height",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-header.weight",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-header.weight",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-1",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-1",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-1.other",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-1.other",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-2",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-2",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-3",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-3",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-4",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-4",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-5.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-5.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-5.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-5.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-5.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-5.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-5.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-5.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-6",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-6",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-7",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-7",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-8.cold",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-8.cold",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-8.hot",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-8.hot",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type XD6VK9K3-9",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes XD6VK9K3-9",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-header.date",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-header.date",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-header.time",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-header.time",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-header.location",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-header.location",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-header.gender",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-header.gender",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-header.age",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-header.age",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-hometown",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-hometown",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-residence",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-residence",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-activity",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-activity",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-clothing",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-clothing",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-clothing.other",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-clothing.other",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-thermal_sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-thermal_sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-perception.wind_sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-perception.wind_sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-perception.humidity_sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-perception.humidity_sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-perception.solar_sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-perception.solar_sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-preferences.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-preferences.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-preferences.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-preferences.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-preferences.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-preferences.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-preferences.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-preferences.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type NTXF2JYZ-comfort",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes NTXF2JYZ-comfort",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-unnumbered.sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-unnumbered.sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-1",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-1",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-2",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-2",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-3",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-3",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-4.weight",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-4.weight",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-4.height",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-4.height",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-4.age",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-4.age",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-5",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-5",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-6",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-6",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-7",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-7",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-8.time",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-8.time",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type BFVKR4WF-8.date",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes BFVKR4WF-8.date",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.date",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.date",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.time",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.time",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.height",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.height",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.weight",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.weight",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.gender",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.gender",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.age",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.age",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.location",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.location",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.clothing",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.clothing",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part1.activity",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part1.activity",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.sensation",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.sensation",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.comfort",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.comfort",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.acceptability",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.acceptability",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.wind_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.wind_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.solar_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.solar_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.temperature_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.temperature_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.humidity_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.humidity_acceptability",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.temperature_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.humidity_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.wind_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part2.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part2.solar_preference",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part3.facilities",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part3.facilities",
+      "passed": true
+    },
+    {
+      "name": "Question wording and type WJIG5IUR-part3.landscape",
+      "passed": true
+    },
+    {
+      "name": "Option text/order/codes WJIG5IUR-part3.landscape",
+      "passed": true
+    },
+    {
+      "name": "Printed Cold code preserved",
+      "passed": true
+    },
+    {
+      "name": "Humidity Weak label preserved",
+      "passed": true
+    },
+    {
+      "name": "Unprinted sensation codes remain null",
+      "passed": true
+    },
+    {
+      "name": "Graphic scale point counts remain unconfirmed",
+      "passed": true
+    },
+    {
+      "name": "No None response fabricated for disease checklist",
+      "passed": true
+    },
+    {
+      "name": "Wind preference environmental and thermal-linked",
+      "passed": true
+    },
+    {
+      "name": "All closed items have alternatives",
+      "passed": true
+    },
+    {
+      "name": "Open fields do not have closed options",
+      "passed": true
+    },
+    {
+      "name": "All questions have primary categories",
+      "passed": true
+    },
+    {
+      "name": "All options have source-code status",
+      "passed": true
+    },
+    {
+      "name": "All Word items have XML block locators",
+      "passed": true
+    },
+    {
+      "name": "All PDF items have region locators",
+      "passed": true
+    },
+    {
+      "name": "No partial database build published",
+      "passed": true
+    },
+    {
+      "name": "Source file hash DLMGBCJP",
+      "passed": true
+    },
+    {
+      "name": "Source file hash XD6VK9K3",
+      "passed": true
+    },
+    {
+      "name": "Source file hash NTXF2JYZ",
+      "passed": true
+    },
+    {
+      "name": "Source file hash BFVKR4WF",
+      "passed": true
+    },
+    {
+      "name": "Source file hash WJIG5IUR",
+      "passed": true
+    }
+  ],
+  "row_counts": {
+    "papers": 5,
+    "questions": 97,
+    "response_options": 296,
+    "question_groups": 9,
+    "evidence": 5,
+    "quality_issues": 15,
+    "categories": 6,
+    "question_categories": 118
+  },
+  "response_type_item_ids": {
+    "open_text": [
+      "DLMGBCJP-header.survey_no",
+      "DLMGBCJP-header.interviewer",
+      "DLMGBCJP-header.location",
+      "DLMGBCJP-4.other",
+      "XD6VK9K3-header.location",
+      "XD6VK9K3-header.residence",
+      "XD6VK9K3-header.hometown",
+      "XD6VK9K3-1.other",
+      "NTXF2JYZ-header.location",
+      "NTXF2JYZ-hometown",
+      "NTXF2JYZ-clothing.other"
+    ],
+    "date": [
+      "DLMGBCJP-header.date",
+      "NTXF2JYZ-header.date",
+      "BFVKR4WF-8.date",
+      "WJIG5IUR-part1.date"
+    ],
+    "time": [
+      "DLMGBCJP-header.time",
+      "XD6VK9K3-header.time",
+      "NTXF2JYZ-header.time",
+      "BFVKR4WF-8.time",
+      "WJIG5IUR-part1.time"
+    ],
+    "binary": [
+      "DLMGBCJP-A",
+      "DLMGBCJP-1",
+      "DLMGBCJP-2",
+      "DLMGBCJP-3",
+      "DLMGBCJP-8",
+      "XD6VK9K3-header.sex",
+      "XD6VK9K3-6",
+      "NTXF2JYZ-header.gender",
+      "BFVKR4WF-3",
+      "WJIG5IUR-part1.gender"
+    ],
+    "single_choice": [
+      "DLMGBCJP-B",
+      "DLMGBCJP-12",
+      "BFVKR4WF-2",
+      "BFVKR4WF-5",
+      "BFVKR4WF-7",
+      "WJIG5IUR-part1.location",
+      "WJIG5IUR-part1.activity"
+    ],
+    "categorical_choice_unspecified": [
+      "DLMGBCJP-4",
+      "XD6VK9K3-2",
+      "NTXF2JYZ-activity",
+      "BFVKR4WF-6"
+    ],
+    "ordinal_scale": [
+      "DLMGBCJP-5",
+      "DLMGBCJP-6",
+      "DLMGBCJP-7",
+      "XD6VK9K3-5.temperature_preference",
+      "XD6VK9K3-5.humidity_preference",
+      "XD6VK9K3-5.wind_preference",
+      "XD6VK9K3-5.solar_preference",
+      "NTXF2JYZ-residence",
+      "NTXF2JYZ-thermal_sensation",
+      "NTXF2JYZ-perception.wind_sensation",
+      "NTXF2JYZ-perception.humidity_sensation",
+      "NTXF2JYZ-perception.solar_sensation",
+      "NTXF2JYZ-preferences.temperature_preference",
+      "NTXF2JYZ-preferences.wind_preference",
+      "NTXF2JYZ-preferences.humidity_preference",
+      "NTXF2JYZ-preferences.solar_preference",
+      "NTXF2JYZ-comfort",
+      "WJIG5IUR-part1.age",
+      "WJIG5IUR-part1.clothing",
+      "WJIG5IUR-part2.sensation",
+      "WJIG5IUR-part2.comfort",
+      "WJIG5IUR-part2.acceptability",
+      "WJIG5IUR-part2.wind_acceptability",
+      "WJIG5IUR-part2.solar_acceptability",
+      "WJIG5IUR-part2.temperature_acceptability",
+      "WJIG5IUR-part2.humidity_acceptability",
+      "WJIG5IUR-part2.temperature_preference",
+      "WJIG5IUR-part2.humidity_preference",
+      "WJIG5IUR-part2.wind_preference",
+      "WJIG5IUR-part2.solar_preference"
+    ],
+    "likert_scale": [
+      "DLMGBCJP-9",
+      "DLMGBCJP-10",
+      "WJIG5IUR-part3.facilities",
+      "WJIG5IUR-part3.landscape"
+    ],
+    "open_numeric": [
+      "DLMGBCJP-11",
+      "DLMGBCJP-13_14.height",
+      "DLMGBCJP-13_14.weight",
+      "XD6VK9K3-header.age",
+      "XD6VK9K3-header.height",
+      "XD6VK9K3-header.weight",
+      "NTXF2JYZ-header.age",
+      "BFVKR4WF-4.weight",
+      "BFVKR4WF-4.height",
+      "BFVKR4WF-4.age",
+      "WJIG5IUR-part1.height",
+      "WJIG5IUR-part1.weight"
+    ],
+    "multiple_choice": [
+      "XD6VK9K3-1",
+      "XD6VK9K3-8.cold",
+      "XD6VK9K3-8.hot",
+      "XD6VK9K3-9",
+      "NTXF2JYZ-clothing"
+    ],
+    "graphic_rating_scale": [
+      "XD6VK9K3-3",
+      "XD6VK9K3-4",
+      "XD6VK9K3-7",
+      "BFVKR4WF-unnumbered.sensation",
+      "BFVKR4WF-1"
+    ]
+  },
+  "independent_human_validation": "pending"
+}

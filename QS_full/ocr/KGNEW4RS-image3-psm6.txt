@@ -1,0 +1,15 @@
+ex Winter Spring/Summer
+GP head:: head::
+Ww) N dl ij OHat O Scarf Oat
+/ Xx Upper Body Upper Body
+OSleeveless Vest 0.06 OSleeveless Vest 0.06
+| 9 OShort-sleeve T-shirt 0.08 OT-shirt 0.06
+N // OLong-sleeve T-shirt 0.25 OShort-sleeve T-shirt 0.08
+ey OLong underwear top 0.20 OLong-sleeve T-shirt 0.25
+a i 2 S) OiSweater 0.28 ODress 0.33
+AT; 8 OJack/Coat 0.48 OJacket/coat 0.36
+‘ Lower Body: Lower Body:
+: q CLong underwear bottoms 0.20 OShorts 0.08
+: } OStraight trousers(thin/thick) 0.24/0.28 OStraight trousers(thin) 0.24
+E t Oskirt 0.23 Oskirt 0.14
+f ( : CLong dress(thick) 0.47

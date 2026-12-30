@@ -1,0 +1,9 @@
+{
+  "python": "3.12.13",
+  "pymupdf": "1.28.2",
+  "tesseract": "tesseract 5.5.5",
+  "elapsed_seconds": 7.84,
+  "paper_count": 5,
+  "pdf_pages": 4,
+  "sample_design": "Purposive five-paper workflow test with image figures, a tiled raster matrix form, a table-form instrument and a Word supplement"
+}

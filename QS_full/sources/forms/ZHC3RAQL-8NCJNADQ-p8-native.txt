@@ -1,0 +1,48 @@
+76                                                                                                                      Int J Biometeorol (2007) 52:69–84
+
+
+Table 5 The questionnaire (part 2)
+
+
+
+
+
+Questions concerning the perception of the meteorological conditions and of the overall comfort
+
+
+parameters depend upon others—for example, the assess-    metabolic heat production (H=80 W m2). The assumption
+ment of air temperature depends on how solar radiation and    of constant values of clo and H makes it possible to isolate
+wind  force  are perceived—and  that,  therefore, human    the  analysis  of  the atmospheric environment from  the
+beings have a limited  ability to separately perceive the    influence of personal variables. PET values were computed
+various meteorological elements.                            using Rayman  software (Matzarakis  et  al. 2007). The
+   Other  questions sought  to determine which weather    application of PET in the context of Lisbon’s climate is
+parameter was  perceived  as most  unpleasant by  the    discussed in detail in Andrade and Alcoforado (2007).
+respondents (Table 5, question 20) and how they would
+change the weather conditions in order to increase the level
+of comfort (Table 5, question 22). These questions were    Results and discussion
+introduced because “perception” and “preference” have
+different meanings; the latter reflects the desire for ideal   91 interviews were carried out during the two field surveys,
+conditions, while the former reveals what people feel at the    corresponding to about 10% of the total number of people
+moment, compared to the normal conditions for that time of
+the year (Stathopoulos et al. 2004).
+
+                                                                                                           Personal
+Data analysis
+                                                                                                                            parameters(3):
+                                                                                                                              - clothing   -time spent
+The answers to the questionnaire were analysed assuming                                               - age          in the place
+the possibility of a relationship between three groups of                                               - gender     - health condition
+parameters (Fig. 5): (1) the personal characteristics of the                 General                 - activity     - reasons to be
+interviewees; (2) the perception of comfort revealed by the                    conditions(1)               - position     in the place
+interviewees;  (3)  the atmospheric parameters measured                                                              - others
+                                                                                     Taduring the interview. The main focus was the relationship                        declaredbetween the recorded atmospheric conditions and the level                                                  interviewees      HR
+of comfort stated by the individuals. In order to analyse this             the                             Measured                                                                                                                                                                                                              Comfort                                                                                                                                                                                                                                                                                                                                   Individual parameters(2)  K                     parameters                                                             byrelationship, the ANOVA procedure was applied (Wilks
+1995). The thermal influence, resulting from the combina-                  v                            Ta
+tion of the various atmospheric parameters, was analysed                               HR
+                                                                  Kusing the PET (Mayer and Höppe 1987; Höppe 1999;
+                                                                                                v
+Matzarakis et al. 1999), a thermo-physiological index based
+                                                                                                                                                   Tmrt
+on the model of the energy balance of the human body,
+including  all  the  relevant atmospheric  variables and        (1) Question 21 (2) Question 19,20 and 22 (3) Questions 1 to 18
+assuming constant levels of both clothing (0.9 clo) and     Fig. 5  Relationships between parameters influencing climatic comfort

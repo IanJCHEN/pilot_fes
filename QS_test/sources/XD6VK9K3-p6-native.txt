@@ -1,0 +1,25 @@
+X. Ma, Y. Tian, M. Du et al.                                                                                                           Science of the Total Environment 768 (2021) 144985
+
+
+
+
+
+                                                     Fig. 4. Thermal comfort questionnaire (English translation from the original Chinese).
+
+
+
+                                                                                         3.1.5. Physical variables and TSV
+                                                                                           Ta, RH, Va, Tg, clothing insulation and activity intensity are impor-
+Table 4                                                                tant factors affecting residents' OTC (Liu et al., 2016; Jiao et al.,
+Respondent distributions during trials.
+                                                               2017a; Niu et al., 2020). Since TSV is an ordinal variable, Spearman
+  Space    Winter                      Summer                          correlation was used to analyze correlations between respondents'
+           2020.1.2    2020.1.3    2020.1.4    2020.7.4    2020.7.5    2020.7.6      TSV, meteorological parameters as well as clothing insulation and
+                                                                 metabolic rates during summer and winter. Results showed that Tg  EP      34        74        96        109       192       125
+  ES      21        35        66        77        89        88          (R2win = 0.124⁎⁎, R2sum = 0.359⁎⁎) and Ta (R2win = 0.095⁎, R2sum =
+ PG      22        29        24        52        63        55          0.278⁎⁎) were the primary factors that inﬂuenced the elderly's
+ WS     18        19        33        27        29        40          thermal sensation (Table 7). While Va was the least important factor.
+  Total    95        157       219       265       373       308          In winter, the difference between respondents' clothing insulation,
+
+
+                                                                       6

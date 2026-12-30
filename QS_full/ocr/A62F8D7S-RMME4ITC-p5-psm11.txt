@@ -1,0 +1,349 @@
+Sustainability 2024, 16, 3628
+
+5 of 17
+
+cludes the measurement of body temperature, human core temperature, heart rate, blood
+
+pressure and other parameters; according to [24], human thermal comfort is significantly
+
+correlated with body temperature, heart rate and other parameters. During our experi-
+
+ment, information about physiological parameters such as body temperature and heart
+
+rate was collected, according to which the thermal comfort of the subjects was investigated.
+
+A smartwatch (HONOR Magic Watch 2, Honor, Shenzhen, China) was used to measure
+
+the subjects’ heart rate [32,33], and an iButton temperature logger (DS1922L, iButtonLink
+
+LLC, Whihewater, WI, USA) was used to measure their skin temperature [34]. The mean
+
+skin temperature (MST) was based on the temperatures of five parts of the human body,
+
+including the forehead, forehead, upper arms, lower back, and thighs, and was calculated
+
+using the formula proposed by Ruth Nielsen [35]:
+
+Tsk = 0.15T forehead + 9-19T chest + 0.10T upper arm + 0.19Thow back + 0.37T
+
+upper leg
+
+(1)
+
+2.2.2. Questionnaire Surveys
+
+A questionnaire was designed to collect the subject’s name, age, gender, height,
+
+weight, and other information. Additionally, it collected information regarding thermal
+
+sensation and thermal comfort to reflect the volunteers’ subjective evaluation of the thermal
+
+environment, as shown in Table 1.
+
+Table 1. Questions in the questionnaire survey in this study.
+
+Question 1
+
+Grading your hot and cold sensations from left to right on a scale, based on how you feel at the moment, draw a
+
+horizontal line with a red pen on the corresponding scale.
+
+Very cold
+
+Cold
+
+Cool
+
+Slightly cool
+
+Neutral Slightly warm
+
+Warm
+
+Hot
+
+Very hot
+
+L
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+J
+
+i
+
+LU
+
+9
+
+-4
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+ya
+
+3
+
+4
+
+Question 2
+
+Please tick the scale to indicate how you feel at the moment.
+
+Comfortable
+
+Uncomfortable
+
+Unbearable
+
+Slightly uncomfortable
+
+Very uncomfortable
+
+L
+
+l
+
+i
+
+1
+
+i
+
+|
+
+i
+
+1
+
+l
+
+1
+
+it
+
+1
+
+l
+
+1
+
+l
+
+i
+
+l
+
+i
+
+l
+
+i
+
+J
+
+t
+
+LJ
+
+i
+
+Ly
+
+1
+
+0
+
++1
+
++7
+
+-
+
++3
+
++4
+
+2.3. Experiment Content and Procedure
+
+2.3.1. Characteristics of the Volunteers
+
+The experiment recruited 36 volunteers, as shown in Table 2. To minimize the effect
+
+of long-term thermal history on heat perception, the volunteers had all lived in the area
+
+for at least two years to ensure that they were acclimatized to this climate [36-38]. Due
+
+to the fact that young people are more sensitive to thermal environments compared to
+
+middle-aged and elderly individuals [39,40], the volunteers selected for this experiment
+
+were physically healthy college students with no cardiovascular diseases. They were all
+
+required to wear typical summer workwear. According to ASHRAE 55 [30] calculations,
+
+the volunteers’ clothing insulation value was determined to be 0.31 clo.
+
+Table 2. Basic information about the volunteers.
+
+Gender
+
+Count
+
+Age
+
+Height (cm)
+
+Weight (kg)
+
+BMI (kg/m?)
+
+Avg
+
+Max
+
+Min
+
+Avg
+
+Max
+
+Min
+
+Avg
+
+Max
+
+Min
+
+Male
+
+30
+
+22-27
+
+177.3
+
+185
+
+170
+
+76.3
+
+100
+
+63
+
+24.1
+
+29.2
+
+21.0
+
+Female
+
+6
+
+22-27
+
+164.3
+
+166
+
+163
+
+50.6
+
+53
+
+47
+
+18.5
+
+19.9
+
+17.1

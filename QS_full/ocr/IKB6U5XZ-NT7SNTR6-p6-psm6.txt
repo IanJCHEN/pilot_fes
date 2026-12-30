@@ -1,0 +1,59 @@
+www.nature.com/scientificreports/
+
+What is your current thermal perception (TSV)?
+
+-3Very Cold; -2 Cool; -1 Slightly cool; 0 Neutral; 1 Slightly warm; 2 Warm; 3 Hot; 4 Vary hot
+
+3 - 2 1 0) 1 2 3
+
+1. How is your current humidity perception (HSV)?
+
+-3 Very dry; -2 dry; -1 Slightly dry; 0 Not Dry or wet;1 Slightly wet; 2 wet; 3 Very wet
+-3 -2 -1 0 1 2 3
+
+2. What is your current wind perception (WSV)?
+
+(e) 1 2 3
+
+0 No wind; | The Breeze; 2 The wind; 3 Strong wind
+
+3. What is your current overall comfort perception (OCV)?
+
+-3 Very Uncomfortable; -2 Uncomfortable; -1 Slightly Uncomfortable; 0 Neutral
+
+1 Slightly Comfortable; 2 Comfortable; 3 Very Comfortable
+
+4. What are you wearing currently?
+
+0.3 clo, Short trousers and short (T-)shirt/skirt; 0.5 clo, Long trousers and short (T-)shirt;
+
+0.8 clo, Long trousers and thin coat; 1.0 clo, Long trousers and thick coat;
+
+5. Please tell your gender.
+
+M/F
+
+6. Please tell your body conditions and age
+
+Weight : Height: age:
+
+7. What was your activity condition 10 minutes ago?
+
+1.0 Steady sitting; 1.4 Steady standing; 2.2 Slightly walking;
+
+3.0 Fast walking; 8.0 Running / Strong sports
+
+8. | What is your current location?
+
+Al A2 A3 A4 AS A6 A7 A8 ; B1 B2 B3 B4 BS B6 B7 B8
+
+9. What is the current time?
+
+dd mm vy
+Table 4. Questionnaire survey.
+1669 questionnaire sheets were obtained from the 16 points, and 1617 of them were valid supporting the analyses,
+with a validation rate of 96.9% (a few incomplete sheets were excluded, Table 5). All participants completed the
+questionnaire voluntarily and anonymously. There was no illegal harm to the participating subjects. It was also
+confirmed that informed consent has been obtained from all subjects and/or their legal guardians. The whole
+questionnaire was ethically approved by Southwest University of Science and Technology. Meanwhile, all meth-
+ods via in this study were performed in accordance with relevant guidelines and regulations of this journal. The

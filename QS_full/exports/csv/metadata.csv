@@ -1,0 +1,11 @@
+﻿key,value
+schema_version,2.0.0
+source_collection,7_1_1_QS_ai
+collection_key,HD8X8FPZ
+record_unit,"One root paper with linked instruments, atomic fields, options and study context."
+extraction_method,Local OCR/XML-assisted assistant transcription and source-specific methods review.
+review_status,Assistant draft pending independent source verification.
+wording_policy,text_transcribed may contain normalized field labels. Consult wording_status and source images.
+date_policy,Publication date is separate. Calendar bounds preserve day/month/year precision and intermittent sampling.
+curated_sha256,45d2c3139e73c248be379605140f64253c817fbca691adc44608f0fbbbcf021b
+source_manifest_sha256,dc8dd77a443c9b8855693e0c932cc83c2b7565768e7a139100661745c0ff20f5

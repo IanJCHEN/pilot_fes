@@ -1,0 +1,145 @@
+D. Lai et al. / Energy and Buildings 151 (2017) 476-486
+
+479
+
+Outdoor Thermal Comfort Questionnaire
+
+School of Mechanical Engineering, Purdue University
+
+Date:
+
+Age:
+
+Gender:
+
+Height: (m)
+
+Weight: (kg)
+
+Please circle the clothes you wear:
+
+Hat: thick/thin/none:
+
+Dress shirt: long-sleeved/short-sleeved/none
+
+Sweaters: thick/thin/none
+
+Hoodie: thick/thin/none
+
+Jacket: insulated/thick/thin/none
+
+Trousers: sweatpants/jeans thick/jeans thin/shorts
+
+Socks: ankle length/calf length/knee length/none
+
+Shoes: boots/basics/slippers
+
+Please indicate other clothes if not included above:
+
+Color of your jacket and trousers:
+
+Thermal sensation can be described as follows:
+
+Cold
+
+Cool
+
+Slightly Cool
+
+Neutral | Slightly Warm | Warm
+
+Hot
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+Please indicate your thermal sensation every 10 minutes indoors and every 5 minutes
+
+outdoors. It can be continuous, such as 0.7 or -2.3.
+
+Fig. 3. Questionnaire used in this study.
+
+Atmospheric
+
+long-wave
+
+Solar short-wave
+
+adiation
+
+radiation
+
+4
+
+(direct and diffuse)
+
+—
+
+CY
+
+—
+
+|
+
++ es Respiration
+
+my panne
+
+Evaporation
+
+—
+
+‘dl
+
+He at\
+
+Wy
+
+Solid surface \
+
+if
+
+y
+
+Convection
+
+—
+
+long-wave
+
+_
+
+Fee!
+
+radiation
+
+in
+
+{mm
+
+i.
+
+x
+
+Fig. 4. Heat transfer between a human body and the outdoor environment.
+
+the sky and from solid surfaces such as building fagades and the
+
+The rate of short-wave radiative heat gain Rs is the summation
+
+ground.
+
+of the direct solar radiative heat gain (Rg;,) and the diffuse solar
+
+radiative heat gain (Rgir ). They are calculated as:

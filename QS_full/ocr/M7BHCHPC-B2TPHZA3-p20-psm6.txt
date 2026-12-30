@@ -1,0 +1,101 @@
+Y. Wang et al. Energy & Buildings 331 (2025) 115393
+Appendix A
+Nanxun Ancient Town Outdoor Thermal Comfort Questionnaire (Winter Edition).
+
+I. Basic Information and Behavioral Habits
+
+1. Gender: A. Male B. Female
+
+2. Age: A. 18 years old and below B. 19-35 years old C. 36-60 years old D. 60 years old and above
+
+3. Identity: A. Local resident (within 5 years, more than 5 years) B. Tourist
+
+4. Clothing when receiving the questionnaire:
+
+Upper Garment Long-sleeved Shirt Cotton/Knitwear Sweater Thick Coat Cotton Padded Jacket Down Jacket
+
+Lower Garment Long Skirt Capri Pants Long Pants Cotton Pants
+
+Headwear Sun Hat Sun Umbrella Knitted Hat Cotton Hat
+
+Footwear Sports Shoes Canvas Shoes Sneakers Leather Shoes Cotton Shoes Snow Boots
+
+5. Spatial situation of the location at the time of the survey: A. Street B. Alley C. Riverside
+
+6. Greenery situation of the location at the time of the survey (multiple choices): A. Under Deciduous Trees B. Next to Shrubs C. Next to Lawns D. No Greenery
+
+7. Building shading situation of the location at the time of the survey: A. No shading B. Open-air Style C. Veranda Style D. Arcade Style E. Eaves Style
+
+8. Water body situation of the location at the time of the survey: A. With water body (within 1 m, about 3 m away) B. Without water body
+
+9. Direction of the water body at the location at the time of the survey: A. East B. South C. West D. North E. Below
+
+10. The physical activity before the test is:
+
+Sedentary sitting Sitting with minimal Stationary Standing with minimal _Intense exercise Slow walking Fast walking
+
+activity standing activity
+
+II. Subjective Comfort Situation
+
+1. thermal sensation
+
+Hot (+3) Warm (+2) Slightly warm Neutral (0) Slightly cool (—1) Cool (—2) Very cold (—3)
+
+GD
+2. moisture sensation
+Very humid (+3) Humid Slightly humid Neutral Slightly dry (—1) Dry Very dry
+4-1) as TT
+(+2) 0 (-2) (-3)
+3. perception of air velocity
+Very Strong (+3) Strong Slightly Strong Neutral Slightly Weak Quite Weak (—2) Very Weak
+rr Co rs Cor | TT
+(42) +1) 0 (-1) (-3)
+4. Sunlight intensity
+Very Strong (+3) Strong (+2) Slightly Strong Neutral (0) Slightly Weak Quite Weak (—2) Very Weak (—3)
+(41) (-1)
+5. Thermal comfort
+Extremely Relatively Comfortable  Comfortable(+1) Neutral (0) Uncomfortable Relatively Extremely
+Comfortable (+3) (42) (-1) Uncomfortable (—2) Uncomfortable (—3)
+
+Questionnaire distributors record real-time information during the surveys:
+
+Date: Time: Location:
+
+Air temperature: Relative Humidity: Air velocity: Black Globe Temperature:___
+
+Data availability [7] J. Han, A. Chong, J. Lim, et al., Microclimate spatio-temporal prediction using deep
+learning and land use data, Build. Environ. 253 (2024) 111358, https://doi.org/
+. . 10.1016/j.buildenv.2024.111358.
+Data will be made available on request. [8] H.Y. Zang, C.M. Hsieh, Y. Cang, et al., Microclimate adaptability analysis of
+waterfront traditional villages: a case study of Mingyuewan Village in Suzhou,
+References J. Water Clim. Change 14 (9) (2023) 3329-3344, https://doi.org/10.2166/
+wec.2023.415.
+. . : . . [9] M. Santamouris, Cooling the cities—a review of reflective and green roof mitigation
+
+[1] J. Rodriguez-Algeciras, et al., Influence of aspect ratio and orientation on large technologies to fight heat island and improve comfort in urban environments, Sol.
+courtyard thermal conditions in the historical centered of Camagiiey-Cuba, Renew. Energy 103 (2014) 682-703, https: //doi.org/10.1016/j.solener.2012.07.003.
+Energy 125 (2018), https:// doi.org/ 10.1016/j.renene.2018.01.082. . [10] S. Shooshtarian, C.K.C. Lam, I. Kenawy, Outdoor thermal comfort assessment: a
+
+[2] A.L. Pisello, V.L. Castaldo, C. Piselli, et al., Microclimate mitigation for reducing review on thermal comfort research in Australia, Build. Environ. 177 (2020)
+summer overheating in historic district. ISES EuroSun Conference, 2016. 106917, https: //doi.org/10.1016/j.buildenv.2020.106917.
+
+[3] W. Ghaffour, M.N. Ouissi, M.A.V. Dabat, Analysis of urban thermal environments [11] W. Triyuly, S. Triyadi, S. Wonorahardjo, Synergising the thermal behaviour of
+based on the perception and simulation of the microclimate in the historic city of water bodies within thermal environment of wetland settlements, Int. J. Energy
+Tlemcen, Smart Sustain. Built Environ. 2 (2021) 10, https://doi.org/10.1108/ Environ. Eng. 12 (1) (2021) 55-68, https://doi.org/10.1007/s40095-020-00355-z.
+SASBE-12-2019-0166. [12] J. Anders, S. Schubert, T. Sauter, et al., Modelling the impact of an urban
+
+[4] G. Li, N. He, C. Zhan, Evaluation of tree shade effectiveness and its renewal strategy development project on microclimate and outdoor thermal comfort in a mid-
+in typical historic districts: a case study in Harbin, China, Environ. Plann. b: Urban latitude city, Energ. Build. 296 (2023) 113324, https://doi.org/10.1016/j.
+
+Anal. City Sci. 49 (3) (2022) 898-914, https://doi.org/10.1177/ enbuild.2023.113324.
+2399808321 1029653, . : : [13] S.Y. Chan, C.K. Chau, T.M. Leung, On the study of thermal comfort and perceptions
+
+[5] D. Camuffo, Microclimate for Cultural Heritage: Conservation, Restoration, and of environmental features in urban parks: a structural equation modeling
+Maintenance of Indoor and Outdoor Monuments, 2013. approach, Build. Environ. 122 (2017) 171-183, https://doi.org/10.1016/j.
+
+[6] Y. Li, M. Yang, H. Bai, et al., A novel outdoor thermal comfort simulation model for buildenv.2017.06.014.
+heritage environments (OTC-SM-HE): verify the effectiveness in Gulangyu, China, [14] L. Liu, J. Wu, Z. Liang, et al., Spatio-temporal analysis of local thermal
+Build. Environ. 242 (8) (2023), https://doi.org/10.1016/j.buildenv.2023.110568, environment in waterfront blocks along the both sides of pearl river in Guangzhou,
+
+20

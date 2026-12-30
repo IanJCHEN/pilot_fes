@@ -1,0 +1,315 @@
+R. Xia et al.
+
+Urban Climate 61 (2025) 102428
+
+(vee
+
+=
+
+a
+
+)
+
+~~
+
+a
+
+(a)Thermocouple recorder
+
+Aa
+
+(d)Total radiation sensor
+
+UX100-014M
+
+{C
+
+aC
+
+Uj
+
+72
+
+S-LIB-M003
+
+—— A=
+
+C
+
+Fy
+
+(b)T-type thermocouple
+
+TC6-T
+
+MC
+
+MC
+
+i=)
+
+Or
+
+AL CC
+
+7
+
+a
+
+(e)Wind speed and direction sensor
+
+Ya
+
+ah
+
+S-WCF-M!
+
+LAr
+
+i<)
+
+Saran}
+
+ee)
+
+ee
+
+Li fe
+
+ce
+
+as
+
+a
+
+€
+
+(c)Air temperature and humidity sensor
+
+eS
+
+a
+
+S-THC-M002
+
+4 C-
+
+ee)
+
+(Cig
+
+€
+
+Vg
+
+(frecorder
+
+H21-USB
+
+(a) Mobile Weather Station
+
+¥
+
+-
+
+Q
+
+4
+
+<
+
+MA ce
+
+’
+
+‘:
+
+=!
+
+<a we
+
+ae
+
+a
+
+TYN
+
+os
+
+(b) Setup of Mobile Weather Station on Site
+
+Fig. 4. Mobile Weather Station & Setup on Site.
+
+Table 2
+
+Questionnaire votes.
+
+Votes
+
+Gender
+
+Age
+
+Activity in last 10
+
+Thermal comfort
+
+Thermal
+
+More shading/Cooling facilities
+
+Shading facilities
+
+mins
+
+sensation
+
+required?
+
+prefer
+
+-4
+
+/
+
+uncomfortable
+
+much cool
+
+/
+
+/
+
+—3
+
+/
+
+/
+
+cool
+
+/
+
+/
+
+—2
+
+/
+
+slightly
+
+slightly cool
+
+/
+
+/
+
+uncomfortable
+
+0
+
+/
+
+neutral
+
+neutral
+
+/
+
++2
+
+/
+
+/
+
+/
+
+slightly comfortable
+
+slightly warm
+
+/
+
++3
+
+/
+
+/
+
+/
+
+/
+
+warm
+
+/
+
++4
+
+/
+
+/
+
+/
+
+comfortable
+
+much warm
+
+/
+
+male
+
+<17
+
+sitting
+
+yes
+
+plants
+
+female
+
+18-40
+
+standing
+
+no
+
+shade structures
+
+/
+
+41-65
+
+walking
+
+/
+
+/
+
+>65
+
+/
+
+running
+
+/
+
+/
+
+other
+
+/
+
+In the present study, the Universal Thermal Climate Index (UTCI) is employed as the primary metric for evaluating outdoor thermal
+
+comfort. The UTCI is defined as the air temperature under reference conditions that elicits the same heat balance between the core and
+
+skin temperatures as experienced in the actual environment (UTCI official website, http://www.UTCL.org/). This study’s selection of
+
+the UTCI is underpinned by a detailed comparative analysis with other widely used indices. There are already some studies further
+
+validate UTCI’s efficacy in capturing TCV variations: (1) By combining the thermal comfort indices Physiological Equivalent Tem-
+
+perature (PET) and Universal Thermal Climate Index (UTCD, an analysis of the factory environment was conducted (He et al., 2023).

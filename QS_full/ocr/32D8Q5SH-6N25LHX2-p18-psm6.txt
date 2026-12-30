@@ -1,0 +1,70 @@
+S. Wang et al. Building and Environment 271 (2025) 112652
+stages, resulting in different requirements for playground designs. Given Acknowledgments
+that the impact of age on children’s thermal sensation and the accept-
+able Ta range has been clarified in this study, urban designers can adjust This paper is supported by the Guangzhou Science and Technology
+the landscape design to optimize microclimate targeting for children of Plan Project (202201011084), Beijing Postdoctoral Research Founda-
+different age stages. Landscape design toolkits that can improve mi- tion (2023-zz-143) and the Beijing Key Laboratory of Green Building
+croclimates include the addition of shading devices, which increase the and Energy-Efficiency Technology Open Foundation.
+albedo of the ground surface, as well as the possibility of planting more
+trees. For example, a shaded zone achieves 90 % solar radiation Appendix
+reduction, that is, approximately 8.2 °C of PET and 5.3 °C of UTCI [42].
+This study has two main limitations. First, various microclimate Children’s outdoor thermal environment comfort questionnaire
+conditions were selected on different days, from summer to winter, to To all our dear children and parents:
+ensure the diversity of the test scenarios. However, owing to the Hello! Children are the sun at seven or eight o’clock in the morning
+schedule of universities, data in August and February, when the uni- and the future hope of our country. In order to better focus on children’s
+versity was shut down for vacation, failed to be collected, which resulted physical health during outdoor activities and to study the current situ-
+in an uneven data sample distribution in Ta. Second, the prediction ation of children’s comfort in the thermal environment of outdoor
+models for TSV and TCV were built using binary logistic regression with spaces, we are conducting this questionnaire survey. This questionnaire
+outputs of 1 and 0; scores other than 0 were simplified to 1 rather than does not involve personally identifiable information and will only be
+kept at their original value. This limits the universal application of the used for data research and analysis for this project, with a view to
+derived TSV and TCV prediction models. Collecting more data samples suggesting improvements for children’s growing environment.
+and applying multiple logistic regression models or machine learning We appreciate you taking the time to fill out this questionnaire for
+algorithms to build TSV and TCV models are suggested for future work the healthy development of our children!
+to cover more weather scenarios and enrich the universal applicability Guardian to fill out the section:
+of TSV and TCV prediction models.
+1. Is your child a boy or a girl: Boy Q Girl
+5. Conclusions 2. How old is your child (years):
+3. What is your child’s height (cm):
+This study examined the impact of age on children’s outdoor thermal 4. How much does your child weigh (kg):
+sensation in hot and humid climates. Using data collected through field 5. How long have you been here with your child: <15 mins T] >15 mins
+research, the impact of age on children’s outdoor thermal sensation was Oo
+evaluated qualitatively and quantitatively using correlation analysis, 6. How your child is dressed:
+quadratic equation fitting, and logistic regression. The findings are
+summarized as follows. Tops: short-sleeved t-shirts, long-sleeved t-shirts, long-sleeved shirts,
+Age affects children’s outdoor thermal sensation. Younger children fall clothes, sweaters, outerwear (thin, thick)
+are more sensitive and less adaptable to high and low temperatures than Underwear: long outer pants, fall pants, short outer pants or skirts
+younger children. The acceptable Ta range notably reduces as children Children were guided by the experimenter to fill in the sections:
+become younger. The acceptable Ta range in warm weather expands
+with age increasing from 26 ~31 °C to 26~34 °C. Similar trends were 1. How do you feel now (thermal sensation vote):
+found in cooler weather with a Ta acceptable range from 16~22 °C to Divided into 5 levels: cold(—2)Q] cool(—1)L] medium(0)L slightly
+11~23 °C. Children’s outdoor dissatisfaction can be accurately pre- hot(1) hot(2) O
+dicted using age and Ta as inputs. Thermal sensation and comfort votes 2. Are you comfortable now with (thermal comfort vote):
+can be accurately predicted using Ta, relative humidity, age, metabolic
+rate, weight, and thermal resistance of clothing as inputs. Among the ComfortableL] Slightly uncomfortableL] Uncomfortable] Extremely
+aforementioned inputs, age, Ta, and metabolic rate are essential. uncomfortable]
+These findings provide useful references for outdoor microclimate Experimenters fill out the section:
+research and design and temperature alerts delivered to children of 1. Time:
+different age stages to ensure their health during outdoor activities. 2. The child’s ongoing activities:
+Future studies should include more data samples to cover more seasonal 3. The thermal resistance of the children’s clothing is:
+scenarios and apply advanced algorithms to fit children’s outdoor
+thermal sensation prediction models. Data availability
+CRediT authorship contribution statement Data will be made available on request.
+Shanshan Wang: Writing — original draft, Visualization, Validation, References
+Software, Methodology, Investigation, Data curation, Conceptualiza-
+tion. Lan Wang: Writing -— original draft, Visualization, Validation, [1] G. Bento, G. Dias, The importance of outdoor play for young children’s healthy
+a . te . development, Porto biomedical j. 2 (5) (2017) 157-160.
+Supervision, Software, Resources, Project administration, Methodology, [2] E. Kikas, The development of word definitions in children, J. Russian & East
+Investigation, Funding acquisition, Formal analysis, Data curation, European Psychol. 31 (2) (1993) 40-54.
+Conceptualization. Haoru Wu: Software, Data curation. Xiquan Chen: [3] T. BROWN, M. BERAN, Developmental stages of children. Ergonomics For
+Software, Data curation. Wenwen Xu: Software, Data curation. Tianyu Children, CRC P ress 2007, pp. 29-54. . .
+[4] J.K. Vanos, Children’s health and vulnerability in outdoor microclimates: a
+Xi: Supervision, Methodology, Conceptualization. comprehensive review, Environ Int 76 (2015) 1-15.
+[5] N. Wallenberg, F. Lindberg, S. Thorsson, J. Jungmalm, A. Froberg, A. Raustorp,
+Declaration of compe ting interest Dz. Rayner, The effects of warm weather on children’s outdoor heat stress and
+physical activity in a preschool yard in Gothenburg, Sweden, Int J Biometeorol 67
+(12) (2023) 1927-1940.
+The authors declare that they have no known competing financial [6] S.E. Berger, M.R. Ordway, E. Schoneveld, M. Lucchini, S. Thakur, T. Anders,
+: : : : L. Natale, N. Barnett, The impact of extreme summer temperatures in the United
+interests or personal relationships that could have appeared to influence
+the work reported in this paper.
+18

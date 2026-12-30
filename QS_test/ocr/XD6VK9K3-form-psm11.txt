@@ -1,0 +1,197 @@
+Outdoor thermal comfort questionnaire for the elderly
+
+Location:
+
+Time:
+
+Hometown:
+
+Length of time living locally:
+
+Biological sex: 0 Male
+
+O Female
+
+Age:
+
+Height:
+
+Weight:
+
+1. Please tick the clothing combination you are wearing at this moment:
+
+Upper Body: OSleeveless Vest
+
+T-shirt: (CShort-sleeve T-shirt
+
+OLong-sleeve T-shirt )
+
+DJacket/Coat
+
+Lower Body: OShorts
+
+OStraight trousers(thin)
+
+Skirts: (Short skirts Long skirts)
+
+Dress: (OShort-sleeve dress
+
+OLong-sleeve dress)
+
+Feet: Socks
+
+O Shoes
+
+OoBoots
+
+Others: DHat
+
+If you wear other clothes, please specify:
+
+2. Your major activities in the past 20 min:
+
+(1) Jogging, fast running, ball sports, etc.
+
+(2) Square dancing, brisk walking, using fitness equipment, cycling, etc.
+
+(3) Walking, tai chi, dancing, fishing, singing, etc.
+
+(4) Standing
+
+(5) Siting
+
+3. Please describe your current thermal sensation: (Voting instructions: Please vote according to your
+
+actual feeling at this moment, and mark on the corresponding scale, as shown in the figure below.)
+
+Cold
+
+Cool
+
+Neutral
+
+Hot
+
+Slightly cool
+
+Slightly warm Warm
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+4. Please describe your thermal comfort level: (Voting instructions: Please vote according to your
+
+actual feeling at this moment, and mark on the corresponding scale, as shown in the figure below.)
+
+Discomfort
+
+Neutral
+
+Comfort
+
+-1
+
+0
+
+1
+
+5. How would you prefer the following meteorological parameters to be?
+
+Warmer ( )
+
+Cooler ( )
+
+Air Temperature
+
+No change ( )
+
+Relative Humidity
+
+More humid ( )
+
+No change ( )
+
+Less humid ( )
+
+Wind Speed
+
+More air movement ( )
+
+No change ( )
+
+Less air movement ( )
+
+Solar Radiation
+
+More sun ( )
+
+No change ( )
+
+More shade ( )
+
+6. Please describe your acceptable level for current thermal environment:
+
+Unacceptable
+
+Acceptable
+
+O
+
+O
+
+7. How do you feel satisfied with the current space? (Voting instructions: Please vote according to
+
+your actual feeling at this moment, and mark on the corresponding scale, as shown in the figure below.)
+
+Dissatisfied
+
+Moderate
+
+Satisfied
+
+-1
+
+0
+
+1
+
+8. In the current season, when you feel cold/hot outdoors, without returning indoors, you will:
+
+Cold: O) Moving to sunshine
+
+O) Adding clothing
+
+O Taking exercise
+
+O Drinking hot water
+
+Hot: 0 Moving to tree shade
+
+O Moving to building shade
+
+UO Removing clothing
+
+O Opening an umbrella
+
+O Wearing hat
+
+UO Drinking water
+
+9. Do you suffering from one or more of the following diseases:
+
+1) Diabetes
+
+2) Cardiovascular diseases (hypertension, hyperlipidemia, coronary heart disease, heart disease, etc.)
+
+3) Respiratory diseases (asthma, cough, bronchitis, breathing difficulties, etc.)

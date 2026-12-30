@@ -1,0 +1,45 @@
+Buildings 2024, 14, 3036 16 of 19
+Appendix A
+Questionnaire
+1. What are your sensations for the current thermal feeling?
+Q1: Temperature sensation: Cool J—2 O—1 00 011 F2 Hot
+Q2: Humidity sensation: Dry J—2 D—1 000 01 02 Humid
+Q3: Breeze sensation: Breezy L1—2 LJ—1 U0 U1 (22 Breezeless
+2. How comfortable are you feeling at the present moment?
+Q4: Comfort: Uncomfortable J—2 O—1 00 11 012 Comfortable
+Q5: Sweatless: Sweating J—2 O—1 00 O11 O22 Without Sweat
+3. To what extent does your demand for current thermal regulation?
+Q6: Demand for cooling: Week —2 L—1 H0 011 (22 Strong
+Q7: Demand for dehumidify: Week D—2 H—1 010 011 (22 Strong
+Q8: Demand for breeze: Week —2 H—1 00 11 222 Strong
+Gender:
+C]Male LiFemale
+Questionnaire Location:
+longitude latitude
+Thermal sensation | Comfort Demand Intensity Thermal sensation | Comfort Demand Intensity
+a |
+Likertscale Ql Q2 Q3 Q4 Q5 Q6 Q7_= Q8 Ql Q2 Q3 Q4 Q5 Q6 Q7_ Q8
+Level 5 2.5%) 3.9% 2.9%] 2.1%
+Level 3
+Lee? 1% 63% 52 AR 5 95 25% | 62% 5 ROR 5 71%
+Level 1 | 6.3% 7.4% 7.4% 4.9% 4.2% 7.4% | 8.7% 9.5% 9.5% 3.7% 7.5% 5.4%
+(a) Statistics in the male population (b) Statistics in the female population
+Figure A1. Statistics on the questionnaire scores.
+Table Al. Matrix of the principal components.
+Latent Observation Male Female
+Variables Variables PC1 PC2 PC3 PC4 PCS PCI PC2 PC3 PC4 PCS
+Th 1 Temperature sensation 0.841 0.780
+enma Humid sensation 0.778 0.820
+sensation Breeze sensation 0.728 0.734
+Thermal Comfort 0.752 0.701
+comfort Sweatless 0.806 0.862
+Demand for Cooling demand 0.827 0.847
+current reculation Dehumidify demand 0.810 0.767
+8 Breeze demand 0.742 0.804
+Lawn within 20 m 0.843 0.826
+Lawn Lawn within 40 m 0.913 0.900
+Lawn within 60 m 0.914 0.874
+Tree within 20 m 0.672 0.643
+Tree canopy Tree within 40 m 0.854 0.862
+Tree within 60 m 0.838 0.864
+Note: PC is short for principal component.

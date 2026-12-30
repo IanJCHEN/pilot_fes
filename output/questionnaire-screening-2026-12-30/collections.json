@@ -1,0 +1,1606 @@
+[
+  {
+    "key": "IHS22NMG",
+    "version": 0,
+    "name": "0_publication_CDRL",
+    "parentCollection": false,
+    "numItems": 5
+  },
+  {
+    "key": "PHJLJAAJ",
+    "version": 0,
+    "name": "0_research_methods",
+    "parentCollection": false,
+    "numItems": 14,
+    "numCollections": 1
+  },
+  {
+    "key": "4UEN4AWH",
+    "version": 3591,
+    "name": "survey",
+    "parentCollection": "PHJLJAAJ",
+    "numItems": 2
+  },
+  {
+    "key": "EYGFEI7J",
+    "version": 0,
+    "name": "1_SocioEcon_OTC",
+    "parentCollection": false,
+    "numItems": 2,
+    "numCollections": 2
+  },
+  {
+    "key": "PKL8FTLZ",
+    "version": 0,
+    "name": "Human_physiology",
+    "parentCollection": "EYGFEI7J"
+  },
+  {
+    "key": "3Z48CGQI",
+    "version": 0,
+    "name": "Human_psychology",
+    "parentCollection": "EYGFEI7J",
+    "numItems": 3
+  },
+  {
+    "key": "4XMXVMCU",
+    "version": 0,
+    "name": "1_Thermal_Comfort_Assessment",
+    "parentCollection": false,
+    "numItems": 19,
+    "numCollections": 14
+  },
+  {
+    "key": "TNYBX9U5",
+    "version": 0,
+    "name": "0_Lit Rev",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 83,
+    "numCollections": 4
+  },
+  {
+    "key": "9VKUL5TY",
+    "version": 0,
+    "name": "0_LR_OTC_specific",
+    "parentCollection": "TNYBX9U5",
+    "numItems": 12
+  },
+  {
+    "key": "ZGXB829B",
+    "version": 0,
+    "name": "1_OTC",
+    "parentCollection": "TNYBX9U5",
+    "numItems": 44
+  },
+  {
+    "key": "W4YHVDAU",
+    "version": 0,
+    "name": "core_LR",
+    "parentCollection": "TNYBX9U5",
+    "numItems": 11
+  },
+  {
+    "key": "9K9GFHJG",
+    "version": 0,
+    "name": "WF",
+    "parentCollection": "TNYBX9U5",
+    "numItems": 4
+  },
+  {
+    "key": "BRG3KFP3",
+    "version": 0,
+    "name": "0_OTC_dynamic_studies",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 3
+  },
+  {
+    "key": "M8ELP63R",
+    "version": 0,
+    "name": "0_OTC_Site_studies",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 72,
+    "numCollections": 2
+  },
+  {
+    "key": "HM9D5ZGM",
+    "version": 0,
+    "name": "background",
+    "parentCollection": "M8ELP63R",
+    "numItems": 3
+  },
+  {
+    "key": "YKMD9TUQ",
+    "version": 0,
+    "name": "Theory and methods",
+    "parentCollection": "M8ELP63R",
+    "numItems": 10,
+    "numCollections": 3
+  },
+  {
+    "key": "CN9DQNBV",
+    "version": 0,
+    "name": "behaviourism",
+    "parentCollection": "YKMD9TUQ",
+    "numItems": 3
+  },
+  {
+    "key": "GLPIGEZ8",
+    "version": 0,
+    "name": "social cognitive theory",
+    "parentCollection": "YKMD9TUQ",
+    "numItems": 1
+  },
+  {
+    "key": "34NQZN83",
+    "version": 0,
+    "name": "Socio-Ecological Model",
+    "parentCollection": "YKMD9TUQ",
+    "numItems": 4
+  },
+  {
+    "key": "X2JYG772",
+    "version": 0,
+    "name": "1_0_soci_OTC_search",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 24,
+    "numCollections": 2
+  },
+  {
+    "key": "Y2P9GUKH",
+    "version": 0,
+    "name": "lit_rev",
+    "parentCollection": "X2JYG772",
+    "numItems": 10
+  },
+  {
+    "key": "MC6YPTFC",
+    "version": 0,
+    "name": "reference_identified",
+    "parentCollection": "X2JYG772",
+    "numItems": 6
+  },
+  {
+    "key": "DNE7Q6ZK",
+    "version": 0,
+    "name": "1_1_OTC_search",
+    "parentCollection": "4XMXVMCU",
+    "numCollections": 1
+  },
+  {
+    "key": "MKT6S9SL",
+    "version": 0,
+    "name": "selection_pool",
+    "parentCollection": "DNE7Q6ZK",
+    "numItems": 2
+  },
+  {
+    "key": "3YEBQH2X",
+    "version": 0,
+    "name": "1_2_soci_psyc_behav_adapt_OTC",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 2,
+    "numCollections": 7
+  },
+  {
+    "key": "PWMSC68U",
+    "version": 0,
+    "name": "Background",
+    "parentCollection": "3YEBQH2X",
+    "numCollections": 3
+  },
+  {
+    "key": "YFVU69WS",
+    "version": 0,
+    "name": "elderly",
+    "parentCollection": "PWMSC68U",
+    "numItems": 1
+  },
+  {
+    "key": "35BW4CUC",
+    "version": 0,
+    "name": "envr_perception",
+    "parentCollection": "PWMSC68U",
+    "numItems": 1
+  },
+  {
+    "key": "C9GJCZHS",
+    "version": 0,
+    "name": "socio_econ",
+    "parentCollection": "PWMSC68U",
+    "numItems": 1
+  },
+  {
+    "key": "RLLYAIKE",
+    "version": 0,
+    "name": "base",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 115
+  },
+  {
+    "key": "GF32IRNV",
+    "version": 0,
+    "name": "bibliometric",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 132
+  },
+  {
+    "key": "WXVG39JH",
+    "version": 0,
+    "name": "citations",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 148
+  },
+  {
+    "key": "J7UZNMF7",
+    "version": 0,
+    "name": "export",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 129
+  },
+  {
+    "key": "FAF4HAXE",
+    "version": 0,
+    "name": "include",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 107
+  },
+  {
+    "key": "6SV4FJBZ",
+    "version": 0,
+    "name": "ref_iden",
+    "parentCollection": "3YEBQH2X",
+    "numItems": 22
+  },
+  {
+    "key": "SM65MGB8",
+    "version": 0,
+    "name": "1_3_obs_behav",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 1,
+    "numCollections": 3
+  },
+  {
+    "key": "NZ9RWQDK",
+    "version": 0,
+    "name": "obs_iden_fr_1.2",
+    "parentCollection": "SM65MGB8",
+    "numCollections": 1
+  },
+  {
+    "key": "2HHYSQUB",
+    "version": 0,
+    "name": "obs_ref_iden",
+    "parentCollection": "NZ9RWQDK",
+    "numItems": 8
+  },
+  {
+    "key": "DZLVRP77",
+    "version": 0,
+    "name": "obs_method",
+    "parentCollection": "SM65MGB8",
+    "numItems": 4
+  },
+  {
+    "key": "MPXLUQ49",
+    "version": 0,
+    "name": "reviews",
+    "parentCollection": "SM65MGB8"
+  },
+  {
+    "key": "EC59C9QZ",
+    "version": 0,
+    "name": "2_indoor_socio",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 1
+  },
+  {
+    "key": "MLVC9JAX",
+    "version": 0,
+    "name": "9_legacy_lit_rev_1",
+    "parentCollection": "4XMXVMCU",
+    "numCollections": 4
+  },
+  {
+    "key": "ZGPVUT2J",
+    "version": 0,
+    "name": "1_0_definition_comfort",
+    "parentCollection": "MLVC9JAX",
+    "numItems": 5,
+    "numCollections": 1
+  },
+  {
+    "key": "48X6BUFP",
+    "version": 0,
+    "name": "thermal_comfort_theories",
+    "parentCollection": "ZGPVUT2J",
+    "numItems": 7
+  },
+  {
+    "key": "BNEL8U8N",
+    "version": 0,
+    "name": "1_1_physio_assess",
+    "parentCollection": "MLVC9JAX",
+    "numItems": 19,
+    "numCollections": 8
+  },
+  {
+    "key": "D2YCFBK4",
+    "version": 0,
+    "name": "1970-_History",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 11
+  },
+  {
+    "key": "SQ4WXAEX",
+    "version": 0,
+    "name": "1970s-Adaptive",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 6
+  },
+  {
+    "key": "XXXCKJRC",
+    "version": 0,
+    "name": "1980s_PET_Hoppe",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 6
+  },
+  {
+    "key": "SE53WWEN",
+    "version": 0,
+    "name": "1998_UTCI_Fiala",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 9
+  },
+  {
+    "key": "JKXHJRFY",
+    "version": 0,
+    "name": "2010s_Cali_Models",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 1
+  },
+  {
+    "key": "3ET3ZIZC",
+    "version": 0,
+    "name": "2020s_new_models",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 2
+  },
+  {
+    "key": "NTHQT29A",
+    "version": 0,
+    "name": "Physiology of thermal comfort",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 20,
+    "numCollections": 3
+  },
+  {
+    "key": "QK73S2PV",
+    "version": 0,
+    "name": "Alliesthesia",
+    "parentCollection": "NTHQT29A",
+    "numItems": 11
+  },
+  {
+    "key": "7QSZF59K",
+    "version": 0,
+    "name": "MRT",
+    "parentCollection": "NTHQT29A",
+    "numItems": 4
+  },
+  {
+    "key": "LTZ98Y9E",
+    "version": 0,
+    "name": "Thermal Indices",
+    "parentCollection": "NTHQT29A",
+    "numItems": 11
+  },
+  {
+    "key": "RG8THFZL",
+    "version": 0,
+    "name": "Sensation vote",
+    "parentCollection": "BNEL8U8N",
+    "numItems": 3
+  },
+  {
+    "key": "ZH928526",
+    "version": 0,
+    "name": "1_2_Dev_OTC",
+    "parentCollection": "MLVC9JAX",
+    "numItems": 9,
+    "numCollections": 5
+  },
+  {
+    "key": "ZSEFVGRW",
+    "version": 0,
+    "name": "1_2_a_early",
+    "parentCollection": "ZH928526",
+    "numItems": 19
+  },
+  {
+    "key": "33L59YXX",
+    "version": 0,
+    "name": "1_2_b_continued",
+    "parentCollection": "ZH928526",
+    "numItems": 9,
+    "numCollections": 1
+  },
+  {
+    "key": "XXWP9UMY",
+    "version": 0,
+    "name": "1_2_b_pedestrian",
+    "parentCollection": "33L59YXX",
+    "numItems": 8
+  },
+  {
+    "key": "HUQV99LH",
+    "version": 0,
+    "name": "1_2_c_Dynamic/Transient",
+    "parentCollection": "ZH928526",
+    "numItems": 5,
+    "numCollections": 3
+  },
+  {
+    "key": "X8YQ4S48",
+    "version": 0,
+    "name": "field_study",
+    "parentCollection": "HUQV99LH",
+    "numItems": 17
+  },
+  {
+    "key": "JD2Z67J2",
+    "version": 0,
+    "name": "simulation",
+    "parentCollection": "HUQV99LH",
+    "numItems": 2
+  },
+  {
+    "key": "H9H79FFL",
+    "version": 0,
+    "name": "Step_change",
+    "parentCollection": "HUQV99LH",
+    "numItems": 1
+  },
+  {
+    "key": "S27USX5P",
+    "version": 0,
+    "name": "experiment",
+    "parentCollection": "ZH928526",
+    "numItems": 5
+  },
+  {
+    "key": "6WH2SVE4",
+    "version": 0,
+    "name": "Survey",
+    "parentCollection": "ZH928526",
+    "numItems": 5
+  },
+  {
+    "key": "VHNI6HQU",
+    "version": 0,
+    "name": "1_3_Future",
+    "parentCollection": "MLVC9JAX",
+    "numItems": 3,
+    "numCollections": 5
+  },
+  {
+    "key": "FMV5IBZM",
+    "version": 0,
+    "name": "device",
+    "parentCollection": "VHNI6HQU",
+    "numItems": 2
+  },
+  {
+    "key": "3YY24MD6",
+    "version": 0,
+    "name": "modelling",
+    "parentCollection": "VHNI6HQU",
+    "numItems": 13
+  },
+  {
+    "key": "8HRJQEA5",
+    "version": 0,
+    "name": "psychological",
+    "parentCollection": "VHNI6HQU",
+    "numItems": 1
+  },
+  {
+    "key": "WIKKQ6JD",
+    "version": 0,
+    "name": "scale",
+    "parentCollection": "VHNI6HQU",
+    "numItems": 8,
+    "numCollections": 1
+  },
+  {
+    "key": "SUHZZ53K",
+    "version": 0,
+    "name": "criticism",
+    "parentCollection": "WIKKQ6JD",
+    "numItems": 3
+  },
+  {
+    "key": "ZV7U2LAE",
+    "version": 0,
+    "name": "Socio-econ",
+    "parentCollection": "VHNI6HQU",
+    "numItems": 27
+  },
+  {
+    "key": "5YS36YPM",
+    "version": 0,
+    "name": "9_legacy_psyphy",
+    "parentCollection": "4XMXVMCU",
+    "numCollections": 4
+  },
+  {
+    "key": "8WANHWZI",
+    "version": 0,
+    "name": "Envr-Psycho",
+    "parentCollection": "5YS36YPM",
+    "numItems": 13
+  },
+  {
+    "key": "H57SVKI4",
+    "version": 0,
+    "name": "Physio-Envr",
+    "parentCollection": "5YS36YPM",
+    "numItems": 12,
+    "numCollections": 1
+  },
+  {
+    "key": "9KKFMXGV",
+    "version": 0,
+    "name": "Urban Environment",
+    "parentCollection": "H57SVKI4",
+    "numItems": 31
+  },
+  {
+    "key": "28TAFC28",
+    "version": 0,
+    "name": "Physio-Human",
+    "parentCollection": "5YS36YPM",
+    "numItems": 6,
+    "numCollections": 3
+  },
+  {
+    "key": "SH38NDI2",
+    "version": 0,
+    "name": "Dynamic / Transient",
+    "parentCollection": "28TAFC28",
+    "numItems": 12
+  },
+  {
+    "key": "944C7GH5",
+    "version": 0,
+    "name": "Outdoor_labour_thermal",
+    "parentCollection": "28TAFC28",
+    "numItems": 27
+  },
+  {
+    "key": "AJNGNMLH",
+    "version": 0,
+    "name": "Passive adaptation",
+    "parentCollection": "28TAFC28",
+    "numItems": 2,
+    "numCollections": 1
+  },
+  {
+    "key": "3JKANKFB",
+    "version": 0,
+    "name": "acclimatisation",
+    "parentCollection": "AJNGNMLH",
+    "numItems": 12
+  },
+  {
+    "key": "FWCF49BC",
+    "version": 0,
+    "name": "Psycho-Human",
+    "parentCollection": "5YS36YPM",
+    "numItems": 27,
+    "numCollections": 2
+  },
+  {
+    "key": "MM8THRQD",
+    "version": 0,
+    "name": "Active Adaptation",
+    "parentCollection": "FWCF49BC",
+    "numItems": 6
+  },
+  {
+    "key": "7KG2W2SH",
+    "version": 0,
+    "name": "Thermal Sensation/Perception",
+    "parentCollection": "FWCF49BC",
+    "numItems": 27
+  },
+  {
+    "key": "MU6C4JPJ",
+    "version": 0,
+    "name": "climate_chamber_exp",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 2
+  },
+  {
+    "key": "5E6QKA7E",
+    "version": 0,
+    "name": "socio-economic",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 7,
+    "numCollections": 1
+  },
+  {
+    "key": "C7G73PE4",
+    "version": 0,
+    "name": "vulnerability",
+    "parentCollection": "5E6QKA7E",
+    "numItems": 6
+  },
+  {
+    "key": "VS7WQSAK",
+    "version": 0,
+    "name": "Stress_strain_index",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 3
+  },
+  {
+    "key": "ZMIITA8A",
+    "version": 0,
+    "name": "thermal_diversity",
+    "parentCollection": "4XMXVMCU",
+    "numItems": 3
+  },
+  {
+    "key": "R6WTVMPR",
+    "version": 0,
+    "name": "1_waterfront",
+    "parentCollection": false,
+    "numCollections": 13
+  },
+  {
+    "key": "4PJKBH7Z",
+    "version": 876,
+    "name": "wf_bioclimatic",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 12
+  },
+  {
+    "key": "NMNG6Y8G",
+    "version": 0,
+    "name": "wf_cases",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 3,
+    "numCollections": 4
+  },
+  {
+    "key": "FWYPUKL2",
+    "version": 0,
+    "name": "wf_cases_coastal",
+    "parentCollection": "NMNG6Y8G",
+    "numItems": 1,
+    "numCollections": 8
+  },
+  {
+    "key": "Z5TPAERS",
+    "version": 3993,
+    "name": "wf_cases_aus",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 4
+  },
+  {
+    "key": "LKW5JKSD",
+    "version": 0,
+    "name": "wf_cases_Boston_2022",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 11
+  },
+  {
+    "key": "FJZNQVXE",
+    "version": 0,
+    "name": "wf_cases_hk_2007",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 27
+  },
+  {
+    "key": "EI76B5AV",
+    "version": 0,
+    "name": "wf_cases_Marseille_1995",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 7
+  },
+  {
+    "key": "2V42XRH9",
+    "version": 0,
+    "name": "wf_cases_NYC_1992_2011_2021",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 16
+  },
+  {
+    "key": "K6X3LKF7",
+    "version": 0,
+    "name": "wf_cases_singapore_2025",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 6
+  },
+  {
+    "key": "6HTTT4XV",
+    "version": 0,
+    "name": "wf_cases_TokyoBay_2004",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 26
+  },
+  {
+    "key": "W3VG9LXF",
+    "version": 0,
+    "name": "wf_cases_Yokohama_1965",
+    "parentCollection": "FWYPUKL2",
+    "numItems": 5
+  },
+  {
+    "key": "MVIHZ8QH",
+    "version": 0,
+    "name": "wf_cases_river",
+    "parentCollection": "NMNG6Y8G",
+    "numItems": 11,
+    "numCollections": 9
+  },
+  {
+    "key": "L8UKVIBR",
+    "version": 0,
+    "name": "wf_cases_Brisbane_2020",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 2
+  },
+  {
+    "key": "SCJJIKUK",
+    "version": 0,
+    "name": "wf_cases_Chicago_2005",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 9
+  },
+  {
+    "key": "4IRY2AGX",
+    "version": 2881,
+    "name": "wf_cases_Ching",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 7
+  },
+  {
+    "key": "YSR3SYZR",
+    "version": 790,
+    "name": "wf_cases_HafenCity",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 4
+  },
+  {
+    "key": "WEVFJS2H",
+    "version": 2882,
+    "name": "wf_cases_LA",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 4
+  },
+  {
+    "key": "IDWL2KRY",
+    "version": 798,
+    "name": "wf_cases_London",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 9
+  },
+  {
+    "key": "DK6RXAGF",
+    "version": 1688,
+    "name": "wf_cases_Osaka",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 3
+  },
+  {
+    "key": "9MAQAPDG",
+    "version": 801,
+    "name": "wf_cases_Toronto",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 20
+  },
+  {
+    "key": "DVETXWPF",
+    "version": 0,
+    "name": "wf_cases_vancouver_2002",
+    "parentCollection": "MVIHZ8QH",
+    "numItems": 5
+  },
+  {
+    "key": "JVRLF2HW",
+    "version": 0,
+    "name": "wf_hist_dev",
+    "parentCollection": "NMNG6Y8G",
+    "numItems": 12
+  },
+  {
+    "key": "BSP27RA2",
+    "version": 0,
+    "name": "wf_history",
+    "parentCollection": "NMNG6Y8G",
+    "numItems": 36,
+    "numCollections": 2
+  },
+  {
+    "key": "G2XZV4M6",
+    "version": 0,
+    "name": "wf_hist_before",
+    "parentCollection": "BSP27RA2",
+    "numItems": 16
+  },
+  {
+    "key": "VXT5R8HQ",
+    "version": 0,
+    "name": "wf_hist_promenade",
+    "parentCollection": "BSP27RA2",
+    "numItems": 1
+  },
+  {
+    "key": "8LHYU5VQ",
+    "version": 0,
+    "name": "wf_guidelines",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 17,
+    "numCollections": 2
+  },
+  {
+    "key": "795VI6HR",
+    "version": 2976,
+    "name": "wf_guidelines_list",
+    "parentCollection": "8LHYU5VQ",
+    "numItems": 47
+  },
+  {
+    "key": "EXX4SUB4",
+    "version": 2534,
+    "name": "wf_guidelines_UD",
+    "parentCollection": "8LHYU5VQ",
+    "numItems": 20
+  },
+  {
+    "key": "FFKFPLM4",
+    "version": 0,
+    "name": "wf_jp_prefilter",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 13
+  },
+  {
+    "key": "TMXYV7R2",
+    "version": 0,
+    "name": "wf_kyle",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 2
+  },
+  {
+    "key": "WCNMT3S4",
+    "version": 0,
+    "name": "wf_misc",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 10,
+    "numCollections": 1
+  },
+  {
+    "key": "8A8L7LLZ",
+    "version": 0,
+    "name": "wf_walking",
+    "parentCollection": "WCNMT3S4",
+    "numItems": 14
+  },
+  {
+    "key": "RCEEFT5V",
+    "version": 0,
+    "name": "wf_para_study",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 2,
+    "numCollections": 2
+  },
+  {
+    "key": "6EEDX5W3",
+    "version": 0,
+    "name": "CISBAT_ref",
+    "parentCollection": "RCEEFT5V",
+    "numItems": 8
+  },
+  {
+    "key": "7SH2ZWML",
+    "version": 0,
+    "name": "Ref",
+    "parentCollection": "RCEEFT5V",
+    "numItems": 2
+  },
+  {
+    "key": "EY5C53EE",
+    "version": 0,
+    "name": "wf_prospects",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 4
+  },
+  {
+    "key": "KK68UXJD",
+    "version": 0,
+    "name": "wf_seaBreeze",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 10
+  },
+  {
+    "key": "NLIN8ERJ",
+    "version": 0,
+    "name": "wf_spaces_design",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 15,
+    "numCollections": 4
+  },
+  {
+    "key": "W4FZ9LB7",
+    "version": 0,
+    "name": "wf_design_2_edge",
+    "parentCollection": "NLIN8ERJ",
+    "numItems": 13
+  },
+  {
+    "key": "IDCGQ3RI",
+    "version": 295,
+    "name": "wf_design_3_landscape",
+    "parentCollection": "NLIN8ERJ",
+    "numItems": 9
+  },
+  {
+    "key": "DEKY4J4Y",
+    "version": 2424,
+    "name": "wf_design_restore",
+    "parentCollection": "NLIN8ERJ",
+    "numItems": 17
+  },
+  {
+    "key": "6EUEIAPX",
+    "version": 3992,
+    "name": "wf_design_WSUD",
+    "parentCollection": "NLIN8ERJ",
+    "numItems": 9
+  },
+  {
+    "key": "G7ANLEAR",
+    "version": 0,
+    "name": "wf_studies",
+    "parentCollection": "R6WTVMPR",
+    "numCollections": 7
+  },
+  {
+    "key": "HUG3X8VQ",
+    "version": 0,
+    "name": "wf_BlueGreen",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 12,
+    "numCollections": 4
+  },
+  {
+    "key": "L2XZEG59",
+    "version": 0,
+    "name": "wf_BG_equality",
+    "parentCollection": "HUG3X8VQ",
+    "numItems": 2
+  },
+  {
+    "key": "X5X8XIJ5",
+    "version": 4333,
+    "name": "wf_BG_rev",
+    "parentCollection": "HUG3X8VQ",
+    "numItems": 7
+  },
+  {
+    "key": "I7FSYTSM",
+    "version": 0,
+    "name": "wf_cooling",
+    "parentCollection": "HUG3X8VQ",
+    "numItems": 1
+  },
+  {
+    "key": "XN6BKE6K",
+    "version": 0,
+    "name": "wf_flood",
+    "parentCollection": "HUG3X8VQ",
+    "numItems": 1
+  },
+  {
+    "key": "Z8JVB2EE",
+    "version": 0,
+    "name": "wf_envr_phys",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 2,
+    "numCollections": 5
+  },
+  {
+    "key": "9N6MFV4I",
+    "version": 0,
+    "name": "wf_bluespace",
+    "parentCollection": "Z8JVB2EE",
+    "numItems": 14
+  },
+  {
+    "key": "BLG99UUY",
+    "version": 0,
+    "name": "wf_coastal",
+    "parentCollection": "Z8JVB2EE",
+    "numItems": 33
+  },
+  {
+    "key": "L8PTANNK",
+    "version": 0,
+    "name": "wf_harbour",
+    "parentCollection": "Z8JVB2EE",
+    "numItems": 1
+  },
+  {
+    "key": "HXAP2Z5U",
+    "version": 0,
+    "name": "wf_lake",
+    "parentCollection": "Z8JVB2EE",
+    "numItems": 7
+  },
+  {
+    "key": "XQ2YQN6S",
+    "version": 0,
+    "name": "wf_river",
+    "parentCollection": "Z8JVB2EE",
+    "numItems": 25
+  },
+  {
+    "key": "NYLAEKGX",
+    "version": 0,
+    "name": "wf_envr_psyc",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 18
+  },
+  {
+    "key": "TQP8ZTFC",
+    "version": 0,
+    "name": "wf_lr",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 27,
+    "numCollections": 6
+  },
+  {
+    "key": "PCPAXE47",
+    "version": 0,
+    "name": "wf_lr_1_landscape",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 9
+  },
+  {
+    "key": "24FBGMTU",
+    "version": 3816,
+    "name": "wf_lr_2_planning",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 9
+  },
+  {
+    "key": "CDDDPBEX",
+    "version": 3817,
+    "name": "wf_lr_3_health",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 10
+  },
+  {
+    "key": "IWYXUZS4",
+    "version": 3818,
+    "name": "wf_lr_4_climate",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 9
+  },
+  {
+    "key": "XXFPLKKZ",
+    "version": 4017,
+    "name": "wf_lr_5_water",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 3
+  },
+  {
+    "key": "V7DV3TV3",
+    "version": 0,
+    "name": "wf_lr_bg",
+    "parentCollection": "TQP8ZTFC",
+    "numItems": 4
+  },
+  {
+    "key": "IALH9LQ7",
+    "version": 0,
+    "name": "wf_OTC",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 42,
+    "numCollections": 4
+  },
+  {
+    "key": "Z23HQNKQ",
+    "version": 0,
+    "name": "wf_OTC_coastal_peri",
+    "parentCollection": "IALH9LQ7",
+    "numItems": 7
+  },
+  {
+    "key": "GUK7C2XK",
+    "version": 0,
+    "name": "wf_OTC_coastal_wf",
+    "parentCollection": "IALH9LQ7",
+    "numItems": 14
+  },
+  {
+    "key": "DKK7WS5W",
+    "version": 0,
+    "name": "wf_OTC_river",
+    "parentCollection": "IALH9LQ7",
+    "numItems": 14
+  },
+  {
+    "key": "DIZN896V",
+    "version": 0,
+    "name": "wf_OTC_waterbodies",
+    "parentCollection": "IALH9LQ7",
+    "numItems": 9
+  },
+  {
+    "key": "9A942LEV",
+    "version": 0,
+    "name": "wf_planning_design",
+    "parentCollection": "G7ANLEAR",
+    "numItems": 8
+  },
+  {
+    "key": "RWB3BXG9",
+    "version": 0,
+    "name": "wf_scope",
+    "parentCollection": "G7ANLEAR",
+    "numCollections": 4
+  },
+  {
+    "key": "MNTXIXLW",
+    "version": 0,
+    "name": "wf_aux_s",
+    "parentCollection": "RWB3BXG9",
+    "numCollections": 2
+  },
+  {
+    "key": "PC6CX4VL",
+    "version": 0,
+    "name": "wf_movement_pattern",
+    "parentCollection": "MNTXIXLW",
+    "numItems": 11
+  },
+  {
+    "key": "XH2H6SHJ",
+    "version": 0,
+    "name": "wf_psyc_selected",
+    "parentCollection": "MNTXIXLW",
+    "numItems": 6
+  },
+  {
+    "key": "WA5UYHVJ",
+    "version": 0,
+    "name": "wf_envr_scope",
+    "parentCollection": "RWB3BXG9",
+    "numItems": 41,
+    "numCollections": 4
+  },
+  {
+    "key": "WBMQ6QAZ",
+    "version": 0,
+    "name": "wf_envr_s_coastal",
+    "parentCollection": "WA5UYHVJ",
+    "numItems": 7
+  },
+  {
+    "key": "ZQB6LMW4",
+    "version": 0,
+    "name": "wf_envr_s_harbour",
+    "parentCollection": "WA5UYHVJ",
+    "numItems": 7
+  },
+  {
+    "key": "LYVYENY7",
+    "version": 0,
+    "name": "wf_envr_s_lake",
+    "parentCollection": "WA5UYHVJ",
+    "numItems": 6
+  },
+  {
+    "key": "DHE32XTV",
+    "version": 0,
+    "name": "wf_envr_s_river",
+    "parentCollection": "WA5UYHVJ",
+    "numItems": 17
+  },
+  {
+    "key": "WFV5BAEN",
+    "version": 0,
+    "name": "wf_fr_citation",
+    "parentCollection": "RWB3BXG9",
+    "numItems": 19
+  },
+  {
+    "key": "E2CJ3SKC",
+    "version": 0,
+    "name": "wf_OTC_scope",
+    "parentCollection": "RWB3BXG9",
+    "numItems": 52,
+    "numCollections": 4
+  },
+  {
+    "key": "LRCSDTU4",
+    "version": 0,
+    "name": "wf_OTC_s_coastal",
+    "parentCollection": "E2CJ3SKC",
+    "numItems": 20
+  },
+  {
+    "key": "SSFFU5YL",
+    "version": 0,
+    "name": "wf_OTC_s_harbour",
+    "parentCollection": "E2CJ3SKC"
+  },
+  {
+    "key": "H6TQSN5B",
+    "version": 0,
+    "name": "wf_OTC_s_lake",
+    "parentCollection": "E2CJ3SKC",
+    "numItems": 10
+  },
+  {
+    "key": "MMEEWPM2",
+    "version": 0,
+    "name": "wf_OTC_s_river",
+    "parentCollection": "E2CJ3SKC",
+    "numItems": 23
+  },
+  {
+    "key": "I6IXTESR",
+    "version": 1114,
+    "name": "wf_sys_ref",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 5
+  },
+  {
+    "key": "XQIKJBN5",
+    "version": 0,
+    "name": "wf_urbanism",
+    "parentCollection": "R6WTVMPR",
+    "numItems": 3
+  },
+  {
+    "key": "SH35CMUP",
+    "version": 0,
+    "name": "2_design_for_comfort",
+    "parentCollection": false,
+    "numItems": 38,
+    "numCollections": 1
+  },
+  {
+    "key": "8I4E5LT7",
+    "version": 3936,
+    "name": "climate_knowledge",
+    "parentCollection": "SH35CMUP",
+    "numItems": 5
+  },
+  {
+    "key": "49GB5QRD",
+    "version": 0,
+    "name": "3_environmental_health",
+    "parentCollection": false,
+    "numItems": 19,
+    "numCollections": 2
+  },
+  {
+    "key": "JBBK6G42",
+    "version": 0,
+    "name": "Epidemiology",
+    "parentCollection": "49GB5QRD",
+    "numItems": 29
+  },
+  {
+    "key": "ANUV7T3X",
+    "version": 0,
+    "name": "Heat related",
+    "parentCollection": "49GB5QRD",
+    "numItems": 37,
+    "numCollections": 2
+  },
+  {
+    "key": "WCQSSDZW",
+    "version": 0,
+    "name": "adaptation",
+    "parentCollection": "ANUV7T3X",
+    "numItems": 1
+  },
+  {
+    "key": "W8U9PDBW",
+    "version": 0,
+    "name": "psychological health",
+    "parentCollection": "ANUV7T3X",
+    "numItems": 15
+  },
+  {
+    "key": "UNIAZ78W",
+    "version": 0,
+    "name": "4_Tech_Stack",
+    "parentCollection": false,
+    "numItems": 24,
+    "numCollections": 5
+  },
+  {
+    "key": "UD2RC93L",
+    "version": 0,
+    "name": "Agent-based",
+    "parentCollection": "UNIAZ78W",
+    "numItems": 5
+  },
+  {
+    "key": "IZBMT67C",
+    "version": 0,
+    "name": "ML",
+    "parentCollection": "UNIAZ78W",
+    "numItems": 3
+  },
+  {
+    "key": "MHLQ37HX",
+    "version": 0,
+    "name": "Neural Networks",
+    "parentCollection": "UNIAZ78W",
+    "numItems": 4
+  },
+  {
+    "key": "YI23TWSL",
+    "version": 0,
+    "name": "PINNs",
+    "parentCollection": "UNIAZ78W",
+    "numItems": 12
+  },
+  {
+    "key": "PVBWKIFE",
+    "version": 0,
+    "name": "Statistic_method",
+    "parentCollection": "UNIAZ78W",
+    "numItems": 4
+  },
+  {
+    "key": "UVZVUIWD",
+    "version": 0,
+    "name": "5_background",
+    "parentCollection": false,
+    "numItems": 8,
+    "numCollections": 2
+  },
+  {
+    "key": "5G7NVB42",
+    "version": 0,
+    "name": "Climate_Change",
+    "parentCollection": "UVZVUIWD",
+    "numItems": 1
+  },
+  {
+    "key": "W3KLF4W5",
+    "version": 0,
+    "name": "Heat stress",
+    "parentCollection": "UVZVUIWD",
+    "numItems": 3
+  },
+  {
+    "key": "9BJ2B36A",
+    "version": 0,
+    "name": "6_perspectives_scale",
+    "parentCollection": false,
+    "numCollections": 3
+  },
+  {
+    "key": "NXAUMQTF",
+    "version": 0,
+    "name": "Architecture_scale",
+    "parentCollection": "9BJ2B36A"
+  },
+  {
+    "key": "658EKQ2D",
+    "version": 0,
+    "name": "Building_service_scale",
+    "parentCollection": "9BJ2B36A",
+    "numItems": 1
+  },
+  {
+    "key": "UC5LN5BV",
+    "version": 0,
+    "name": "planner_scale",
+    "parentCollection": "9BJ2B36A"
+  },
+  {
+    "key": "RJWHHWL9",
+    "version": 4451,
+    "name": "7_pilot_wf",
+    "parentCollection": false,
+    "numCollections": 1
+  },
+  {
+    "key": "WDQMA2QE",
+    "version": 4452,
+    "name": "7_1_method_ref",
+    "parentCollection": "RJWHHWL9",
+    "numItems": 2,
+    "numCollections": 3
+  },
+  {
+    "key": "HD8X8FPZ",
+    "version": 4483,
+    "name": "7_1_1_QS_ai",
+    "parentCollection": "WDQMA2QE"
+  },
+  {
+    "key": "CAHSIRNK",
+    "version": 4466,
+    "name": "7_1_1_QS_attach",
+    "parentCollection": "WDQMA2QE",
+    "numItems": 3
+  },
+  {
+    "key": "GIEJ3WNN",
+    "version": 4471,
+    "name": "7_1_2_obs",
+    "parentCollection": "WDQMA2QE"
+  },
+  {
+    "key": "F58X3JQW",
+    "version": 0,
+    "name": "8_disciplinary_methodology",
+    "parentCollection": false,
+    "numItems": 25
+  },
+  {
+    "key": "H46EAQNI",
+    "version": 3603,
+    "name": "9_dissertations",
+    "parentCollection": false,
+    "numItems": 1
+  },
+  {
+    "key": "5AXYHFRE",
+    "version": 0,
+    "name": "9_Misc_Unclassified",
+    "parentCollection": false,
+    "numItems": 60
+  },
+  {
+    "key": "Z4UWP4UI",
+    "version": 0,
+    "name": "10_fun",
+    "parentCollection": false,
+    "numItems": 15
+  },
+  {
+    "key": "KC6CF4BP",
+    "version": 0,
+    "name": "11_IAUC_bibliography",
+    "parentCollection": false,
+    "numItems": 3
+  },
+  {
+    "key": "G685QVAP",
+    "version": 0,
+    "name": "12_URBD5735",
+    "parentCollection": false,
+    "numItems": 7,
+    "numCollections": 1
+  },
+  {
+    "key": "7ZA5J3M3",
+    "version": 0,
+    "name": "urban_climatic",
+    "parentCollection": "G685QVAP",
+    "numItems": 4
+  },
+  {
+    "key": "585F3Y49",
+    "version": 0,
+    "name": "13_caadria_26",
+    "parentCollection": false,
+    "numItems": 15
+  },
+  {
+    "key": "JP4ZQU35",
+    "version": 0,
+    "name": "2411_MOO_OTC",
+    "parentCollection": false,
+    "numItems": 1,
+    "numCollections": 4
+  },
+  {
+    "key": "D9M457N5",
+    "version": 0,
+    "name": "Design Parameters",
+    "parentCollection": "JP4ZQU35",
+    "numItems": 2
+  },
+  {
+    "key": "4QAY8H9K",
+    "version": 0,
+    "name": "Extreme Heat",
+    "parentCollection": "JP4ZQU35",
+    "numItems": 6
+  },
+  {
+    "key": "Q3CEF62X",
+    "version": 0,
+    "name": "ML",
+    "parentCollection": "JP4ZQU35",
+    "numItems": 4
+  },
+  {
+    "key": "YPFDRVH5",
+    "version": 0,
+    "name": "MOO",
+    "parentCollection": "JP4ZQU35",
+    "numItems": 6
+  },
+  {
+    "key": "E7QQKVRD",
+    "version": 0,
+    "name": "2412_Journal_paper",
+    "parentCollection": false,
+    "numCollections": 3
+  },
+  {
+    "key": "HKTDR5NF",
+    "version": 0,
+    "name": "2_research_context",
+    "parentCollection": "E7QQKVRD",
+    "numItems": 18
+  },
+  {
+    "key": "G2Z4D8II",
+    "version": 0,
+    "name": "organisation_ref",
+    "parentCollection": "E7QQKVRD",
+    "numItems": 5
+  },
+  {
+    "key": "GQZJMF3U",
+    "version": 0,
+    "name": "references",
+    "parentCollection": "E7QQKVRD",
+    "numItems": 15
+  },
+  {
+    "key": "6DZ7DXCK",
+    "version": 0,
+    "name": "design_agentic",
+    "parentCollection": false,
+    "numItems": 2
+  },
+  {
+    "key": "78QCRWTZ",
+    "version": 0,
+    "name": "dynamic relaxation",
+    "parentCollection": false,
+    "numItems": 17,
+    "numCollections": 1
+  },
+  {
+    "key": "4A3CVE3E",
+    "version": 0,
+    "name": "Previous reference method",
+    "parentCollection": "78QCRWTZ"
+  },
+  {
+    "key": "REMG6TD3",
+    "version": 0,
+    "name": "Human_wind_perception",
+    "parentCollection": false,
+    "numItems": 4
+  },
+  {
+    "key": "CLLM7LRV",
+    "version": 0,
+    "name": "literature_review_examples",
+    "parentCollection": false
+  },
+  {
+    "key": "VKMLKMKI",
+    "version": 0,
+    "name": "Urban Thermal Environment",
+    "parentCollection": false,
+    "numItems": 1
+  }
+]

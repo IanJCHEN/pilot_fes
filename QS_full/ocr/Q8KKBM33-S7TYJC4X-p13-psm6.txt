@@ -1,0 +1,53 @@
+A. Ouis et al. Building and Environment 245 (2023) 110920
+Data availability
+Data will be made available on request.
+Appendix A. Questionnaire survey
+Questionnaire survey (Summer 2021)
+Section one
+1-The questionnaire is accomplished:
+(2) Under the shade (_JExposed to sun [_]Cloudy weather
+2- Place of residence:
+LO Local CINot local UD Abroad
+3- Gender: [)Male [_] Female
+4- Age: C]<20 [21-35 (36-45 (46-55 (CO 56-65 > 6s
+S- Height: (_J<1.60 () 161-1.70 (]1.71-1.80 (181-190 [) >1.90
+6- Weight: [_]<so CJ 51-60 (J 61-70 (] 71-80 Oo >s0
+7- Type of Clothing:
+Shirts/Tshirts: Trousers: Shoes: Jacket: Head: Other:
+CJ Short sleeves O) shorts CJsandals (_) sweater OO nat aseereeervearsnscen
+1] Long sleeves (Pants (J Shoes (Jacket (O Scarf
+(] Sleeveless (] Dress (] Boots (Coat CO Parasol
+8- Why you are here (Reason to be in this place)?
+C) Working CJ Resting/Meeting people 0 Passing by ] Shopping
+9- How long have you been in this place?
+CO) <smin 0) 5-15min ()15-30min OO 30-1h 2 >1h
+10- Where have you been in the last (15min-30min) before visiting this place?
+(Joutdoor in the sun [J Outdoor in the shade | Indoor with AC i Indoor without AC
+11- What activity have you done in the last (15min-30min)?
+()Seating (Standing relaxed CD Walking CO Other...
+12- What measure would you take if you feel too hot in this place?
+(_]Move to shade (J Drink beverages CD Reduce clothing (Nothing/leave the place
+Section two
+1- How do you feel in this place (currently)?
+C) cold Cicool D Slightly cool (Neutral Cslightly warm (warm Cnot
+2- Would you rate your thermal satisfaction please?
+(Very satisfied (J Satisfied (C Slightly satisfied [Neutral [J Slightly dissatisfied [() Dissatisfied | [_] Very Dissatisfied
+Section three
+1- Do you have any health problems or chronicle diseases?
+0D ves Ono
+2- Were you infected by the COVID-19?
+0 Yes (1 No
+3. Did curfew time affected your usage and attendance in this place?
+OO Yes (J No
+4- Did social distancing influence your planned activities in this place?
+CD Yes (0 No
+5. Do you feel thermally comfortable wearing face mask in this place?
+0 Yes 0 No
+Fig. $1. Questionnaire survey used to collect data during the survey days.
+Appendix B. Multiple regression analysis
+Table B.1
+Multiple linear regression results between microclimate variables and thermal sensation votes
+R R Square Adjusted R Square Std. Error of the Estimate R Square Change F Change df1 df2 Sig. F Change Durbin- Watson
+0.863* 0.744 0.740 0.515 0.744 180.953 4 249 0.000 1.552
+@, Predictors: Ta, Tmrt, Rh, Va.
+13

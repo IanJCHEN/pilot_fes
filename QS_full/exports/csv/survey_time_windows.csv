@@ -1,0 +1,68 @@
+﻿window_id,campaign_id,paper_id,daily_window_as_reported,start_local,end_local,schedule_status,timezone,notes
+DLMGBCJP-window1,DLMGBCJP-campaign1,DLMGBCJP,10:00–16:00,10:00,16:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+XD6VK9K3-window1,XD6VK9K3-campaign1,XD6VK9K3,Winter 08:30–17:00; summer 08:30–17:30,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+NTXF2JYZ-window1,NTXF2JYZ-campaign1,NTXF2JYZ,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+BFVKR4WF-window1,BFVKR4WF-campaign1,BFVKR4WF,09:00–20:00,09:00,20:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+WJIG5IUR-window1,WJIG5IUR-campaign1,WJIG5IUR,09:00–12:00 and 13:00–16:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+B2IM6DEP-window1,B2IM6DEP-campaign1,B2IM6DEP,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+KS9Q7E4P-window1,KS9Q7E4P-campaign1,KS9Q7E4P,08:00–10:00; 12:00–14:00; afternoon windows vary by site and season (15:00–17:00 to 17:00–20:00),,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+A62F8D7S-window1,A62F8D7S-campaign1,A62F8D7S,08:00–12:00 and 14:00–18:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+JZ6MMJE2-window1,JZ6MMJE2-campaign1,JZ6MMJE2,Starts 10:00; ends 14:00–15:00 depending on attendance; 12:00–13:00 excluded,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+IGG4EA8G-window1,IGG4EA8G-campaign1,IGG4EA8G,07:00–09:00; 11:00–13:00; 17:00–18:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+L36BH58M-window1,L36BH58M-campaign1,L36BH58M,07:00 to sunset,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+V4LYLRC6-window1,V4LYLRC6-campaign1,V4LYLRC6,10:00–16:00,10:00,16:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+KNMHEVS8-window1,KNMHEVS8-campaign1,KNMHEVS8,09:00–09:30; 12:00–12:30; 16:00–16:30,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+QIJ4G3DE-window1,QIJ4G3DE-campaign1,QIJ4G3DE,08:30–17:30,08:30,17:30,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+3YEBNH4R-window1,3YEBNH4R-campaign1,3YEBNH4R,09:30–18:00,09:30,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+YA4ANBW5-window1,YA4ANBW5-campaign1,YA4ANBW5,Daytime 09:00–18:00; nighttime 19:15–22:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+NUCF9HM4-window1,NUCF9HM4-campaign1,NUCF9HM4,09:00–16:50,09:00,16:50,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+V5E54HRQ-window1,V5E54HRQ-campaign1,V5E54HRQ,Winter 09:00–17:00; summer 09:30–17:30,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+CQI7SZB4-window1,CQI7SZB4-campaign1,CQI7SZB4,08:00–20:00; 13:00–15:00 lunch break excluded,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+NFQMQDD9-window1,NFQMQDD9-campaign1,NFQMQDD9,09:00–17:00,09:00,17:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+XVYZA4G3-window1,XVYZA4G3-campaign1,XVYZA4G3,Noon to late afternoon,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+M3QDAIJD-window1,M3QDAIJD-campaign1,M3QDAIJD,"Indoor five-hour exposure; outdoor votes at <5, 15 and 30 minutes; indoor reference vote 12:30",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+LXTM3BQY-window1,LXTM3BQY-campaign1,LXTM3BQY,10:00–16:00,10:00,16:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+DLE68VCC-window1,DLE68VCC-campaign1,DLE68VCC,Mainly 08:00–12:00 and 15:00–21:00; confirm exact interview schedule in methods,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+GWB283AN-window1,GWB283AN-campaign1,GWB283AN,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+PJB2LSFL-window1,PJB2LSFL-campaign1,PJB2LSFL,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+7L43E6XI-window1,7L43E6XI-campaign1,7L43E6XI,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+GV8ZSGQL-window1,GV8ZSGQL-campaign1,GV8ZSGQL,10:00–15:00; 7–9 February stopped at 12:00 due to heat-health concerns,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+UCA28PGZ-window1,UCA28PGZ-campaign1,UCA28PGZ,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+ARWBQYRG-window1,ARWBQYRG-campaign1,ARWBQYRG,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+X2HIMTTW-window1,X2HIMTTW-campaign1,X2HIMTTW,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+PDXNPVZY-window1,PDXNPVZY-campaign1,PDXNPVZY,09:00–16:00,09:00,16:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+NE3BD523-window1,NE3BD523-campaign1,NE3BD523,08:00–11:00,08:00,11:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+IKB6U5XZ-window1,IKB6U5XZ-campaign1,IKB6U5XZ,08:00–20:00; two positions per day,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+LVTFCN9Z-window1,LVTFCN9Z-campaign1,LVTFCN9Z,Approximately 55-minute first session plus two-minute questionnaire; indoor post-test afterwards,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+UK8GPTH2-window1,UK8GPTH2-campaign1,UK8GPTH2,"08:00–20:00; survey windows 08:00–10:00, 13:00–15:00, 18:00–20:00",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+XAFTYKTR-window1,XAFTYKTR-campaign1,XAFTYKTR,11:00–18:00,11:00,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+T9W5V9HG-window1,T9W5V9HG-campaign1,T9W5V9HG,"06:00–09:00, 12:00–15:00 and 18:00–21:00 CEST",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+YDVVCGZX-window1,YDVVCGZX-campaign1,YDVVCGZX,Summer 07:00–09:00; 12:00–14:00; 17:00–19:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+SHNGCXEE-window1,SHNGCXEE-campaign1,SHNGCXEE,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+ZHC3RAQL-window1,ZHC3RAQL-campaign1,ZHC3RAQL,Approximately noon–17:00; Table 1 gives 12 March 12:30–16:50,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+Q8KKBM33-window1,Q8KKBM33-campaign1,Q8KKBM33,07:00–19:00,07:00,19:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+N6KIE29K-window1,N6KIE29K-campaign1,N6KIE29K,Summer 09:30–19:00; winter 09:30–17:30,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+FLT3RHNW-window1,FLT3RHNW-campaign1,FLT3RHNW,08:00–11:59; 12:00–14:59; 15:00–17:59; 18:00–20:59,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+UIWKUGWW-window1,UIWKUGWW-campaign1,UIWKUGWW,10:00–17:00,10:00,17:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+FWIPXB9T-window1,FWIPXB9T-campaign1,FWIPXB9T,09:00–17:00,09:00,17:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+FHQ3AUJ7-window1,FHQ3AUJ7-campaign1,FHQ3AUJ7,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+MES3FGQF-window1,MES3FGQF-campaign1,MES3FGQF,Winter 09:00–17:00; spring and summer 09:30–17:30,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+QKMDGZCD-window1,QKMDGZCD-campaign1,QKMDGZCD,Walks repeated at 12:00 and 14:00; each 30–40 minutes,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+QTSARLNB-window1,QTSARLNB-campaign1,QTSARLNB,09:00–17:30,09:00,17:30,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+32D8Q5SH-window1,32D8Q5SH-campaign1,32D8Q5SH,"29 October 10:00–12:00/16:00–18:00; other dates afternoon, 16:00–20:00 depending on day",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+N7YM6PD7-window1,N7YM6PD7-campaign1,N7YM6PD7,12:00–16:00,12:00,16:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+M7BHCHPC-window1,M7BHCHPC-campaign1,M7BHCHPC,09:00–18:00,09:00,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+XLQJEM3W-window1,XLQJEM3W-campaign1,XLQJEM3W,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+K22ZCYRE-window1,K22ZCYRE-campaign1,K22ZCYRE,"Morning preparation 09:30, outdoor walk 10:00–11:00; afternoon session 12:30–14:30; questionnaires every 5 minutes",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+2FYB6QCC-window1,2FYB6QCC-campaign1,2FYB6QCC,"10:00–12:00 and 12:30–14:30; each experiment two hours, outdoor stage one hour",,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+R25P482S-window1,R25P482S-campaign1,R25P482S,13:30–18:00,13:30,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+5U2TNVMD-window1,5U2TNVMD-campaign1,5U2TNVMD,10:00–13:00; three one-hour experiments per day,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+XAHVYPMQ-window1,XAHVYPMQ-campaign1,XAHVYPMQ,08:00–18:00,08:00,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+X9W76WKA-window1,X9W76WKA-campaign1,X9W76WKA,Outdoor survey 06:00–20:00; heat-perception observations once daily,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.
+X9W76WKA-window2,X9W76WKA-campaign2,X9W76WKA,Once daily,,,relative_frequency,,
+KGNEW4RS-window1,KGNEW4RS-campaign1,KGNEW4RS,,,,unresolved,,Local clock time as reported. Timezone has not been inferred.
+GTDJZRWB-window1,GTDJZRWB-campaign1,GTDJZRWB,09:00–18:00,09:00,18:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+KCN2BXUJ-window1,KCN2BXUJ-campaign1,KCN2BXUJ,17:00–19:00,17:00,19:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+L4CRHQIN-window1,L4CRHQIN-campaign1,L4CRHQIN,09:00–17:00,09:00,17:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+GRYPZX57-window1,GRYPZX57-campaign1,GRYPZX57,08:00–20:00,08:00,20:00,normalized_single_interval,,Local clock time as reported. Timezone has not been inferred.
+8IIMRKJE-window1,8IIMRKJE-campaign1,8IIMRKJE,06:00–11:00 and 15:00–19:00,,,reported_conditional_or_relative,,Local clock time as reported. Timezone has not been inferred.

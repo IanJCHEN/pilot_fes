@@ -1,0 +1,28 @@
+112                                                          D. Lai et al. / Building and Environment 77 (2014) 110e118
+
+   The mean radiant temperature, Tmrt, is deﬁned as the uniform    point scale for thermal sensation votes. Overall comfort was rated
+surrounding temperature in an imaginary enclosure in which the    on a three-point scale: uncomfortable, acceptable, and comfortable
+radiant heat transfer from a human body to the enclosure surfaces    corresponding to   1, 0, 1 respectively. The four preferred climate
+is equal to the heat transfer to the surfaces of an actual enclosure    parameters, air temperature, global solar radiation, wind speed,
+with non-uniform temperatures [27]. Calculation of Tmrt was per-    and relative humidity, were rated on a three-point scale. A total of
+formed according to the ISO 7726 standard, namely:               1565 effective questionnaires (525, 601, and 439 for the cold,
+                                                                      shoulder, and hot seasons, respectively) were collected in this
+      "                                         #1
+                                                                             4                    study.                     4   1:10   108V0:6aTmrt ¼   Tg þ 273  þ                Tg   Ta     273     (1)
+                       3D0:4
+                                                                                    2.3. Thermal comfort indices
+
+where D is globe diameter (¼ 0.07 m in this study) and 3 is emis-
+                                                                        This investigation compared several different thermal comfortsivity (¼ 0.95 for a black globe).
+                                                                         indices: Predicted Mean Vote (PMV), physiological equivalent    Fig. 2 shows the questionnaire used to collect subjective data in
+                                                               temperature (PET), and Universal Thermal Climate Index (UTCI).this investigation. The ﬁrst part of the questionnaire recorded the
+personal information, activity level, and clothing level of the sub-
+jects. The second section collected data related to their thermal      2.3.1. Predicted Mean Vote (PMV)
+comfort and their preference votes (PV) in regard to the weather     PMV is a thermal index developed by Fanger [28] on the basis of
+parameters. Thermal sensation was rated on the ASHRAE seven-     test data for 1565 subjects in an indoor setting. PMV predicts the
+
+
+
+
+
+                                                                  Fig. 2. Thermal comfort questionnaire used in this study.

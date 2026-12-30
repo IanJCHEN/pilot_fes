@@ -1,0 +1,12 @@
+﻿response_type,definition
+binary,"Two mutually exclusive response alternatives, including non-yes/no alternatives."
+single_choice,Nominal or grouped numeric alternatives with one intended selection.
+multiple_choice,Checklist supporting concurrent responses. Explicit instruction or semantic inference is recorded.
+categorical_choice_unspecified,Closed alternatives whose permitted number of selections is unstated.
+ordinal_scale,Ordered verbal categories or bins. Scale points count the discrete alternatives.
+likert_scale,Agreement/disagreement or evaluative Likert-type categories. The construct distinguishes attitude from sensation.
+graphic_rating_scale,Line with anchors and intermediate tick marks. Anchors are stored as options and scale_points is null when discrete scoring is unconfirmed.
+open_text,"Free text, including fill-in fields and conditional Other answers."
+open_numeric,Unbounded numeric entry. Source units are stored only when printed.
+date,Survey date entry with the printed format recorded.
+time,Survey time entry with the printed format recorded.

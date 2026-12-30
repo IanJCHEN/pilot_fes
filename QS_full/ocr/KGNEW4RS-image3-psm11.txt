@@ -1,0 +1,83 @@
+Winter
+
+Spring/Summer
+
+head:
+
+head:
+
+“e.
+
+1
+
+OHat
+
+O Scarf
+
+Oat
+
+i)
+
+Upper Body
+
+Upper Body
+
+USleeveless Vest
+
+0.06
+
+OSleeveless Vest 0.06
+
+OShort-sleeve T-shirt 0.08
+
+OT-shirt 0.06
+
+OLong-sleeve T-shirt
+
+0.25
+
+OShort-sleeve T-shirt 0.08
+
+OLong underwear top 0.20
+
+DLong-sleeve T-shirt 0.25
+
+i;
+
+OiSweater 0.28
+
+ODress 0.33
+
+OJack/Coat
+
+0.48
+
+OJacket/coat
+
+0.36
+
+Lower Body:
+
+Lower Body:
+
+OLong underwear bottoms 0.20
+
+OShorts
+
+0.08
+
+OStraight trousers(thin/thick) 0.24/0.28
+
+OStraight trousers(thin)
+
+0.24
+
+OSkirt 0.23
+
+OSkirt 0.14
+
+|
+
+DLong dress(thick)
+
+0.47

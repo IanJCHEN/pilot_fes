@@ -1,0 +1,51 @@
+{
+  "collection_papers": 66,
+  "instruments": 71,
+  "atomic_question_fields": 1458,
+  "response_options": 5398,
+  "form_image_count": 80,
+  "source_documents": 73,
+  "papers_with_city": 64,
+  "papers_with_site_count": 63,
+  "papers_with_reported_fieldwork_description": 63,
+  "papers_with_calendar_bounds": 59,
+  "papers_with_reported_time_description": 54,
+  "incomplete_response_items": 13,
+  "papers_with_incomplete_response_items": 3,
+  "primary_category_counts": {
+    "personal": 253,
+    "administrative": 158,
+    "thermal": 238,
+    "health": 29,
+    "behavioural": 336,
+    "psychological": 168,
+    "environmental": 270,
+    "social": 6
+  },
+  "response_type_counts": {
+    "open_numeric": 110,
+    "open_text": 161,
+    "date": 38,
+    "time": 46,
+    "graphic_rating_scale": 79,
+    "binary": 144,
+    "multiple_choice": 110,
+    "ordinal_scale": 439,
+    "single_choice": 153,
+    "categorical_choice_unspecified": 42,
+    "likert_scale": 129,
+    "time_interval": 2,
+    "response_format_unresolved": 1,
+    "ranking": 4
+  },
+  "calendar_precision_counts": {
+    "month": 16,
+    "day": 40,
+    "unresolved": 7,
+    "year": 3
+  },
+  "unlabelled_position_options": 281,
+  "quality_issue_rows": 40,
+  "independent_transcription_accuracy": null,
+  "mcp_membership_verified": true
+}

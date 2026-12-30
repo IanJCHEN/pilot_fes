@@ -1,0 +1,35 @@
+www.nature.com/scientificreports/
+
+
+
+
+
+                                     Fig. 2.   Questionnaire.
+
+
+                            The UTCI calculation formula is as follows: Formula (2) 8:
+                                         UTCI = Tamb + K −(a × MRT + b × Icl + c × fcl × Icl)                        (2)
+                             where, UTCI is the universal thermal comfort index, Tamb is the ambient temperature, K is the thermal radiation
+                            temperature calculated according to the ambient humidity, MRT is the average radiation temperature, Icl is the
+                            thermal resistance coefficient of clothing, fcl is the ratio of clothing surface area, a, b, c is a series of coefficients,
+                          which need to be calculated according to the actual situation.
+                            The SET calculation formula is as follows: Formula (3) 6 :
+                                                                                           [(ra1 + ra2)/2](Ta −Tr)  M
+                                            SET = 0.5 Ta + Tr +              +                              (3)                                                                                                               rs + (ra1 + ra2)/2   W
+                             where, SET refers to the standard effective temperature, where Ta represents the air temperature, Tr signifies the
+                               radiation temperature, ra1, and ra2 denote the convective heat transfer coefficients of the two sides of the human
+                         body facing the wall within the room, rs represents the combined radiation heat transfer coefficients of each
+                               surface within the room, M corresponds to the metabolic rate, and W signifies the adiabatic heat of the clothing.
+                                In this study, the Rayman software will be employed to compute the SET, UTCI, and PET indices. The calcu-
+                                 lation process involves inputting both meteorological data and individual parameter data. The meteorological
+                            parameters include air temperature (Ta), relative humidity (RH), wind speed (Va), and solar radiation (G). On
+                              the other hand, the individual parameter data encompasses clothing thermal resistance and activity metabolic
+                                    rate. Through the integration of these data sets, the software facilitates the computation of the desired thermal
+                            comfort indices.
+
+
+
+
+Scientific Reports |    (2024) 14:21253  |                https://doi.org/10.1038/s41598-024-71805-5                                          5
+
+                                                                                                                                               Vol.:(0123456789)

@@ -1,0 +1,175 @@
+FBRPLKFE
+
+GFRABKS
+
+©) INSTITUTE OF
+
+The Chinese University of Hong Kong
+
+City University of Hong Kong
+
+Cc
+
+— Future Cities
+
+Bers
+
+ay
+
+Outdoor Thermal Comfort Survey
+
+Survey No.:
+
+Name of Interviewer:
+
+Location:
+
+Date:
+
+Start Time:
+
+Interviewer’s observation
+
+A
+
+0 1. Yes
+
+0 2.No
+
+Is the interviewee under direct sunlight?
+
+What was the interviewee doing just before the interview?
+
+0 1. Sitting
+
+D 2. Standing
+
+OD 3. Walking
+
+0 4. Exercise
+
+Have you done this questionnaire before?
+
+0 1. Yes
+
+D 2. No (If the answer is “Yes”, the interview will be terminated.)
+
+Have you been staying in Hong Kong in the past 6 months?
+
+0 1. Yes
+
+0 2.No
+
+In the past 15 minutes, have you been to (or stayed in) indoor spaces with air-conditioning or heating system (including
+
+bus, taxi, minibus, etc)?
+
+D 1. Yes
+
+0 2.No
+
+What were you doing in the past 15 minutes?
+
+0 1. Waiting for people or cars
+
+0 2. Resting
+
+0 3. Standing
+
+O 4. Sitting
+
+OS. Working
+
+O 6. Grocery shopping
+
+O17. Passing by
+
+0 8. Doing exercises
+
+0 9. Others:
+
+How are you feeling now in terms of thermal perception? (Thermal Sensation Vote)
+
+(7-point scale from +3 to -3 according to the ASHRAE thermal sensation scale)
+
+O-3.Cold O-2.Cool O-1. Slightly Cool 00. Neither Cold nor Hot O +1. Slightly Warm O1+2.Warm O +3. Hot
+
+Do you find this environment...
+
+0 0. Comfortable
+
+0 -1. Slight uncomfortable
+
+0-2. Uncomfortable
+
+0-3. Very uncomfortable
+
+Please state how you would prefer it to be now.
+
+0 -3. Much Cooler
+
+0 -2. Cooler
+
+0 -1. Slightly Cooler
+
+OO. Neither Cooler nor Warmer
+
+0 +1. Slightly Warner
+
+0 +2. Warmer
+
+0 +3. Much Warmer
+
+On a personal level, this environment is for me...
+
+0 0. Acceptable rather than unacceptable O 1. Unacceptable rather than acceptable
+
+Do you agree that it is aesthetically pleasing (or beautiful) here?
+
+0 -2. Strongly Disagree
+
+O -1. Disagree
+
+OO. Neutral
+
+0 +1. Agree
+
+0 +2. Strongly Agree
+
+10
+
+Do you agree that it is quiet/calm here?
+
+0 -2. Strongly Disagree
+
+O -1. Disagree
+
+OO. Neutral
+
+0 +1. Agree
+
+O +2. Strongly Agree
+
+11.
+
+Age of the interviewee:
+
+12.
+
+Sex of the interviewee:
+
+0 1. Male
+
+0 2. Female
+
+0 3. Preferred not to be revealed
+
+13/14. Height and weight of the interviewee
+
+19
+
+cm
+
+20.
+
+kg

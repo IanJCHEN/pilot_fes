@@ -1,0 +1,175 @@
+L. Li et al.
+
+Energy & Buildings 329 (2025) 115265
+
+nas
+
+I
+
+Outdoor thermal comfort questionnaire for older people
+
+I
+
+Date
+
+Time :
+
+Location:
+
+Hometown:
+
+I
+
+Gender:
+
+Age
+
+Height
+
+Weight
+
+Part1. Personal information
+
+1. Please tick the clothing combination you are wearing at this moment
+
+Head: OHat OScarf
+
+Upper body:D Sleeveless Vest T-shirt(Short-sleeve T-shirt O1Long-sleeve T.shirt) Long underwear top LJSweater ODress DJack/Coat
+
+Lower body: Long underwear bottoms OShorts OStraight trousers(thin) DStraight trousers(thick) Skirts(1Short skirts OLong skirts)
+
+Dress (Short sleeve dress Long sleeve dress)
+
+Feet :Socks OShoes DBoots
+
+If this subject wear other clothes please specify:
+
+2. What have you been doing for the past 20 minutes?
+
+UiIntense activity 0 Moderate intensity activity DLow intensity activity
+
+Part2. Thermal perception
+
+3.What is your current thermal sensation?
+
+OCold
+
+OCool
+
+OSlightly cool
+
+ONeutral
+
+OSlightly warm
+
+OWarm
+
+OHot
+
+(-3)
+
+(-2)
+
+2)
+
+(0)
+
+()
+
+(2)
+
+(3)
+
+4.What is your current thermal comfort?
+
+OVery comfortable(-3) Duncomfortable(-2) OSlightly uncomfortable(-1) ONeutral(0) OSlightly comfortable(1) KComfortable(2)
+
+OVery Comfortable(3)
+
+5.What is your acceptable level for the current thermal environment?
+
+OUnacceptable(-1) DAcceptable(1)
+
+6.What is your preference for current meteorological parameters?
+
+Air temperature
+
+: OWarmer(1) ONo change(0) OCooler(-1)
+
+Relative humidity: 0 Wetter(1)
+
+ONo change(0) ODrier(-1)
+
+Wind speed
+
+: OHigher(1)
+
+ONo change(0) OLower(-1)
+
+Solar radiation
+
+: OStronger(1) CANo change(0) OWeaker(-1)
+
+Part3. Factors affecting thermal perception in the elderly
+
+7.How long have you lived in the local area?
+
+00-5 years 06-10 years 0111-20 years 121-30 years (More than 30 years
+
+8.Are you coming alone or with a companion?
+
+OSingle Multiplayer
+
+9.What is your purpose here?
+
+OSocializing OExercise OPassing by/Short stay D Sunbathing etc.
+
+10. How satisfied are you with the current space?
+
+ODissatisfied(-1) A] Moderate(0) OSatisfied(1)
+
+11.What is your household income?
+
+OBelow 30,000 yuan
+
+(30,000-50,000 yuan
+
+(150,000-100,000 yuan
+
+1100,000-200,000 yuan
+
+(200,000-300,000 yuan (1300, 000-400, 000 yuan (1400,000-5000,000 yuan (15,000,000 yuan or more
+
+12.Do you suffering from one or more of the following diseases:
+
+(1)Cerebrovascular Diseases: (hypertension O Coronary heart disease DHigh cholesterol MHeart disease etc.)
+
+(2)Respiratory diseases
+
+:«( ORhinitis OCough Pneumonia Asthma OBronchitis etc.)
+
+(3) Endocrine diseases
+
+:«( Diabetes DOsteoporosis DObesity OGout Thyroid disease etc.)
+
+(4)0 Health
+
+13. In the current season, when you feel cold/hot outside, without returning indoors, you will:
+
+Cold: Moving to sunshine DAdding clothes
+
+OTaking exercise Drinking hot water
+
+I
+
+Hot : Mowing to the shade DRemoving clothing DUsing umbrella OPutting hat on ODrinking water
+
+I
+
+I
+
+I
+
+ee |
+
+Fig. 4. Thermal comfort questionnaire.

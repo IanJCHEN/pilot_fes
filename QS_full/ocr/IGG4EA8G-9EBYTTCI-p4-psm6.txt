@@ -1,0 +1,53 @@
+X. Chen et al. Building and Environment 143 (2018) 548-560
+Table 2
+Basic physiological parameters of subjects.
+
+Age Height (m) Weight (kg) BMI (kg/m?)
+
+Max. Min. Mean Max. Min. Mean Max. Min. Mean Max. Min. Mean
+29 22 23.9 1.83 1.52 1.67 85 42 66.56 25.77 16.41 21.85
+the authors’ experience and local climate characteristics. Finally, the took them to walk this route. Thereby, it was found that the subjects
+TSV was rated on an eleven-point scale (i.e., —5, “unbearably cold”; took approximately 15 min to cover the distance. When they reached
+—4, “very cold”; —3, “cold”; —2, “cool”; —1, “slightly cool”; 0, the square, they could freely arrange their activities: they could stay on
+“neutral”; 1, “slightly warm”; 2, “warm”; 3, “hot”; 4, “very hot”; 5, the square or walk into the educational building as long as they filled
+“unbearably hot”). In addition, the TCV adopted a seven-point scale out the questionnaires before they entered the educational building. To
+(i.e., —3, “very uncomfortable”; —2, “uncomfortable”; —1, “slightly acquire a comprehensive understanding of the outdoor thermal comfort
+uncomfortable”; 0, “neutral”; 1, “slightly comfortable”; 2, “comfor- during daytime, the subjects were asked to repeat the procedure in
+table”; 3, “very comfortable”). The preference votes and importance three different day periods (e.g., from 7 a.m. to 9 a.m., from 11 a.m. to
+ranking involved the climatic parameters, which included T,, RH, Va, 13 p.m., and from 5 p.m. to 6 p.m.) for each day of the investigation.
+and G. The preference votes were given on a 3-point scale (i.e., “de- The subjects were asked to fill out the questionnaires on their own and
+
+crease”, “no change”, “increase”) and reflected the subjects’ thermal not to talk with others about the questions in the survey.
+demands with regard to the different climate parameters. In the im-
+portance ranking, the subjects selected these parameters in the des-
+cending order of importance with regard to the thermal sensation. 2.3. Micrometeorological measurement
+Moreover, the questionnaire contained a question regarding the sub-
+jects' health condition aimed to prevent the subjects from filling out the The outdoor micrometeorological parameters, which included T,,
+questionnaire when they were unhealthy. RH, Vz, and G, were recorded constantly every 1 min through a HOBO
+weather station located approximately 1.5m above the rooftop of a
+2.2.3. Survey campaign building within the study area. The globe temperature (T,) was re-
+The questionnaire survey was an approximately year-long tracking corded every 15 min with a 150mm black bulb thermometer. All in-
+study of outdoor thermal sensation and comfort. The survey campaign struments were compliant with the ISO 7726 standard [29]. Table 3
+began on April 28, 2016, lasted until April 27, 2017, and excluded the lists the information of the sensors used to measure the micro-
+winter vacation period. The questionnaire investigation was conducted meteorological parameters. The measured micrometeorological data
+approximately once per week on average, and rainy and snowy days were considered as a benchmark of the microclimate in the campus area
+were avoided. To avoid the possible influence of indoor environment, and disregarded local meteorological differences.
+the subjects were asked to walk a prescribed route from their dormi- The building where weather station was placed had a height of
+tories to the educational building. Locations of the dormitories and the 10 m. Therefore, the wind speed data were corrected by Equation (1) in
+educational building, and the prescribed route are shown in Fig. 3. The order to reflect the true wind speed at the pedestrian level on the
+distance of the route is measured by the rangefinder of Google Earth. ground.
+Before the investigation, the subjects were asked to record the time it
+X BbMaspeige1216 : X Thermal Comfort Questionn..  :
+B.A B.Thermal environment evaluation
++5, SERS AIOE +5. TSV (Thermal Sensation Vote)
+FABRE unbearably cold
+BS { very cold
+*% cold
+On O cool :
+bias slightly cool
+te neutral
+TE slightly warm
+Al warm
+is = hot
+Fig. 2. Left: A digital outdoor thermal sensation and comfort questionnaire used in this paper. Right: An English copy of the questionnaire.
+551

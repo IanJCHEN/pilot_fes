@@ -1,0 +1,91 @@
+Y. Xie et al. Building and Environment 216 (2022) 109039
+Appendix A. Questionnaire [8] K. Shaaban, D. Muley, D. Elnashar, Temporal variation in walking behavior: an
+empirical study, Case Stud. Transport Pol. 5 (2017) 671-680, https://doi.org/
+. a . 10.1016/j.cstp.2017.07.001.
+1. What is the most accurate description of your thermal sensation [9] L.J. Carr, S.I. Dunsiger, B.H. Marcus, Walk Score™ as a global estimate of
+feeling at this moment? neighborhood walkability, Am. J. Prev. Med. 39 (2010) 460-463, https://doi.org/
+10.1016/j.amepre.2010.07.007.
+. . [10] H. Jin, S. Liu, J. Kang, Thermal comfort range and influence factor of urban
+A. Very cold; B. Cold; C. Cool; D. Slightly cool; E. Neutral; F. Slightly pedestrian streets in severe cold regions, Energy Build. 198 (2019) 197-206,
+warm; G. Warm; H. Hot; I. Very hot. https://doi.org/10.1016/j.enbuild.2019.05.054.
+[11] S.W. Kim, R.D. Brown, Pedestrians’ behavior based on outdoor thermal comfort
+. : ue and micro-scale thermal environments, Austin, TX, Sci. Total Environ. 808 (2022)
+; 9 > » TX,
+2. What is the sun’s relative position to you? 152143, https://doi.org/10.1016/j.scitotenv.2021.152143.
+[12] L.S.H. Lee, P.K. Cheung, C.K.W. Fung, C.Y. Jim, Improving street walkability:
+A. In front of me; B. Behind me; C. At my left side; D. At my right side; Diometeorological assessment of articiar paral shade structures in summer
+“14: sunny conditions, Int. J. Biometeorol. 64 (2020) 547-560, https://doi.org/
+E. Cloudy/Shaded by buildings/Shaded by trees. 10.1007/s00484.019-01840-9,
+[13] K. Labdaoui, S. Mazouz, M. Moeinaddini, M. Cools, J. Teller, The Street Walkability
+3. What is the most accurate description of your thermal comfort and Thermal Comfort Index (SWTCI): a new assessment tool combining street
+. design measurements and thermal comfort, Sci. Total Environ. 795 (2021) 148663
+D) . .
+status at this moment? https://doi.org/10.1016/j.scitotenv.2021.148663.
+[14] Y. Zhang, J. Liu, Z. Zheng, Z. Fang, X. Zhang, Y. Gao, Y. Xie, Analysis of thermal
+A. I feel very uncomfortable; B. I feel uncomfortable; C. I feel neither comfort during movement in a semi-open transition space, Energy Build. 225
+comfortable nor uncomfortable; D. I feel comfortable; E. I feel very (2020) 110312, https://doi.org/10.1016/j.enbuild.2020.110312, :
+[15] J. Li, J. Niu, T. Huang, C.M. Mak, Dynamic effects of frequent step changes in
+comfortable. outdoor microclimate environments on thermal sensation and dissatisfaction of
+pedestrian during summer, Sustain. Cities Soc. (2022) 103670, https://doi.org/
+4. What is your evaluation of the air temperature at this moment? 10,1016 /).2c8.2022,103670, ; ; ; ;
+[16] T.-P. Lin, Thermal perception, adaptation and attendance in a public square in hot
+and humid regions, Build. Environ. 44 (2009), https://doi.org/10.1016/j.
+A. Very low; B. Low; C. A little bit low; D. Just right; E. A little bit buildenv.2009.02.004, 2017-2026.
+high; F. High; G. Very high. [17] S. Lenzholzer, S. de Vries, Exploring outdoor thermal perception—a revised model,
+Int. J. Biometeorol. 64 (2020) 293-300, https://doi.org/10.1007/s00484-019-
+01777-z.
+5. What is your evaluation of the sunlight at this moment? [18] J.F. Nicol, M.A. Humphreys, Thermal comfort as part of a self-regulating system,
+Build. Res. Pract. 1 (1973) 174-179.
+. . . . . dap. . . [19] J.F. Nicol, M.A. Humphreys, Adaptive thermal comfort and sustainable thermal
+A. Very weak; B. Weak; C. A little bit weak; D. Just right; E. Alittle bit standards for buildings, Energy Build. 34 (2002) 563-572, https://doi.org/
+strong; F. Strong; G. Very strong. 10.1016/S0378-7788(02)00006-3.
+[20] R.J. de Dear, G.S. Brager, Developing an adaptive model of thermal comfort and
+. . : . 9 preference, Build. Eng. 104 (1998) 19.
+6. What is your evaluation of the wind speed at this moment? [21] ASHRAE Standard Committee, ANSI/ASHRAE Standard 55-2017: “Thermal
+Environmental Conditions for Human Occupancy,”, ASHRAE, Atlanta USA, 2017.
+A. Very weak; B. Weak; C. A little bit weak; D. Just right; E. A little bit [22] ASHRAE Standard Committee, 2017 ASHRAE Handbook: Fundamentals, SI edition,
+ASHRAE, Atlanta, USA, 2017.
+strong; F. Strong; G. Ve strong. > ° °
+8 8 8 G. Vv ty 8 [23] A. Middel, N. Selover, B. Hagen, N. Chhetri, Impact of shade on outdoor thermal
+comfort—a seasonal field study in Tempe, Arizona, Int. J. Biometeorol. 60 (2016)
+7. What is your evaluation of the humidity at this moment? 1849-1861, https://doi.org/10.1007/s00484-016-1172-5.
+[24] X. Chen, P. Xue, L. Liu, L. Gao, J. Liu, Outdoor thermal comfort and adaptation in
+. . . . . severe cold area: a longitudinal survey in Harbin, China, Build. Environ. 143
+A. Very dry; B. Dry; C. A little bit dry; D. Just right; E. A little bit (2018) 548-560, https://doi.org/10.1016/j.buildenv.2018.07.041.
+humid; F. Humid; G. Very humid. [25] J. Yu, G. Cao, W. Cui, Q. Ouyang, Y. Zhu, People who live in a cold climate:
+thermal adaptation differences based on availability of heating, Indoor Air 23
+: sng (2013) 303-310, https://doi.org/10.1111/ina.12025.
+8. What is the most accurate description of your level of accept- [26] Y.-C. Wu, A. Mahdavi, Assessment of thermal comfort under transitional
+ability for the current thermal environment? conditions, Build. Environ. 76 (2014) 30-36, https://doi.org/10.1016/j.
+buildenv.2014.03.001.
+A. Very unacceptable, I would like to go indoors immediately: [27] E.L. Kriiger, C.A. Tamura, P. Brode, M. Schweiker, A. Wagner, Short- and long-term
+om y P ? 8g ae : Y> acclimatization in outdoor spaces: exposure time, seasonal and heatwave
+B. Slightly unacceptable, but I can bear with it for a while; adaptation effects, Build. Environ. 116 (2017) 17-29, https://doi.org/10.1016/j.
+C. There is no feeling of unacceptance, I neither hate it nor like it; buildenv.2017.02.001.
+D. Very acceptable, I would like to stay here for a bit longer [28] C.K.C. Lam, S. Cui, J. Liu, X. Kong, C. Ou, J. Hang, Influence of acclimatization and
+. y P , y ger. short-term thermal history on outdoor thermal comfort in subtropical South China,
+Energy Build. 231 (2021) 110541, https://doi.org/10.1016/j.
+References enbuild.2020.110541.
+[29] K.K.L. Lau, Y. Shi, E.Y.Y. Ng, Dynamic response of pedestrian thermal comfort
+[1] B. Sun, A. Ermagun, B. Dan, Built environmental impacts on commuting mode under outdoor transient conditions, Int. J. Biometeorol. 63 (2019) 979-989,
+choice and distance: evidence from Shanghai, Transport. Res. Transport Environ. [30] pips dol org’ ee oon Nace th daptive th 1 fort model
+52 (2017) 441-453, https://doi.org/10.1016/j.trd.2016.06.001. 7 Farkanson, We Ge Wat, G- Srager, Nucging tne acaprive termar comlort mode!
+[2] H. Millward, J. Spinney, D. Scott, Active-transport walking behavior: destinations, Energy Build. 2 oe 2020) 109559, https://doi.org/10.1016/).
+durations, distances, J. Transport Geogr. 28 (2013) 101-110, https://doi.org/ enbule. . . . .
+10.1016/j.jtrangeo.2012.11.012 [31] M. Nikolopoulou, K. Steemers, Thermal comfort and psychological adaptation as a
+[3] A. Baobeid, M. Kog, S.G. Al-Ghamdi, Walkability and its relationships with health, Bude for designing pan spaces, nergy Build. 35 (2003) 95-101, https://doi.
+sustainability, and livability: elements of physical environment and evaluation [32] cK Vv . EK ak A ‘eae M Yok hari. A. Middel, L Scott-Fleming. R
+frameworks, Front. Built Environ. 7 (2021) 721218, https://doi.org/10.3389/ MANOS, Be Rosakay AA. Ca, Me NOKOMATL, fh. MCC EN 0” COTE Reming,
+fbuil.2021.721218. D. Brown, Planning for spectator thermal comfort and health in the face of extreme
+[4] H. Gilmour, Physically active Canadians, Health Rep. 18 (2007) 45. heat: the Tokyo 2020 Olympic marathons, Sci. Total Environ. 657 (2019) 904-917,
+[5] A.P. Rafferty, M.J. Reeves, H.B. McGee, J.M. Pivarnik, Physical activity patterns oer wpe / johns’ rer enna fort ti td
+among walkers and compliance with public health recommendations, Med. Sci. [33] Y. Peng, » Peng, he ts Smmermans, Expancec ComMOrE assessment In OUrCOor
+Sports Exerc. 34 (2002) 1255-1261. urban public spaces using Box-Cox transformation, Landsc. Urban Plann. 190
+[6] J. Pucher, L. Dijkstra, Promoting safe walking and cycling to improve public (2019) 103594, https://doi.org/10.1016/j Jandurbplan.2019.103594, .
+health: lessons from The Netherlands and Germany, Am. J. Publ. Health 93 (2003) [34] S. Lenzholzer, N.Y. van der Wulp, Thermal experience and perception of the built
+1509-1516 ° environment in Dutch urban squares, J. Urban Des. 15 (2010) 375-401, https://
+[7] S. Capri, M. Ignaccolo, G. Inturri, M. Le Pira, Green walking networks for climate doi.org/10.1080/13574809.2010.488030. . .
+change adaptation, Transport. Res. Transport Environ. 45 (2016) 84-95 [35] E. Jamei, P. Rajagopalan, Effect of street design on pedestrian thermal comfort,
+° . . . . Architect. Sci. Rev. 62 (2019) 92-111, https://doi.org/10.1080/
+00038628.2018.1537236.
+13

@@ -1,0 +1,41 @@
+T. Galindo, M.A. Hermida                                                                                                                    Building and Environment 138 (2018) 235–249
+
+
+
+
+
+                                                                Fig. 5. Questionnaire, part 3 and 4.
+
+
+according to the climate, being necessary to validate its simulations     according to the statistical procedure described by Ref. [17]; using the
+with measurements and questionnaires in situ [11].                 TSV in the ordinal logistic regression as the dependent variable, in
+                                                                       conjunction with the co-variable (PET) to evaluate the SEM factors. IBM
+2.6. Data analysis                                                SPSS Statistics Version 23 and Microsoft Excel 2013 were used for
+                                                                             calculations and graphics.
+   PET values were calculated using RayMan1.2 [51]. In the PET
+index, the clothing (clo) and the activity (W) are standardized for in-     3. Results
+doors in sedentary mode (0.9c, 80 W), since the variation of clothing
+and activity does not lead to signiﬁcant diﬀerences in PET values [49].     3.1. Eﬀects of the corporeal SEM factors on the TSV
+That was veriﬁed in RayMan1.2 with the present study; even the height,
+weight, age and sex only slightly impacted the PET value (between       The W value was obtained from Ref. [6] for each physical activity
+0.1 °C), and when introducing the Sky view factor (Fig. 1), the PET was     according to question 2.1a (last 30–60min) (Fig. 4), and the clo values
+not altered  either. For  this reason, studies without thermal ques-    were assigned based on the standards of Ref. [6] and [41] according to
+tionnaires assume the program's default (PET standard for clo and W)     question 4.6 (Fig. 5). For the ordinal logistic regression analysis, both
+[50], otherwise sample size averages have been used [17,52]. There-     clo and Met (Fig. 6 A–B) were categorized into intervals with a similar
+fore, from the 2321 surveys, the average values obtained were clo (0.8),    number of elements to ensure the representativeness of all the standard
+height (1.63 m), and weight (61.5 kg), and the mode was taken for age     assigned values within the analysis. The ﬁrst ordinal estimate of the
+(early adult, N = 1996, 86%), W (sitting 60 W, N = 1083, 47%) and sex     corporeal SEM factors indicates a statistical inﬂuence on the TSV of the
+(female, N = 1249, 54%). Aditionally, in the “Data ﬁle” the measured     level of clo and Met (CLO A-C). The overall ordinal regression model
+data also included: date, time, Ta (°C), RH (%), Va (m/s), global ra-    improved by 2,3% in the prediction ability on the TSV, when the sta-
+diation (W/m2) for Scale1, and Tmrt (°C) calculated by equation (1) for      tistically signiﬁcant corporeal-SEM factors on the TSV were included
+Scale2. Finally, the “Geographic data” for Cuenca-Ecuador was in-     (Table 2). Therefore, for this case study the corporeal SEM environment
+cluded.                                                              has a low inﬂuence, according to Nagelkerke's Pseudo-R2 (Pseudo-
+   PET values were grouped by 1 °C intervals (PETbin) [53], and the    R2 > 0.099 = very strong inﬂuence, Pseudo-R2 > 0.066 = strong in-
+TSV was averaged obtaining the mean TSV (MTSV) for each PETbin.     ﬂuence, Pseudo-R2 > 0.033 = medium inﬂuence, Pseudo-R2 ≤0.033
+Then, the eﬀect of the SEM factors in thermal perception was explored  = low inﬂuence).
+
+
+
+
+
+                                                                       240

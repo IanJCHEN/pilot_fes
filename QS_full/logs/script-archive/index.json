@@ -1,0 +1,87 @@
+[
+  {
+    "source": "scripts/01_prepare_corpus.py",
+    "archive": "logs/script-archive/final/01_prepare_corpus-0ea169efa757.py",
+    "sha256": "0ea169efa757c4f732aa26ebc2461e2dcd4889f582777a27bcf2d2d45140a9e0"
+  },
+  {
+    "source": "scripts/02_read_evidence.py",
+    "archive": "logs/script-archive/final/02_read_evidence-bd9550f40724.py",
+    "sha256": "bd9550f4072498138e96ac20804c71592b57223fab658d8552e0067c0538486f"
+  },
+  {
+    "source": "scripts/03_curate_full.py",
+    "archive": "logs/script-archive/final/03_curate_full-df05131a02b1.py",
+    "sha256": "df05131a02b1b7933e87f72d85cf1d1c0170937d5b7e3a66483ba75b6c7578e9"
+  },
+  {
+    "source": "scripts/04_verify_collection.py",
+    "archive": "logs/script-archive/final/04_verify_collection-ab054c8a52b3.py",
+    "sha256": "ab054c8a52b3054c94854c2b412567263974c11f7b04b84b8ea158e7649b401c"
+  },
+  {
+    "source": "scripts/05_build_database.py",
+    "archive": "logs/script-archive/final/05_build_database-8f7477b0d2b7.py",
+    "sha256": "8f7477b0d2b73d86a5a6f651946027d6537165901951ad02d98d53176d04f85f"
+  },
+  {
+    "source": "scripts/06_reports_and_diagnosis.py",
+    "archive": "logs/script-archive/final/06_reports_and_diagnosis-13dab55df3b0.py",
+    "sha256": "13dab55df3b05f5e1ccc7e674a0f0350751114e6ac20de7cb3d36d0eb6495b6c"
+  },
+  {
+    "source": "scripts/07_validate_inventory.py",
+    "archive": "logs/script-archive/final/07_validate_inventory-6ddadf28c101.py",
+    "sha256": "6ddadf28c101cc64cea7c19ce3a2a7823c3e2e0d4445066b56941f35e273933e"
+  },
+  {
+    "source": "scripts/08_record_process.py",
+    "archive": "logs/script-archive/final/08_record_process-b0f62db3e864.py",
+    "sha256": "b0f62db3e8641bc5ff6012ee570dd9f0863af64e36fe7de82f59cb4431729cc6"
+  },
+  {
+    "source": "scripts/curation_additional_instruments.py",
+    "archive": "logs/script-archive/final/curation_additional_instruments-823950799483.py",
+    "sha256": "823950799483b777c5ac2a911f07a211ef5022959dc3dca8c0d8074d95c2fb0f"
+  },
+  {
+    "source": "scripts/curation_batch02.py",
+    "archive": "logs/script-archive/final/curation_batch02-dd4e6a662572.py",
+    "sha256": "dd4e6a662572c6ae91307bb57cb55efe8c74c0112591dcc3042653a0f7d95f8e"
+  },
+  {
+    "source": "scripts/curation_batch03.py",
+    "archive": "logs/script-archive/final/curation_batch03-e37bf7766136.py",
+    "sha256": "e37bf77661366f660ee461cec1c7567541f6a654abca7f94a324322b6a1b4ac6"
+  },
+  {
+    "source": "scripts/curation_batch04.py",
+    "archive": "logs/script-archive/final/curation_batch04-e9b2e44da57b.py",
+    "sha256": "e9b2e44da57b2922a0aa44e51f50516b040b6f9e944b4bf3482e05330420cbc8"
+  },
+  {
+    "source": "scripts/curation_batch05.py",
+    "archive": "logs/script-archive/final/curation_batch05-7d935e2797c4.py",
+    "sha256": "7d935e2797c4d658ec6cb7c675560c5baf4e2a82c5da46f9ddb14f4232f4d3fe"
+  },
+  {
+    "source": "scripts/curation_batch06.py",
+    "archive": "logs/script-archive/final/curation_batch06-7f542024e69d.py",
+    "sha256": "7f542024e69da436b42517135127cf002c18669373c7a033a1817e5cc473aa03"
+  },
+  {
+    "source": "scripts/curation_batch07.py",
+    "archive": "logs/script-archive/final/curation_batch07-5f33ef0c2bb9.py",
+    "sha256": "5f33ef0c2bb9c0edf783c38d280297313bcbbe23742214d2b1ea88b5bfed4c65"
+  },
+  {
+    "source": "scripts/curation_quality.py",
+    "archive": "logs/script-archive/final/curation_quality-f928adf84074.py",
+    "sha256": "f928adf84074e9c3a5dc62dc2f974c92b6fe92c5c6edfda6e7cbca4727d84228"
+  },
+  {
+    "source": "data/schema.sql",
+    "archive": "logs/script-archive/final/schema-c1e92d77cc5f.sql",
+    "sha256": "c1e92d77cc5f8ec8dd5627c712944610b2a659a983559a16b23f81edd09a1066"
+  }
+]

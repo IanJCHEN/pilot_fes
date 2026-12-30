@@ -1,0 +1,45 @@
+Sustainability 2021, 13, 678                                                                                                                                                                    10 of 29
+
+
+
+
+                                                                                Table 3. Cont.
+
+
+                                                                          Knitwear (0.28)                Hoodie (0.3)                                   Jacket (0.35)
+
+                                                                     Woolen Jacket (0.45)           Wadded Jacket (0.5)                  Down Jacket (0.55)
+
+                                                                                                                                            Thermal Underwear
+                                                                Lower Part:                         Shorts (0.08)
+                                                                                                                                                                                               (0.1)
+                    Individual Activity     Clothing Insulation Level (Clo) on     Section 4
+                and Clothing        Human Body                       Thin Skirt (0.15)                 Dress (0.2)                                 Thick Skirt (0.25)
+
+                                                                          Thin Trouser (0.24)                             Thick Trouser (0.28)
+
+                                                                                                                          Thick
+                                                                                        Feet:               Thin Socks (0.02)                           Boots (0.08)
+                                                                                                                       Socks (0.05)
+
+                                                                                Leather Shoes (0.06)               Slippers (0.02)                             Sandal (0.02)
+
+                                                          −3 (Very Cold)             −2 ( Cold)                                −1(Cool)
+
+                                      Thermal Sensations Vote (TSV)         −0.5( Slightly Cool)              0 (Neutral)                                       0.5 (Slightly Warm)
+
+                                                                             1 (Warm)                       2 (Hot)                                    3 (Very Hot)
+
+     Section 5      Thermal Analysis                                             −1
+                                                          −2 (Very                       0 (Com-
+                                      Thermal Comfort Vote (TCV)                             (Slightly Un-                   1 (Slightly Comfortable)       2 (Very Comfortable)
+                                                                          Uncomfortable)                     fortable)
+                                                                                                 comfortable)
+
+                                                                             Quite Unacceptable (1)                             Just Unacceptable (2)                                      Thermal Acceptability Vote (TAV)
+                                                                             Quite Acceptable (3)                                Just Acceptable (4)
+
+                                                                        Wearing Gloves                    Utilizing Umbrella                        Wearing a Hat
+     Section 6       Alterations            Adaptive Behaviors (AB)               Staying Under the Sun                       Going to the shaded place
+
+                                                                            Taking off clothes                 Putting on Extra Clothes               No Changes

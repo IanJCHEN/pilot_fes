@@ -1,0 +1,41 @@
+﻿issue_id,paper_id,question_id,issue_type,detail,status
+DLMGBCJP-issue001,DLMGBCJP,,source_or_extraction_note,The +1 preference label reads Slightly Warner. Preserved source wording and numeric code; interpretation remains slightly warmer.,requires_review
+DLMGBCJP-issue002,DLMGBCJP,,source_or_extraction_note,Combined item 13/14 has blanks printed 19 and 20. Stored semantic height/weight subitems while retaining both printed numbering references.,requires_review
+DLMGBCJP-issue003,DLMGBCJP,,source_or_extraction_note,The activity item displays checkboxes without a maximum selection count. Stored cardinality unspecified and a separate conditional Other field.,requires_review
+XD6VK9K3-issue001,XD6VK9K3,,source_or_extraction_note,"Comfort is drawn as a line with intermediate ticks, three labeled anchors and an example mark. Stored graphic rating scale with three anchors and null scale_points; minor ticks do not establish scoring increments.",requires_review
+XD6VK9K3-issue002,XD6VK9K3,,source_or_extraction_note,Local-residence duration has an unlabelled free-entry blank. Stored open text with null unit; no months/years assumption.,requires_review
+XD6VK9K3-issue003,XD6VK9K3,,source_or_extraction_note,Height and weight fields have no printed units in Figure 4. Units remain null even though anthropometric units could be inferred.,requires_review
+XD6VK9K3-issue004,XD6VK9K3,,source_or_extraction_note,The final activity label is printed Siting. Retained the printed label; construct is activity.,requires_review
+NTXF2JYZ-issue001,NTXF2JYZ,,source_or_extraction_note,The second humidity response cell is printed Weak between Very dry and Slightly dry. Kept Weak verbatim; no replacement with Dry.,requires_review
+NTXF2JYZ-issue002,NTXF2JYZ,,source_or_extraction_note,Residence-duration alternatives 1-3 and 3-7 years share 3. Kept source categories; numeric boundary harmonization deferred.,requires_review
+NTXF2JYZ-issue003,NTXF2JYZ,,source_or_extraction_note,Questionnaire is split into five raster image strips. Native PDF text returns surrounding prose and caption. Reconstructed source region from the full page and extracted options with OCR plus visual review.,requires_review
+BFVKR4WF-issue001,BFVKR4WF,,source_or_extraction_note,Thermal-sensation prompt is unnumbered before question 1. Assigned a stable unnumbered label and retained source order.,requires_review
+BFVKR4WF-issue002,BFVKR4WF,,source_or_extraction_note,OCR confuses B1 with BI and A5/B5 with AS/BS. Visually verified the 18 identifiers on the full source page and retained their literal labels.,requires_review
+BFVKR4WF-issue003,BFVKR4WF,,source_or_extraction_note,"Initial manually selected crop clipped the right edge and question 8. Expanded PDF region to x=110..486, y=56..495 points and reran both OCR layouts; inspected complete region.",requires_review
+WJIG5IUR-issue001,WJIG5IUR,,source_or_extraction_note,"The Word XML prints Cold(3), duplicating Hot(3), while adjacent cool categories have negative codes. Kept source_code=3 and numeric_code=3 for Cold. A likely intended -3 is discussed as an unresolved source clarification, never substituted.",requires_review
+WJIG5IUR-issue002,WJIG5IUR,,source_or_extraction_note,"Acceptability categories are coded 1, 0.01, -0.01, -1. Preserved literal codes and ordinal ordering; numeric distances carry no interval-scale assumption.",requires_review
+KS9Q7E4P-issue001,KS9Q7E4P,KS9Q7E4P-obs.local_men,response_options_incomplete,Printed local-dress alternatives remain unresolved in the small image. Previous tentative label readings were withdrawn.,requires_review
+KS9Q7E4P-issue002,KS9Q7E4P,KS9Q7E4P-obs.local_women,response_options_incomplete,Printed local-dress alternatives remain unresolved in the small image. Previous tentative label readings were withdrawn.,requires_review
+KS9Q7E4P-issue003,KS9Q7E4P,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+KS9Q7E4P-issue004,KS9Q7E4P,,source_or_extraction_note,Some reproduced closed-response items have missing alternatives. See question options_status.,requires_review
+IGG4EA8G-issue001,IGG4EA8G,IGG4EA8G-personal.health,response_options_incomplete,"Methods identifies health screening. Exact question, response format and alternatives remain unresolved.",requires_review
+IGG4EA8G-issue002,IGG4EA8G,IGG4EA8G-personal.activity,response_options_incomplete,Activity checklist mentioned in methods; exact alternatives unavailable in displayed screenshot.,requires_review
+IGG4EA8G-issue003,IGG4EA8G,IGG4EA8G-personal.clothes,response_options_incomplete,Garment selection mentioned in methods; exact alternatives unavailable in displayed screenshot.,requires_review
+IGG4EA8G-issue004,IGG4EA8G,,source_or_extraction_note,Phone screenshot limits complete field and option recovery. Preference/ranking labels and complete scales use this paper’s methods p4.,requires_review
+IGG4EA8G-issue005,IGG4EA8G,,source_or_extraction_note,Some reproduced closed-response items have missing alternatives. See question options_status.,requires_review
+ARWBQYRG-issue001,ARWBQYRG,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+ARWBQYRG-issue002,ARWBQYRG,,source_or_extraction_note,Appendix 4 repeats Nervous. Appendix 6 repeats S8 in the last group and says two scenes above three columns. Printed anomalies are retained.,requires_review
+LVTFCN9Z-issue001,LVTFCN9Z,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+UK8GPTH2-issue001,UK8GPTH2,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+ZHC3RAQL-issue001,ZHC3RAQL,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+FLT3RHNW-issue001,FLT3RHNW,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review
+UIWKUGWW-issue001,UIWKUGWW,UIWKUGWW-accept.Air temperature,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue002,UIWKUGWW,UIWKUGWW-accept.Sunlight,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue003,UIWKUGWW,UIWKUGWW-accept.Wind speed,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue004,UIWKUGWW,UIWKUGWW-accept.Humidity,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue005,UIWKUGWW,UIWKUGWW-pref.temperature,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue006,UIWKUGWW,UIWKUGWW-pref.wind speed,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue007,UIWKUGWW,UIWKUGWW-pref.solar radiation,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue008,UIWKUGWW,UIWKUGWW-pref.humidity,response_options_incomplete,Only the first alternative is reproduced in this paper’s Table 2. Remaining alternatives are unresolved.,requires_review
+UIWKUGWW-issue009,UIWKUGWW,,source_or_extraction_note,Some reproduced closed-response items have missing alternatives. See question options_status.,requires_review
+2FYB6QCC-issue001,2FYB6QCC,,calendar_unresolved,"Absolute calendar bounds remain unresolved. Consult reported dates, source pages and methods text.",requires_review

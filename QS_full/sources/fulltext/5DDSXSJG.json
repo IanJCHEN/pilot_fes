@@ -1,0 +1,122 @@
+[
+  {
+    "block": 1,
+    "text": "Appendix A",
+    "tag": "p"
+  },
+  {
+    "block": 3,
+    "text": "Fig. A.Thermal comfort questionnaire (English translation from the original Chinese).",
+    "tag": "p"
+  },
+  {
+    "block": 6,
+    "text": "Appendix B",
+    "tag": "p"
+  },
+  {
+    "block": 7,
+    "text": "Table B. Volunteers’ attributes.",
+    "tag": "p"
+  },
+  {
+    "block": 8,
+    "text": "\nResident\nTourist\n\nTotal\n\nsample\nWinter\nSpring\nSummer\nTotal\nWinter\nSpring\nSummer\nGender\n\n\n\n\n\n\n\n\nMale\n409(58.1%)\n227(61.0%)\n135(53.4%)\n47(59.5%)\n639(59.8%)\n198(69.2%))\n217(55.8%))\n224(57.0%)\nFemale\n295(41.9%)\n145(39.0%)\n118(46.6%)\n32(40.5%)\n429(40.2%)\n88(30.8%)\n172(44.2%)\n169(43.0%)\nAge\n\n\n\n\n\n\n\n\n<18\n51(7.2%)\n32(8.6%)\n8(3.1%)\n11(13.9%)\n101(9.4%)\n15(5.2%)\n15(3.9%)\n71(18.1%)\n18–55\n504(71.6%)\n264(71.0%)\n195(77.1%)\n45(57.0%)\n840(78.7%)\n252(88.1%)\n284(73.0%)\n304(77.4%)\n>55\n149(21.2%)\n76(20.4%)\n50(19.8%)\n23(29.1%)\n127(11.9%)\n19(6.7%)\n90(23.1%)\n18(4.5%)\nHeight (cm)\n\n\n\n\n\n\n\n\nMAX\n190\n190\n189\n185\n195\n193\n186\n195\nMIN\n60\n120\n105\n90\n110\n135\n110\n125\nM\n166.8\n167.1\n166.5\n165.9\n168.1\n169.8\n167.5\n167.5\nSD\n10.3\n10.2\n10.1\n12.5\n9.35\n8.3\n8.6\n12.5\nWeight (kg)\n\n\n\n\n\n\n\n\nMAX\n120\n110\n120\n120\n110\n110\n110\n100\nMIN\n60\n20\n16\n20\n50\n32\n15\n25\nMEAN\n63.1\n63.8\n62.2\n62.7\n64.2\n65.5\n64.5\n62.9\nSD\n13.4\n12.9\n13.7\n14.2\n13.3\n14.2\n12.3\n11.0\nClothing insulation(Clo)\n\n\n\n\n\n\n\n\nMAX\n2.32\n2.32\n1.19\n0.46\n2.05\n2.05\n1.42\n0.59\nMIN\n0.14\n0.67\n0.27\n0.14\n0.12\n0.51\n\n0.2\n0.12\nMEAN\n0.92\n1.30\n0.60\n0.27\n0.65\n1.28\n0.56\n0.27\nSD\n0.40\n0.24\n0.18\n0.23\n0.44\n0.24\n0.18\n0.08\nMetabolic rate (W/m2)\n\n\n\n\n\n\n\n\nMAX\n180\n180\n180\n180\n180\n180\n180\n180\nMIN\n60\n60\n60\n60\n60\n60\n60\n60\nMEAN\n117.4\n118.0\n114.4\n98.1\n113.6\n113.0\n105.2\n98.7\nSD\n29.9\n26.3\n29.3\n32.9\n25.5\n24.2\n23.4\n17.1",
+    "tag": "tbl"
+  },
+  {
+    "block": 12,
+    "text": "Appendix C",
+    "tag": "p"
+  },
+  {
+    "block": 13,
+    "text": "Table C. Meteorological variables in each measured space.",
+    "tag": "p"
+  },
+  {
+    "block": 14,
+    "text": "\nWinter\nSpring\nSummer\n\nEP\nTP\nOP\nFP\nEP\nTP\nOP\nFP\nEP\nTP\nOP\nFP\nTa\n(°C)\nMAX\n13.2\n13.5\n7.9\n8.4\n25.1\n25.5\n21.1\n25.2\n35.7\n35.6\n35.5\n35.3\n\nMIN \n-0.6\n-0.1\n-0.8\n-1.9\n0.7\n15.3\n14.8\n14.7\n26.3\n26.1\n26.0\n19.0\n\nMEAN\n4.4\n4.8\n4.0\n4.2\n20.9\n21.2\n20.1\n21.0\n31.7\n31.7\n31.2\n28.9\n\nSD\n2.7\n2.8\n2.6\n2.8\n2.7\n2.4\n1.7\n2.7\n2.6\n2.6\n2.6\n4.5\nRH (%)\nMAX\n52.9\n52.2\n54.6\n53.9\n38.5\n38.5\n39.0\n33.5\n70.3\n71.5\n71.9\n72.1\n\nMIN \n27.6\n27.7\n28.1\n29.0\n18.2\n18.0\n18.7\n19.5\n40.7\n41.0\n41.3\n26.8\n\nMEAN\n37.6\n37.3\n39.0\n39.4\n25.6\n25.6\n26.7\n26.3\n52.9\n53.2\n54.8\n46.2\n\nSD\n6.2\n6.3\n6.5\n6.7\n4.4\n4.6\n4.3\n4.2\n8.6\n9.0\n8.8\n13.4\nVa (m/s)\nMAX\n1.5\n0.9\n1.1\n1.4\n2.2\n1.1\n1.4\n1.8\n2.2\n0.8\n1.0\n1.7\n\nMIN \n0.0\n0.0\n0.0\n0.0\n0.7\n0.3\n0.2\n0.6\n0.6\n0.1\n0.2\n0.2\n\nMEAN\n0.8\n0.4\n0.6\n0.5\n1.4\n0.6\n0.9\n1.1\n1.3\n0.6\n0.6\n1.0\n\nSD\n0.4\n0.3\n0.3\n0.3\n0.4\n0.2\n0.3\n0.3\n0.3\n0.2\n0.2\n0.3\nG (W/m2)\nMAX\n456.1\n401.2\n209.9\n469.9\n942.7\n802.3\n286.3\n857.2\n1003.8\n826.4\n205.9\n914.5\n\nMIN \n21.1\n17.0\n16.3\n19.6\n203.6\n19.0\n20.0\n19.6\n157.7\n52.9\n24.1\n115.4\n\nMEAN\n257.3\n215.0\n44.9\n245.7\n617.8\n213.3\n60.0\n430.8\n616.8\n223.7\n46.7\n456.4\n\nSD\n6.2\n126.5\n37.8\n145.2\n219.2\n237.9\n71.5\n326.7\n193.9\n167.8\n39.7\n244.9\nTg\n(°C)\nMAX\n17.2\n18.0\n16.2\n17.3\n35.2\n31.0\n32.2\n35.4\n47.2\n44.6\n38.5\n44.8\n\nMIN \n0.9\n1.2\n0.4\n0.0\n21.9\n19.0\n16.1\n20.6\n35.5\n30.2\n28.4\n29.9\n\nMEAN\n9.8\n10.9\n5.8\n10.0\n29.8\n26.3\n23.0\n29.4\n42.1\n36.2\n33.3\n36.6\n\nSD\n4.0\n4.7\n3.7\n4.8\n3.2\n2.9\n3.3\n3.5\n3.4\n3.2\n2.7\n3.7\nTmrt (°C)\nMAX\n47.6\n46.8\n38.2\n46.6\n82.0\n93.5\n80.0\n104.1\n88.5\n67.4\n51.5\n78.1\n\nMIN \n-3.2\n0.8\n-1.4\n0.0\n38.5\n24.0\n19.6\n32.6\n57.4\n34.0\n31.4\n41.1\n\nMEAN\n26.9\n25.2\n11.9\n24.9\n62.2\n40.0\n35.6\n55.7\n73.0\n46.0\n38.4\n58.2\n\nSD\n14.3\n13.9\n8.1\n14.4\n9.4\n7.5\n10.0\n10.7\n7.7\n7.4\n3.5\n9.2",
+    "tag": "tbl"
+  },
+  {
+    "block": 15,
+    "text": "Appendix D",
+    "tag": "p"
+  },
+  {
+    "block": 16,
+    "text": "Table D.1. Results of Ordinal logistic regression model regression estimates (winter).",
+    "tag": "p"
+  },
+  {
+    "block": 17,
+    "text": "\nThermal Sensation\nThermal Comfort \nThermal Acceptability\n\nResident\nTourist\nResident\nTourist\nResident\nTourist\n\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nphysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n0.112\n0.186\n0.453\n0.000**\n0.060\n0.463\n0.192\n0.044*\n0.190\n0.355\n0.086\n0.812\nRH\n0.006\n0.857\n0.159\n0.000**\n-0.016\n0.621\n0.047\n0.238\n0.011\n0.889\n-0.151\n0.3090\nG\n0.002\n0.019*\n0.003\n0.007**\n0.002\n0.007**\n0.003\n0.010*\n0.003\n0.122\n0.004\n0.436\nVa\n-0.854\n0.010*\n-0.742\n0.049*\n-0.759\n0.018*\n-0.267\n0.472\n-0.887\n0.236\n-7.437\n0.006**\nSVF\n-0.716\n0.177\n-0.406\n0.603\n-0.229\n0.654\n-0.245\n0.754\n-3.735\n0.058\n3.332\n0.431\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nAge\n0.011\n0.160\n0.003\n0.807\n0.017\n0.022*\n0.006\n0.559\n0.007\n0.737\n-0.035\n0.558\nGender\n-0.465\n0.034*\n-0.313\n0.254\n0.174\n0.408\n0.231\n0.396\n0.007\n0.820\n0.912\n0.554\nClothing insulation\n0.108\n0.811\n0.246\n0.625\n-0.802\n0.065\n-0.608\n0.229\n-1.192\n0.320\n-1.533\n0.502\nActivity level\n0.001\n0.735\n0.010\n0.041*\n0.003\n0.440\n0.001\n0.891\n0.012\n0.224\n-0.008\n0.768\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nAcademic background\n0.024\n0.808\n-0.130\n0.240\n-0.022\n0.815\n-0.294\n0.008**\n0.175\n0.458\n-0.832\n0.172\nMonthly income\n-0.070\n0.388\n0.190\n0.041*\n-0.128\n0.105\n0.009\n0.923\n0.082\n0.670\n0.466\n0.372\nCompanionship\n0.260\n0.298\n-0.167\n0.625\n0.372\n0.124\n-0.119\n0.726\n1.520\n0.004**\n-0.067\n0.963\nMeans of transportation\n\ntransportation\n\n\n\n\n\n\n\n\n\n\n\n\nSort 1: self-driving\n1.553\n0.032*\n-0.824\n0.580\n1.111\n0.113\n-1.926\n0.199\n-16.512\n0.000**\n-15.652\n0.998\nSort 2: tour bus\n1.629\n0.223\n-1.016\n0.516\n1.879\n0.150\n-3.056\n0.053\n-19.072\n0.000**\n-5.036\n1.000\nSort 3: subway\n1.494\n0.031*\n-0.478\n0.746\n1.177\n0.077\n-2.081\n0.161\n-15.122\n0.000**\n-13.714\n0.999\nSort 4: bus\n1.586\n0.033*\n-0.685\n0.646\n1.062\n0.125\n-2.386\n0.112\n-16.248\n0.000**\n-15.043\n0.998\nSort 5: walking\n1.976\n0.007**\n-0.095\n0.950\n1.267\n0.060\n-1.633\n0.280\n-15.949\n0.000**\n10.264\n0.999\nSort 6: bike\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nPsychological factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n-0.014\n0.032*\n\n\n-0.006\n0.321\n\n\n0.010\n0.538\n\n\nDifferences of climatic region\n\n\n\n\n\n\n\n\n\n\n\n\n\nCold\n\n\n\n1.525\n0.279\n\n\n0.101\n0.942\n\n\n-12.721\n0.000**\nSevere Cold\n\n\n2.074\n0.164\n\n\n0.060\n0.968\n\n\n-16.144\n0.000**\nHot Summer Warm Winter\n\n\n-0.196\n0.891\n\n\n-0.196\n0.891\n\n\n14.298\n0.000**\nHot Summer Cold Winter\n\n\n1.503\n0.286\n\n\n-0.200\n0.887\n\n\n-14.774\n.\nTemperate\n\n\n0a\n.\n\n\n0a\n.\n\n\n0a\n.\nTime of exposure\n0.226\n0.102\n0.323\n0.058\n0.132\n0.321\n0.159\n0.349\n0.726\n0.015*\n-1.996\n0.116\nFrequency of visits\n-0.040\n0.736\n-0.026\n0.874\n-0.059\n0.604\n0.215\n0.190\n0.117\n0.674\n0.923\n0.280\nOverall satisfaction\n\n0.110\n0.430\n0.081\n0.635\n-0.019\n0.889\n0.300\n0.074\n0.725\n0.024*\n0.624\n0.386\nPurpose of visit \n\n\n\n\n\n\n\n\n\n\n\n\nReason 1:relaxation\n0.803\n0.218\n1.325\n0.034*\n0.922\n0.148\n0.244\n0.697\n0.574\n0.678\n-0.352\n0.917\nReason2: with family/friends\n0.794\n0.220\n1.285\n0.048*\n1.258\n0.047*\n0.466\n0.475\n-0.112\n0.932\n-2.433\n0.438\nReason 3:scenic spot\n0.018\n0.982\n1.191\n0.081\n1.165\n0.137\n0.274\n0.690\n16.021\n0.997\n14.441\n0.992\nReason 4: cultural attraction\n0.409\n0.655\n1.636\n0.015*\n0.352\n0.695\n0.884\n0.186\n-0.866\n0.619\n13.782\n0.990\nReason 5:enjoy outdoors\n1.062\n0.130\n1.417\n0.040*\n1.024\n0.133\n0.056\n0.935\n-0.181\n0.899\n-4.774\n0.149\nReason 6:exercise\n0.725\n0.301\n1.201\n0.307\n1.406\n0.040*\n1.911\n0.136\n0.119\n0.934\n-16.972\n0.985\nReason 7: other reasons\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nGoodness of Fit\n1.000\n1.000\n1.000\n1.000\n1.000\n1.000\nNagelkerke's Pseudo r-square\n0.133\n0.203\n0.132\n0.181\n0.262\n0.697",
+    "tag": "tbl"
+  },
+  {
+    "block": 19,
+    "text": "* Significant at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 20,
+    "text": "** Significant at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 21,
+    "text": "Notes: r 2> 0.099 = very strong influence, r 2> 0.066 = strong influence, r 2> 0.033 = medium influenceand r 2≤ 0.033 = low influence.",
+    "tag": "p"
+  },
+  {
+    "block": 26,
+    "text": "Table D.2. Results of Ordinal logistic regression model regression estimates (spring).",
+    "tag": "p"
+  },
+  {
+    "block": 27,
+    "text": "\nThermal Sensation\nThermal Comfort \nThermal Acceptability\n\nResident\nTourist\nResident\nTourist\nResident\nTourist\n\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nphysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n-0.148\n0.000**\n0.319\n0.000**\n-0.222\n0.000**\n-0.039\n0.510\n-0.548\n0.000**\n-0.135\n0.532\nRH\n0.019\n0.173\n0.058\n0.002**\n-0.036\n0.008**\n-0.014\n0.411\n-0.173\n0.006**\n-0.093\n0.143\nG\n0.000\n0.776\n0.003\n0.000**\n-0.001\n0.066\n-0.001\n0.044*\n-0.003\n0.244\n-0.001\n0.517\nVa\n-0.843\n0.010*\n-0.076\n0.855\n-1.045\n0.001**\n0.116\n0.761\n-3.457\n0.010*\n-1.456\n0.392\nSVF\n1.953\n0.000**\n-0.504\n0.542\n1.038\n0.042*\n-0.550\n0.474\n3.900\n0.063\n0.405\n0.903\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nAge\n-0.023\n0.014*\n-0.003\n0.003**\n0.019\n0.029*\n0.035\n0.000**\n-0.051\n0.068\n0.032\n0.343\nGender\n0.193\n0.377\n0.062\n0.828\n0.251\n0.221\n0.209\n0.419\n0.174\n0.813\n0.365\n0.729\nClothing insulation \n1.604\n0.003**\n0.025\n0.974\n1.234\n0.014*\n-1.246\n0.082\n5.516\n0.009**\n2.263\n0.390\nActivity level\n-0.002\n0.644\n0.002\n0.729\n0.004\n0.211\n-0.005\n0.190\n0.008\n0.050\n0.022\n0.177\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nAcademic background\n-0.037\n0.714\n0.023\n0.844\n-0.132\n0.165\n-0.114\n0.305\n-0.163\n0.650\n0.287\n0.420\nMonthly income\n-0.089\n0.370\n-0.216\n0.036*\n-0.002\n0.985\n0.164\n0.082\n1.303\n0.007**\n0.583\n0.165\nCompanionship\n0.267\n0.277\n-0.224\n0.371\n-0.247\n0.291\n-0.313\n0.177\n-1.072\n0.242\n0.844\n0.348\nMeans of transportation\n\ntransportation\n\n\n\n\n\n\n\n\n\n\n\n\nSort 1: self-driving\n-0.392\n0.660\n0.372\n0.730\n-0.198\n0.810\n-0.360\n0.699\n-0.964\n0.919\n2.604\n0.657\nSort 2: tour bus\n-2.356\n0.205\n0.013\n0.990\n1.113\n0.477\n0.146\n0.878\n2.517\n0.897\n0.369\n0.948\nSort 3: subway\n-0.294\n0.730\n0.395\n0.702\n-0.415\n0.598\n-0.381\n0.667\n1.913\n0.839\n0.576\n0.918\nSort 4: bus\n0.367\n0.676\n0.073\n0.947\n-0.324\n0.690\n-0.143\n0.880\n-0.370\n0.969\n2.379\n0.689\nSort 5: walking\n-0.080\n0.926\n0.088\n0.936\n-0.715\n0.368\n-0.198\n0.835\n-0.916\n0.923\n0.920\n0.874\nSort 6: bike\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nPsychological factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n-0.008\n0.276\n\n\n-0.001\n0.921\n\n\n0.020\n0.490\n\n\nDifferences of climatic region\n\n\n\n\n\n\n\n\n\n\n\n\nCold\n\n\n\n-1.387\n0.345\n\n\n2.821\n0.043*\n\n\n115.667\n0.000**\nSevere Cold\n\n\n-1.918\n0.225\n\n\n2.868\n0.052\n\n\n117.597\n0.000**\nHot Summer Warm Winter\n\n\n-1.141\n0.441\n\n\n2.876\n0.040*\n\n\n115.244\n0.000**\nHot Summer Cold Winter\n\n\n-0.886\n0.558\n\n\n2.981\n0.038*\n\n\n115.569\n.\nTemperate\n\n\n0a\n.\n\n\n0a\n.\n\n\n0a\n.\nTime of exposure\n-0.369\n0.010*\n-0.124\n0.554\n-0.003\n0.983\n0.427\n0.026*\n0.524\n0.209\n1.404\n0.038*\nFrequency of visits\n-0.092\n0.390\n0.149\n0.360\n0.061\n0.550\n0.140\n0.353\n-0.010\n0.979\n0.222\n0.738\nOverall satisfaction\n\n-0.082\n0.539\n-0.156\n0.345\n0.277\n0.030*\n0.299\n0.052\n0.019\n0.968\n0.501\n0.348\nPurpose of visit\n\n\n\n\n\n\n\n\n\n\n\n\nReason 1:relaxation\n0.039\n0.943\n0.024\n0.963\n0.768\n0.130\n0.016\n0.973\n2.410\n0.339\n0.423\n0.808\nReason2: with family/friends\n0.245\n0.653\n0.722\n0.200\n1.154\n0.024*\n-1.088\n0.035*\n1.245\n0.614\n-0.467\n0.799\nReason 3:scenic spot\n-0.027\n0.968\n-0.272\n0.654\n1.183\n0.063\n0.745\n0.180\n3.708\n0.276\n-0.475\n0.811\nReason 4: cultural attraction\n-0.036\n0.966\n0.693\n0.233\n0.774\n0.329\n-0.324\n0.534\n1.070\n0.861\n-0.432\n0.822\nReason 5:enjoy outdoors\n0.143\n0.808\n0.751\n0.199\n0.699\n0.204\n-0.145\n0.786\n0.712\n0.781\n-1.618\n0.343\nReason 6:exercise\n-0.180\n0.783\n0.787\n0.382\n0.347\n0.566\n-1.443\n0.066\n1.169\n0.671\n0.027\n0.994\nReason 7: other reasons\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nGoodness of Fit\n1.000\n1.000\n1.000\n1.000\n1.000\n1.000\nNagelkerke's Pseudo r-square\n0.616\n0.290\n0.639\n0.256\n0.921\n0.571",
+    "tag": "tbl"
+  },
+  {
+    "block": 28,
+    "text": "* Significant at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 29,
+    "text": "** Significant at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 30,
+    "text": "Notes: r 2> 0.099 = very strong influence, r 2> 0.066 = strong influence, r 2> 0.033 = medium influenceand r 2≤ 0.033 = low influence.",
+    "tag": "p"
+  },
+  {
+    "block": 32,
+    "text": "Table D.3. Results of Ordinal logistic regression model regression estimates (summer).",
+    "tag": "p"
+  },
+  {
+    "block": 33,
+    "text": "\nThermal Sensation\nThermal Comfort \nThermal Acceptability\n\nResident\nTourist\nResident\nTourist\nResident\nTourist\n\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nEstimate\nSig\nphysical factors\n\n\n\n\n\n\n\n\n\n\n\n\nTa\n0.012\n0.988\n0.156\n0.437\n-0.826\n0.209\n-0.067\n0.730\n-7.943\n0.468\n-0.459\n0.229\nRH\n-0.100\n0.614\n-0.081\n0.181\n-0.197\n0.248\n0.057\n0.330\n-0.706\n0.630\n-0.011\n0.932\nG\n0.004\n0.285\n0.002\n0.000**\n-0.001\n0.632\n-0.002\n0.002**\n0.008\n0.745\n-0.001\n0.358\nVa\n-3.932\n0.005**\n-1.439\n0.000**\n3.017\n0.008**\n0.78\n0.028*\n53.291\n0.410\n1.112\n0.091\nSVF\n12.996\n0.001**\n2.765\n0.000**\n-8.460\n0.008**\n-0.968\n0.184\n-102.543\n0.429\n-2.835\n0.045*\nIndividual factors\n\n\n\n\n\n\n\n\n\n\n\n\nAge\n-0.009\n0.739\n0.005\n0.572\n-0.009\n0.713\n0.001\n0.940\n0.122\n0.648\n-0.001\n0.940\nGender\n2.551\n0.002**\n0.037\n0.873\n-1.409\n0.044*\n-0.116\n0.609\n-5.247\n0.409\n-0.243\n0.564\nClothing insulation \n-1.902\n0.703\n0.550\n0.682\n-0.597\n0.886\n0.118\n0.928\n-0.568\n0.984\n-0.771\n0.755\nActivity level\n0.004\n0.609\n0.161\n0.157\n0.007\n0.358\n-0.116\n0.296\n0.104\n0.377\n0.401\n0.052\nSocial factors\n\n\n\n\n\n\n\n\n\n\n\n\nAcademic background\n0.158\n0.612\n-0.08\n0.370\n-0.109\n0.689\n0.062\n0.481\n-0.098\n0.942\n0.258\n0.116\nMonthly income\n-0.200\n0.609\n0.053\n0.568\n0.197\n0.566\n-0.063\n0.479\n4.482\n0.476\n-0.203\n0.193\nCompanionship\n-2.271\n0.015*\n0.25\n0.427\n-1.127\n0.140\n-0.024\n0.938\n-4.168\n0.535\n0.593\n0.289\nMeans of transportation\n\ntransportation\n\n\n\n\n\n\n\n\n\n\n\n\nSort 1: self-driving\n-15.889\n0.000**\n-0.474\n0.267\n20.257\n0.000**\n-0.248\n0.548\n8.850\n0.999\n-0.152\n0.847\nSort 2: tour bus\n.\n.\n-1.081\n0.059\n.\n.\n-1.540\n0.006**\n.\n.\n-0.524\n0.578\nSort 3: subway\n-17.510\n0.000**\n-0.014\n0.972\n20.470\n0.000**\n-0.026\n0.944\n15.675\n0.999\n-0.524\n0.447\nSort 4: bus\n-18.227\n0.000**\n-0.543\n0.274\n20.850\n0.000**\n-1.180\n0.014*\n12.564\n0.999\n0.179\n0.853\nSort 5: walking\n-16.550\n0.000**\n-1.581\n0.044*\n19.445\n0.000**\n-1.199\n0.114\n15.233\n0.999\n-0.143\n0.919\nSort 6: bike\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nPsychological factors\n\n\n\n\n\n\n\n\n\n\n\n\nLength of residence\n0.040\n0.100\n\n\n0.012\n0.581\n\n\n-0.313\n0.457\n\n\nDifferences of climatic region\n\n\n\n\n\n\n\n\n\n\n\n\n\nCold\n\n\n\n-0.15\n0.894\n\n\n1.105\n0.320\n\n\n0.450\n0.760\nSevere Cold\n\n\n-0.365\n0.755\n\n\n1.696\n0.141\n\n\n0.344\n0.829\nHot Summer Warm Winter\n\n\n-0.795\n0.478\n\n\n1.499\n0.176\n\n\n1.488\n0.321\nHot Summer Cold Winter\n\n\n-0.379\n0.734\n\n\n1.394\n0.206\n\n\n0.642\n0.663\nTemperate\n\n\n0a\n.\n\n\n0a\n.\n\n\n0a\n.\nTime of exposure\n-0.208\n0.700\n-0.011\n0.945\n0.408\n0.383\n0.059\n0.690\n4.801\n0.473\n-0.423\n0.196\nFrequency of visits\n0.209\n0.538\n-0.038\n0.792\n0.017\n0.953\n0.076\n0.594\n-6.324\n0.406\n-0.029\n0.907\nOverall satisfaction\n\n-0.659\n0.178\n-0.106\n0.428\n-0.224\n0.597\n0.204\n0.119\n1.213\n0.657\n0.700\n0.001**\nPurpose of visit\n\n\n\n\n\n\n\n\n\n\n\n\nReason 1:relaxation\n-1.575\n0.325\n-0.178\n0.730\n1.199\n0.354\n0.647\n0.196\n13.779\n0.967\n0.889\n0.280\nReason2: with family/friends\n-1.604\n0.321\n-0.102\n0.844\n1.669\n0.210\n0.233\n0.642\n6.459\n0.985\n-0.679\n0.375\nReason 3:scenic spot\n2.966\n0.276\n-0.012\n0.983\n-1.129\n0.642\n0.593\n0.286\n-7.214\n.\n0.355\n0.697\nReason 4: cultural attraction\n-2.569\n0.172\n-0.653\n0.242\n2.905\n0.071\n0.822\n0.126\n24.001\n0.988\n0.287\n0.755\nReason 5:enjoy outdoors\n1.960\n0.259\n0.342\n0.519\n-0.429\n0.758\n-0.033\n0.949\n5.138\n0.988\n-0.380\n0.624\nReason 6:exercise\n-0.259\n0.877\n-0.867\n0.482\n1.032\n0.454\n1.085\n0.366\n10.721\n0.975\n17.328\n0.998\nReason 7: other reasons\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\n0a\n.\nGoodness of Fit\n1.000\n1.000\n0.999\n1.000\n0.996\n1.000\nNagelkerke's Pseudo r-square\n0.772\n0.390\n0.595\n0.253\n0.798\n0.317",
+    "tag": "tbl"
+  },
+  {
+    "block": 34,
+    "text": "* Significant at the 0.05 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 35,
+    "text": "** Significant at the 0.01 level (two-tailed test).",
+    "tag": "p"
+  },
+  {
+    "block": 36,
+    "text": "Notes: r 2> 0.099 = very strong influence, r 2> 0.066 = strong influence, r 2> 0.033 = medium influenceand r 2≤ 0.033 = low influence.",
+    "tag": "p"
+  }
+]
